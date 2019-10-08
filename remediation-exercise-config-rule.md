@@ -170,7 +170,7 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 
 ## Resources
 
-* [ec2-eip.yml](https://github.com/PaulDuvall/aws-compliance-workshop/tree/master/lesson5-remediation/ec2-eip.yml)
+* [ec2-eip-remediation.yml](https://github.com/PaulDuvall/aws-compliance-workshop/tree/master/lesson5-remediation/ec2-eip-remediation.yml)
 * [AWS::Config::ConfigRule properties](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-config-configrule.html#aws-resource-config-configrule-properties)
 * [Start Automation Execution Examples](https://docs.aws.amazon.com/cli/latest/reference/ssm/start-automation-execution.html#examples)
 * [AWS-ReleaseElasticIP](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-aws-releaseelasticip.html) SSM Automation
