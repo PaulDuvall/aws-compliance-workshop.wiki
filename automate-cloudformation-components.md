@@ -63,6 +63,11 @@ Outputs:
       Ref: MyQueue
 ```
 
+## Pseudo Parameters
+
+* [Pseudo Parameters Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/pseudo-parameter-reference.html)
+
+
 # Launching a Stack from a Template
 
 ## CLI
