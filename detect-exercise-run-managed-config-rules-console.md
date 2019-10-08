@@ -1,4 +1,4 @@
-# Lesson 3.4
+# Lesson 3.3
 
 *Exercise: Run Managed Config Rules from the console*
 
