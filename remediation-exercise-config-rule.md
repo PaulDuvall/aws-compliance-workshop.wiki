@@ -18,7 +18,7 @@ aws ssm start-automation-execution --document-name AWS-EnableCloudTrail --parame
 
 ```
 
-## Create CloudFormation stack for RDS Config Rule
+## Create CloudFormation stack for Elastic IP Address Config Rule
 
 1. Create `lesson5` directory from your AWS Cloud9 environment: 
 
@@ -26,7 +26,7 @@ aws ssm start-automation-execution --document-name AWS-EnableCloudTrail --parame
 mkdir ~/environment/lesson5
 ```
 
-2. Change directory: 
+2. Change directory:
 
 ```
 cd ~/environment/lesson5
