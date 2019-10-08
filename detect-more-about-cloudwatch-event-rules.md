@@ -51,5 +51,3 @@ You can also configure the many AWS services as targets for CloudWatch Events. T
 # Example CloudWatch Event Rule
 
 ![CloudWatch Event Rules](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect-more/detect-more-cwe-rules-2.png)
-
-
