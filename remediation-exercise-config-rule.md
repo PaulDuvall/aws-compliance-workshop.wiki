@@ -1,4 +1,4 @@
-# Lesson 5.3
+# Lesson 5.2
 
 *Objective: Run an AWS Config Rule auto remediation routine*
 
@@ -167,6 +167,11 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 5. Choose from the **Amazon pool** and click **Allocate**
 6. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
 7. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
+
+ 
+### Example CloudWatch Event Rule
+
+![CloudWatch Event Rules](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect-more/detect-more-cwe-rules.png)
 
 ## Resources
 
