@@ -36,6 +36,6 @@
 * [**Lesson 6: Continuous Compliance**](compliance-intro)
   * [6.1 Describe encryption detection and remediation workflow](compliance-description)
   * [6.2 EXERCISE: Create CloudFormation template for AWS Config Settings](compliance-exercise-cloudformation-config-rules)
-  * [*6.3 EXERCISE: Create deployment pipeline for encryption detection and remediation workflow](compliance-exercise-cloudformation-pipeline)
+  * [*6.3 EXERCISE: Create deployment pipeline for detection and remediation workflow](compliance-exercise-cloudformation-pipeline)
   * [Lesson 6 Quiz](Lesson-6-Quiz)
 * [**Course Summary**](Course-Summary)
