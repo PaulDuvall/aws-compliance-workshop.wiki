@@ -34,4 +34,4 @@ AWS Config makes it easy to monitor compliance status across multiple accounts a
 
 ## AWS Config Configuration Timeline
 
-![Config Configuration Timeline](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-configuration-timeline.png)
+![Config Configuration Timeline](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-configuration-timeline-2.png)
