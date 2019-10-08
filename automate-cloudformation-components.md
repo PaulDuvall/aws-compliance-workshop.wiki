@@ -1,0 +1,127 @@
+# Lesson 1.1
+
+"AWS CloudFormation provides a common language for you to describe and provision all the infrastructure resources in your cloud environment. CloudFormation allows you to use a simple text file to model and provision, in an automated and secure manner, all the resources needed for your applications across all regions and accounts. This file serves as the single source of truth for your cloud environment."
+
+# Use AWS CloudFormation
+
+1. Review [Template Anatomy](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html)
+1. Review the top-level objects of a CloudFormation template: **AWSTemplateFormatVersion**, **Description**, **Parameters**, **Resources**, **Mappings**, **Outputs** in the CloudFormation template. The **Resources** object is the only object that's required
+1. **Resources** contain the definitions of the AWS resources you want to create with the template. Each resource is listed separately and specifies the properties necessary for creating that particular resource. The resource declaration begins with a String that specifies the logical name for the resource. The logical name can be used to refer to the resources within the template.
+1. You use the **Parameters** to declare values that can be passed to the template when you create the Stack. A parameter is an effective way to specify anything you want users to customize or store in the template itself.
+1. You use **Mappings** to declare conditional values that are evaluated in a similar manner as a switch statement. The template uses Mappings to select the correct AMI for the Region and the Architecture Type for the instance type.
+1. **Outputs** define custom values that are returned by the [describe-stacks](https://docs.aws.amazon.com/cli/latest/reference/cloudformation/describe-stacks.html) command and in the AWS Management Console Outputs tab after the stack is created. You can use Output values to return information from the resources in the stacks such as the URL for a website created in the template.
+
+# Template Anatomy
+
+```
+---
+AWSTemplateFormatVersion: "version date"
+
+Description:
+  String
+
+Metadata:
+  template metadata
+
+Parameters:
+  set of parameters
+
+Mappings:
+  set of mappings
+
+Conditions:
+  set of conditions
+
+Transform:
+  set of transforms
+
+Resources:
+  set of resources
+
+Outputs:
+  set of outputs
+```
+
+# Simple CloudFormation Template
+
+```
+---
+AWSTemplateFormatVersion: '2010-09-09'
+Description: This template creates one or more Amazon resources. You will be billed for the AWS resources used if you create a stack from this template.
+Resources:
+  MyQueue:
+    Type: AWS::SQS::Queue
+    Properties:
+      QueueName:
+        Fn::Join:
+        - ''
+        - - SampleQueue-
+          - Ref: AWS::StackName
+Outputs:
+  MyAWSAccountId:
+    Value:
+      Ref: MyQueue
+```
+
+# Launching a Stack from a Template
+
+## CLI
+
+Here's an example using the AWS CLI called from the Cloud9 terminal: 
+
+```
+aws cloudformation create-stack --stack-name simple-stack --template-url \\
+ https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml \\
+ --capabilities CAPABILITY_NAMED_IAM
+
+aws cloudformation describe-stacks --stack-name simple-stack --query 'Stacks[0].Outputs[?OutputKey==`SourceQueueARN`].OutputValue' --output text
+```
+
+## AWS Console
+
+1. Go to the [AWS CloudFormation Console](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/)
+1. Click **Create stack**
+1. In the **Amazon S3 URL** field, enter `https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml`
+1. Click **Next**
+1. Enter a **Stack name** (e.g. `simple-stack`) and click **Next**
+1. Click **Next**
+1. Click **Create stack** and wait for the stack to launch.
+
+![CloudFormation Stack](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-cfn-stack.png)
+
+
+## SDK
+
+Here's an example:
+
+```
+var AWS = require('aws-sdk');
+AWS.config.update({region: 'us-east-1'});
+const codepipeline = new AWS.CodePipeline();
+const ssm = new AWS.SSM();
+var iCodePipelineStack = "";
+
+function getCodePipelineStack(callback) { 
+    var params = {
+        Name: 'CodePipelineStack', /* required */
+        WithDecryption: false
+    };
+    ssm.getParameter(params, function(err, data) {
+      if (err) console.log(err, err.stack); // an error occurred
+      else iCodePipelineStack = data.Parameter['Value']; callback(); // successful response
+    });
+} 
+
+exports.handler = function(event, context) {
+  getCodePipelineStack(function() {
+    console.log(iCodePipelineStack);
+    var params = {
+      name: iCodePipelineStack
+    };
+    codepipeline.startPipelineExecution(params, function(err, data) {
+      if (err) console.log(err, err.stack); // an error occurred
+      else     console.log(data);   // successful response
+    });
+  });
+};
+```

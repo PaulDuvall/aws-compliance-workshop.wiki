@@ -1,0 +1,103 @@
+# Lesson 1.5
+
+Let's have a look at AWS CodePipeline in a bit more detail. In CodePipeline, Stages are composed of a collection of Actions. Actions actually perform the work in a pipeline. Within Actions, you'll see integration with other tools, running commands to build, test, deploy, and release your service. Currently, there are six Action types: Source, Build, Test, Deploy, Invoke, and Approval. In this sample, we're just using two types: Source and Build. You can run actions in parallel. A stage is not complete until all actions are successful.
+
+You can enable and disable transitions to acts as gates between stages and several other features but let's not get ahead of ourselves as you'll be learning more about this and other features of CodePipeline in other lessons.
+
+![Annotated CodePipeline](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-annotated.png)
+
+![CodePipeline Artifacts](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-artifacts.png)
+
+With CodePipeline, you can -
+
+"Automate your release processes - AWS CodePipeline fully automates your release process from end to end, starting from your source repository through build, test, and deployment. You can prevent changes from moving through a pipeline by including a manual approval action in any stage except a Source stage. You can automatically release when you want, in the way you want, on the systems of your choice, across one instance or multiple instances.
+
+* **Establish a consistent release process** - Define a consistent set of steps for every code change. AWS CodePipeline runs each stage of your release according to your criteria.
+* **Speed up delivery while improving quality** - You can automate your release process to allow your developers to test and release code incrementally and speed up the release of new features to your customers.
+* **Use your favorite tools** - You can incorporate your existing source, build, and deployment tools into your pipeline. For a full list of AWS services and third-party tools currently supported by AWS CodePipeline, see [Product and Service Integrations](https://docs.aws.amazon.com/codepipeline/latest/userguide/integrations.html).
+* **View progress at-a-glance** - You can review real-time status of your pipelines, check the details of any alerts, retry failed actions, view details about the source revisions used in the latest pipeline execution in each stage, and manually rerun any pipeline." ([Source](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html))
+
+# Create a Pipeline using the AWS CodePipeline Console
+
+For more information, see: [Create a Pipeline using the AWS CodePipeline Console](https://stelligent.com/2016/03/08/create-a-pipeline-using-the-aws-codepipeline-console/)
+
+# Stages
+
+Each stage has a unique name within a pipeline, and contains a sequence of actions as part of its workflow. A stage can only process one revision at a time. A revision must run through a stage before the next revision can run through it. All actions configured for a stage must be completed successfully before the stage is considered complete. After a stage is complete, the pipeline will automatically transition the revision and its artifacts created by the actions in that stage to the next stage in the pipeline (Source)
+
+While there are many different types of limits in CodePipeline. Here are some of the key limits:
+
+* Number of stages in a pipeline - Minimum of 2, maximum of 10
+* Number of actions in a stage - Minimum of 1, maximum of 50
+* Maximum number of parallel actions in a stage - Maximum of 50
+* Maximum number of sequential actions in a stage - Maximum of 50
+
+For more information see [Limits in AWS CodePipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/limits.html) and [Action Structure Requirements in AWS CodePipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/reference-pipeline-structure.html).
+Actions
+
+"Every stage contains at least one action, which is some kind of task performed on the artifact in that stage. Pipeline actions occur in a specified order, in sequence or in parallel, as determined in the configuration of the stage." (Source)
+
+Action Type | Support Providers
+---------- | ------------
+Source | Amazon S3, AWS CodeCommit, GitHub, ECR
+Build | AWS CodeBuild, Third-Party Providers
+Test | AWS CodeBuild, Third-Party Providers
+Deploy | AWS CodeDeploy, AWS CloudFormation, Amazon ECS, AWS Elastic Beanstalk, AWS OpsWorks, Third-Party Providers
+Invoke | AWS Lambda
+Approval | Manual 
+
+"If your release process includes activities that are not included in the default actions, such as an internally developed build process or a test suite, you can create a custom action for that purpose and include it in your pipeline." (Source)
+
+# Artifacts
+
+Each action can declare input and output artifacts that will be stored in an S3 bucket. These are objects that it will either expect to have before it runs, or objects that it will produce and make available after it runs. For more information, see [Troubleshooting AWS CodePipeline Artifacts](https://stelligent.com/2018/09/06/troubleshooting-aws-codepipeline-artifacts/).
+
+# Edit a pipeline
+
+To edit a pipeline, follow the instructions below -
+
+From the AWS CodePipeline console, select the pipeline you previously created:
+
+* Select **Edit**
+* Add a new **Stage**
+* Add an **Action**
+* **Delete** an **Action**
+* **Edit** an **Action**
+
+# Delete a Pipeline
+
+To delete a pipeline -
+
+From the AWS CodePipeline console, select the pipeline you previously created:
+
+* Select **Edit**
+* Select **Delete**
+* Type in the _name of the pipeline_ to confirm deletion and select **Delete**
+
+# Revision
+
+"A revision is a change made to a source that is configured in a source action for AWS CodePipeline, such as a pushed commit to a GitHub repository or an update to a file in a versioned Amazon S3 bucket." (Source)
+
+# Transitions
+
+To disable a transition-
+
+```
+aws codepipeline disable-stage-transition --pipeline-name MyFirstPipeline --stage-name Staging --transition-type Inbound --reason "My Reason"
+```
+
+To enable a transition-
+
+```
+aws codepipeline enable-stage-transition --pipeline-name MyFirstPipeline --stage-name Staging  --transition-type Inbound
+```
+
+# Export a Pipeline
+
+After manually creating a pipeline, you can export its contents in JSON format using the CLI. This is helpful when you want to run it from the CLI later or through AWS CloudFormation
+
+To pipe the contents of a specific pipeline to a JSON file, run the command below replacing YOUR_PIPELINE_NAME with your pipeline name - as found at in your [AWS CodePipeline Console](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1).
+
+`aws codepipeline get-pipeline --name YOUR_PIPELINE_NAME > my-pipeline.json`
+
+For more information, see [get-pipeline](https://docs.aws.amazon.com/cli/latest/reference/codepipeline/get-pipeline.html).

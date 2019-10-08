@@ -1,0 +1,22 @@
+# Lesson 5.1 
+
+*Objective: Describe ways to run automatic remediations on AWS*
+
+You can configure AWS to run automatic remediations based on a schedule or based on events. For example, you can run Lambda to make an AWS resource compliant with the organizational or team directive based on the results of Amazon Inspector Security Findings. You can use Amazon CloudWatch Events to look for changes to certain resources (e.g. Amazon S3 permissions) and trigger Lambda to automatically modify the resource to maintain compliance.
+
+The exercices you'll go through will be to run auto remediations based on AWS resource changes detected by AWS Config Rules which trigger AWS Systems Manager Automation documents to modify the resource so that it's compliant. 
+
+## CloudWatch Event Rules Scenario
+
+![CloudWatch Event Remediation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-cwe-s3-remediation.png)
+
+## Amazon Inspector Remediation Scenario
+
+@todo
+
+
+
+# More Information
+
+* [How to Remediate Amazon Inspector Security Findings Automatically](https://aws.amazon.com/blogs/security/how-to-remediate-amazon-inspector-security-findings-automatically/)
+* [How to Detect and Automatically Remediate Unintended Permissions in Amazon S3 Object ACLs with CloudWatch Events](https://aws.amazon.com/blogs/security/how-to-detect-and-automatically-remediate-unintended-permissions-in-amazon-s3-object-acls-with-cloudwatch-events/)
