@@ -10,7 +10,7 @@ B. CodePipeline and CloudFormation
 
 C. AWS Console and CloudFormation 
 
-D. CodePipeline and S3 
+D. Amazon CloudWatch and S3 
 
 
 **2) What role does CodePipeline play in a continuous delivery pipeline?**
@@ -55,14 +55,3 @@ B. Use your favorite tools
 C. View progress at a glance
 
 D. All of the above
-
-
-**6) How can you receive notifications for changes in CodeCommit repositories?**
-
-A. Configure CodePipeline to notify an SNS topic when executed
-
-B. Configure a CodeCommit trigger with an SNS topic as the destination	
-
-C. Configure an S3 bucket to sync from the CodeCommit repository and notify on new object events	
-
-D. Develop a Lambda function to monitor the CodeCommit repository for changes and notify an SNS topic

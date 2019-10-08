@@ -12,7 +12,7 @@ C. Configuring security guardrails as part of Landing Zones
 
 D. Updating S3 resources in response to noncompliant events
 
-**2) Which AWS services does an Automated Remediation use?**
+**2) Which AWS services can an automated remediation use?**
 
 A. CloudWatch Event Rule, SSM Automation Document, Config Rule
 
