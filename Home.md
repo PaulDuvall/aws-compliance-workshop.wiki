@@ -28,7 +28,7 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [3.4 EXERCISE: Run Managed Config Rules using CloudFormation](detect-exercise-run-managed-config-rules-cloudformation)
     - [Lesson 3 Quiz](Lesson-3-Quiz)
 - [**Lesson 4: More Detective Controls**](detect-more-intro)
-    - [4.1 Describe Custom Config Rules](detect-more-about-custom-config-rules)
+    - [*4.1 Describe Custom Config Rules](detect-more-about-custom-config-rules)
     - [4.2 Describe CloudWatch Event Rules](detect-more-about-cloudwatch-event-rules)
     - [4.3 EXERCISE: Setup Custom Config Rules using the Rules Development Kit (RDK)](detect-more-exercise-custom-config-rules-rdk)
     - [Lesson 4 Quiz](Lesson-4-Quiz)

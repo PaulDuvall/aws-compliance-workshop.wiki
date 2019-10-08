@@ -6,7 +6,7 @@ Let's imagine that your organization has a directive control that all AWS resour
 
 Figure 1 illustrates a workflow for detecting when resources are not encrypted. In this case, we’ll focus only on RDS but the same approach can be used for other resources too.
 
-![Continuous Compliance Workflow](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/compliance/compliance-workflow.png)
+![Continuous Compliance Workflow](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/compliance/compliance-workflow-2.png)
 
 Here are the high-level steps in the workflow:
 
