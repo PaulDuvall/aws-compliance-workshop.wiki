@@ -1,4 +1,4 @@
-# Lesson 3.5
+# Lesson 3.4
 
 Exercise: Automate Managed Config Rules execution using AWS CloudFormation
 
