@@ -11,26 +11,19 @@ Review and ensure you've setup your [development environment](https://github.com
 
 # Create a new template
 
-1. Create a new S3 bucket using these [instructions](https://github.com/paulduvall/aws-compliance-workshop/wiki/Course-Prerequisites#create-an-s3-bucket). Name the bucket `ccoa-random-4char-string-lesson2` (while yours will need to be globally unique, an example is ccoa-n8hc-lesson2)
-
-2. Download sample files zip:
+1. From AWS Cloud9, create a lesson2 directory
 
 ```
 cd ~/environment
 mkdir lesson2
 cd lesson2
-wget https://s3.amazonaws.com/paulduvall.io/ccoa-workshop/ccoa-lesson2-examples.zip
 ```
 
-3. Sync files to S3
-
-Run the command below (replacing `random-4char-string`)
+2. Create a new file: 
 ```
-aws s3 sync /home/ec2-user/environment/lesson2 s3://ccoa-random-4char-string-lesson2
+touch cfn-nag-pipeline.yml
 ```
-
-4. From AWS Cloud9, create a new file: `touch cfn-nag-pipeline.yml`
-5. Open the file and paste the template configuration below and save.
+3. Open the file and paste the template configuration below and save.
 
 ```
 ---
@@ -49,11 +42,11 @@ Parameters:
   CodeCommitS3Bucket:
     Description: S3 bucket that holds zip of source code for CodeCommit Repo
     Type: String
-    Default: ccoa-wrong
+    Default: paulduvall.io
   CodeCommitS3Key:
     Description: zipfile key located in CodeCommitS3Bucket 
     Type: String
-    Default: ccoa-lesson2-examples.zip
+    Default: ccoa-workshop/ccoa-lesson2-examples.zip
 Resources:
   MySNSTopic:
     Type: AWS::SNS::Topic
