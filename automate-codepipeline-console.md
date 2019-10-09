@@ -13,6 +13,7 @@ Review and ensure you've setup your [development environment](https://github.com
 1. If you haven't done so already, [create a CodeCommit repo](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites#create-aws-codecommit-repository)
 2. Clone the CodeCommit repo: 
 ```
+cd ~/environment
 git clone https://git-codecommit.us-east-1.amazonaws.com/v1/repos/codecommit-demo
 ```
 3. Change directory to your local CodeCommit repo: `cd codecommit-demo`
