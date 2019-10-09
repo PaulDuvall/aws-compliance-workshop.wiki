@@ -2,6 +2,8 @@
 
 *Objective: Describe AWS Config and Config Rules*
 
+![How AWS Config Works](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-how-aws-config-works.png)
+
 ## What is AWS Config and Config Rules?
 
 AWS Config is a service that enables you to assess, audit, and evaluate the configurations of your AWS resources. Config continuously monitors and records your AWS resource configurations and allows you to automate the evaluation of recorded configurations against desired configurations using AWS Config Rules. If a resource violates a rule, AWS Config flags the resource and the rule as noncompliant. [Source](https://aws.amazon.com/config/)

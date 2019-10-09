@@ -1,3 +1,12 @@
+# Two Years?
+
+![2 Years](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/course-intro/course-intro-integrate-button.jpg)
+
+![11](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/course-intro/course-intro-11.jpg)
+
+
+# Continuous Compliance on AWS course
+
 This course is most useful if you're a software developer or a security & compliance professional who wants to integrate compliance into every facet of the software development and delivery process. It assumes you have a working knowledge of AWS and programming experience and want to make compliance ubiquitous across all your systems.
 
 In this course, you'll learn how to automate compliance on AWS using [AWS Developer Tools](https://aws.amazon.com/products/developer-tools/) and [AWS Management & Governance](https://aws.amazon.com/products/management-tools/) services. The focus of the course is on how to apply continuous delivery to compliance and not on software architectures.
@@ -9,10 +18,15 @@ The Continuous Compliance on AWS course has a heavy focus on the *use* of AWS De
   * [AWS CodeBuild](https://aws.amazon.com/codebuild/) - a fully-managed service for building and testing code
   * [AWS Config](https://aws.amazon.com/config/) & Config Rules - a fully-managed service for tracking resource inventory and changes. AWS Config Rules checks whether changes violate any of the conditions in your rules.
 
+# Examples
+
 All of the examples in this course are automated via AWS CloudFormation. AWS CodePipeline is the service used for continuous delivery of compliance checks in this course. All of the examples are available from a GitHub repository that will be referenced throughout this course: https://github.com/PaulDuvall/aws-compliance-workshop/.
+
+# Fees
 
 If you launch all of the sample solutions and then terminate the resources after one day, you will spend less than $15 on AWS fees for the use of the AWS services. While the course predominantly uses AWS tools, there will be some third-party integrations and open-source tools incorporated into the examples. You can [fork](https://github.com/PaulDuvall/aws-compliance-workshop/fork) the GitHub repository to make your own changes.
 
+# Lessons
 In [Lesson 1](Automating-AWS-Resources), Automating AWS Resources, you will describe core AWS CloudFormation components and its benefits, access the CloudFormation Documentation, access the CloudFormation Console, describe key AWS CDK Features, describe core AWS CodePipeline components and its benefits, use the CodePipeline console, and launch a CloudFormation stack that deploys a simple deployment pipeline.
 
 In [Lesson 2](Preventive-Controls), Preventive Controls, you will describe cfn_nag, describe SQL Injection and Cross-Site Scripting, run cfn_nag from the command line, and configure cfn_nag to run from CodePipeline
@@ -26,6 +40,8 @@ In [Lesson 5](Automated-Remediation), Automated Remediation, you will describe B
 In [Lesson 6](Continuous-Compliance), Continuous Compliance, you will describe detection and remediation problem statement, describe encryption detection and remediation workflow, create CloudFormation template for Automated AWS Config Rules, and create deployment pipeline for encryption detection and remediation workflow.
 
 ## The current state of compliance
+
+![Typical Scenario](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/course-intro/course-intro-integrate-button.jpg)
 
 How does compliance work in many organizations? From what I’ve seen, it might look something like this:
 
