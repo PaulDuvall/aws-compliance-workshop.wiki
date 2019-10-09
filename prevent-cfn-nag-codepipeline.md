@@ -271,6 +271,13 @@ View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/co
 1. Once the CloudFormation stack is successful, select the checkbox next to the stack and click the **Outputs** tab. 
 1. From **Outputs**, click on the **PipelineUrl** output to open the pipeline in AWS CodePipeline
 
+# Fix the build 
+
+1. Go to the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/cfn-nag-pipeline/browse?region=us-east-1)
+2. Open `buildspec.yml` and change from `` to volume-encrypted.yml and save the file
+3. Go back to the [pipeline](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1) you created and watch the change.
+
+
 
 # Additional Resources
 
