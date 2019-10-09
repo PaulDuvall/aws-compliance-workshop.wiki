@@ -2,8 +2,6 @@
 
 *Objective: Learn how to create an AWS Chatbot for recommendations*
 
-> @todo: Here's a hint
-
 ![AWS Chatbot](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-aws-chatbot.png
 )
 
