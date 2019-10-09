@@ -4,8 +4,12 @@
 
 Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
 
-
-1. From AWS Cloud9, create a new file: `touch pipeline-example.yml`
+1. From AWS Cloud9, create directory and file:
+```
+mkdir lesson1
+cd lesson1
+touch pipeline-example.yml
+```
 2. Open the file and paste the template configuration below and save.
 
 ```
