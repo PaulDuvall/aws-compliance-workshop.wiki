@@ -23,8 +23,10 @@ wget https://s3.amazonaws.com/paulduvall.io/ccoa-workshop/ccoa-lesson2-examples.
 ```
 
 3. Sync files to S3
+
+Run the command below (replacing `random-4char-string`)
 ```
-aws s3 sync s3://ccoa-random-4char-string-lesson2 /home/ec2-user/environment/lesson2
+aws s3 sync /home/ec2-user/environment/lesson2 s3://ccoa-random-4char-string-lesson2
 ```
 
 4. From AWS Cloud9, create a new file: `touch cfn-nag-pipeline.yml`
