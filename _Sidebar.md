@@ -30,7 +30,7 @@
   * [Lesson 4 Quiz](Lesson-4-Quiz)
   * Break and Q&A (10 min)
 * [**Lesson 5: Automated Remediation**](remediation-intro)
-  * [*5.1 Describe built-in automatic remediations](remediation-description)
+  * [5.1 Describe built-in automatic remediations](remediation-description)
   * [5.2 EXERCISE: Run an AWS Config Rule auto remediation routine](remediation-exercise-config-rule)
   * [Lesson 5 Quiz](Lesson-5-Quiz)
 * [**Lesson 6: Continuous Compliance**](compliance-intro)
