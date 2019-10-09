@@ -10,10 +10,9 @@ The exercices you'll go through will be to run auto remediations based on AWS re
 
 ![CloudWatch Event Remediation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-cwe-s3-remediation.png)
 
-## Amazon Inspector Remediation Scenario
+![Remediation SSM Automation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-ssm-automation.png)
 
-@todo
-
+![Remediation Lambda](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-lambda.png)
 
 
 # More Information
