@@ -129,7 +129,7 @@ touch lesson6-eip-cfn-nag-pipeline.yml
 ```
 ---
 AWSTemplateFormatVersion: '2010-09-09'
-Description: CodePipeline with cfn_nag and EIP
+Description: CodePipeline with cfn_nag
 Parameters:
   EmailAddress:
     Description: Email Address for sending SNS notifications for CodeCommit
@@ -149,8 +149,6 @@ Parameters:
     Type: String
     Default: ccoa-workshop/ccoa-lesson2-examples.zip
 Resources:
-  MyEIP:
-    Type: AWS::EC2::EIP
   MySNSTopic:
     Type: AWS::SNS::Topic
     Properties:
@@ -348,14 +346,14 @@ Outputs:
     Description: CodePipeline URL
 ```
 
-6. Run the CloudFormation stack that creates an Elastic IP Address and Pipeline (replacing `youremailaddress@example.com`):
+6. Run the CloudFormation stack that creates a Pipeline (replacing `youremailaddress@example.com`):
 
 ```
 aws cloudformation create-stack --stack-name lesson6-eip-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/lesson6/lesson6-eip-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=youremailaddress@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=paulduvall.io ParameterKey=CodeCommitS3Key,ParameterValue=ccoa-workshop/ccoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 7. Go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
-8. Click **Allocate new address**
+8. Click **Allocate new address** (and create a few of theses)
 9. Choose from the **Amazon pool** and click **Allocate**
 
 12. Run the EIP Config Rule Remediation stack:
