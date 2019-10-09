@@ -6,8 +6,8 @@ Review and ensure you've setup your [development environment](https://github.com
 
 1. From AWS Cloud9, create directory and file:
 ```
-mkdir lesson1
-cd lesson1
+mkdir ~/environment/lesson1
+cd ~/environment/lesson1
 touch pipeline-example.yml
 ```
 2. Open the file and paste the template configuration below and save.
