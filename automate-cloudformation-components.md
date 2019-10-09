@@ -95,7 +95,7 @@ aws cloudformation describe-stacks --stack-name simple-stack --query 'Stacks[0].
 
 ## SDK
 
-Here's an example:
+Here's an example using the [Node.js SDK for AWS](https://aws.amazon.com/sdk-for-node-js/):
 
 ```
 var AWS = require('aws-sdk');
