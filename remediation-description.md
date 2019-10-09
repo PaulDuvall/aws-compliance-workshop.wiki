@@ -6,11 +6,16 @@ You can configure AWS to run automatic remediations based on a schedule or based
 
 The exercices you'll go through will be to run auto remediations based on AWS resource changes detected by AWS Config Rules which trigger AWS Systems Manager Automation documents to modify the resource so that it's compliant. 
 
-## CloudWatch Event Rules Scenario
+## CloudWatch Event Rules Lambda Remediation cenario
 
 ![CloudWatch Event Remediation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-cwe-s3-remediation.png)
 
+## CloudWatch Event Rules SSM Automation Remediation Scenario
+
 ![Remediation SSM Automation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-ssm-automation.png)
+
+## CloudWatch Event Rules Lambda Remediation Scenario
+
 
 ![Remediation Lambda](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-lambda.png)
 
