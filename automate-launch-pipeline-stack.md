@@ -29,11 +29,11 @@ Parameters:
   CodeCommitS3Bucket:
     Description: S3 bucket that holds zip of source code for CodeCommit Repo
     Type: String
-    Default: pmd-initial-code-for-codecommit
+    Default: paulduvall.io
   CodeCommitS3Key:
     Description: zipfile key located in CodeCommitS3Bucket 
     Type: String
-    Default: readme.zip
+    Default: ccoa-workshop/ccoa-lesson1-examples.zip
 Resources:
   MySNSTopic:
     Type: AWS::SNS::Topic
@@ -214,7 +214,7 @@ aws cloudformation create-stack --stack-name pipeline-example --template-body fi
 
 # Launch the Deployment Pipeline
 
-1. Once the CloudFormation stack is successful, select the checkbox next to the stack and click the **Outputs** tab. 
+1. Once the [CloudFormation stack](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/) is successful, select the checkbox next to the stack and click the **Outputs** tab. 
 1. From **Outputs**, click on the **PipelineUrl** output. 
 
 # Get pipeline metdata
