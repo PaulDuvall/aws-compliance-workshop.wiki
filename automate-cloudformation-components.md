@@ -86,7 +86,7 @@ aws cloudformation describe-stacks --stack-name simple-stack --query 'Stacks[0].
 1. Click **Create stack**
 1. In the **Amazon S3 URL** field, enter `https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml`
 1. Click **Next**
-1. Enter a **Stack name** (e.g. `simple-stack`) and click **Next**
+1. Enter a **Stack name** (e.g. `simple-stack-2`) and click **Next**
 1. Click **Next**
 1. Click **Create stack** and wait for the stack to launch.
 
