@@ -219,6 +219,10 @@ aws cloudformation create-stack --stack-name pipeline-example --template-body fi
 
 # Get pipeline metdata
 
+Get the generated pipeline name by going to [CodePipeline Console](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1)
+
+From AWS Cloud9 terminal, type the folowing (replacing `pipeline-example`):
+
 ```
 aws codepipeline get-pipeline --name pipeline-example
 ```
