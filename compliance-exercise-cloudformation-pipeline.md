@@ -348,6 +348,18 @@ Outputs:
     Description: CodePipeline URL
 ```
 
+6. Run the EIP Pipeline CloudFormation stack (replacing `youremailaddress@example.com`):
+
+```
+aws cloudformation create-stack --stack-name lesson6-eip-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/lesson6/lesson6-eip-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=youremailaddress@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=paulduvall.io ParameterKey=CodeCommitS3Key,ParameterValue=ccoa-workshop/ccoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+```
+
+7. Run the EIP Config Rule Remediation stack (replacing `youremailaddress@example.com`):
+
+```
+aws cloudformation create-stack --stack-name lesson6-eip-remediation --template-body file:///home/ec2-user/environment/lesson6/lesson6-eip-remediation.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+```
+
 # Additional Exercises
 
 ## Create CloudFormation stack for CloudTrail Log File Validation Config Rule
