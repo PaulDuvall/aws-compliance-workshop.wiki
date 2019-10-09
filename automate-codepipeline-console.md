@@ -27,12 +27,12 @@ wget https://s3.amazonaws.com/paulduvall.io/ccoa-workshop/ccoa-lesson1-examples.
 5. Unzip zip file and remove it
 ```
 unzip ccoa-lesson1-examples.zip
-sudo rm -rf ccoa-lesson1-examples.zip
+sudo rm -rf ccoa-lesson1-examples.zip .DS_Store 
 ```
 6. Add and commit files to your CodeCommit repo
 ```
 git add .
-git commit -am "initial commit of sample files"
+git commit -am "initial commit of lesson1 files"
 git push
 ```
 
