@@ -18,7 +18,7 @@
   * [Lesson 2 Quiz](Lesson-2-Quiz)
   * Break and Q&A (10 min)
 * [**Lesson 3: Detective Controls**](detect-intro)
-  * [*3.1 Describe AWS Config and Config Rules](detect-about-aws-config)
+  * [3.1 Describe AWS Config and Config Rules](detect-about-aws-config)
   * [3.2 EXERCISE: Setup AWS Config Rules via console](detect-about-managed-config-rules)
   * [3.3 EXERCISE: Run Managed Config Rules from the console](detect-exercise-run-managed-config-rules-console)
   * [3.4 EXERCISE: Run Managed Config Rules using CloudFormation](detect-exercise-run-managed-config-rules-cloudformation)
