@@ -4,6 +4,8 @@
 
 Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
 
+# Additional Exercises
+
 ## Create CloudFormation stack for CloudTrail Log File Validation Config Rule
 
 1. Change directory: 
