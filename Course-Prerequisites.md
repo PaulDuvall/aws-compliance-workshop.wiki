@@ -44,7 +44,7 @@ For more information on setting IAM permissions, see [Actions, Resources, and Co
 
 1. If you don't have a GitHub account, create a free one by going to [GitHub Signup](https://github.com/signup/). Make a note of the userid you created (will refer to as `YOURGITHUBUSERID`)
 1. [Login](https://github.com/login) to your GitHub account.
-1. Go to the [aws-compliance-workshop](https://github.com/stelligent/aws-compliance-workshop) GitHub repository.
+1. Go to the [aws-compliance-workshop](https://github.com/paulduvall/aws-compliance-workshop) GitHub repository.
 1. Click the **Fork** button. A message will display "Where do you want to fork this to?".
 1. Click on the button that displays Fork to `YOURGITHUBUSERID`.
 1. The command for cloning the aws-compliance-workshop GitHub repository will look something like this -
