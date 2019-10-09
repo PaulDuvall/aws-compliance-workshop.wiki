@@ -75,9 +75,7 @@ Outputs:
 Here's an example using the AWS CLI called from the Cloud9 terminal: 
 
 ```
-aws cloudformation create-stack --stack-name simple-stack --template-url \\
- https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml \\
- --capabilities CAPABILITY_NAMED_IAM
+aws cloudformation create-stack --stack-name simple-stack --template-url https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml --capabilities CAPABILITY_NAMED_IAM
 
 aws cloudformation describe-stacks --stack-name simple-stack --query 'Stacks[0].Outputs[?OutputKey==`SourceQueueARN`].OutputValue' --output text
 ```
