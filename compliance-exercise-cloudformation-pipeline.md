@@ -356,7 +356,7 @@ aws cloudformation create-stack --stack-name lesson6-eip-cfn-nag-pipeline --temp
 
 7. Verify the Elastic IP Address has been created by not allocated by going to [Elastic IPs](https://console.aws.amazon.com/vpc/home?region=us-east-1#Addresses:sort=PublicIp) on the EC2 console
 
-8. Run the EIP Config Rule Remediation stack (replacing `youremailaddress@example.com`):
+8. Run the EIP Config Rule Remediation stack:
 
 ```
 aws cloudformation create-stack --stack-name lesson6-eip-remediation --template-body file:///home/ec2-user/environment/lesson6/lesson6-eip-remediation.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
