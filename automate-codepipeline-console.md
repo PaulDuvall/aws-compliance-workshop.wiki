@@ -21,7 +21,7 @@ git clone https://git-codecommit.us-east-1.amazonaws.com/v1/repos/codecommit-dem
 
 ```
 cd codecommit-demo
-wget https://s3.amazonaws.com/paulduvall.io/aws-compliance-workshop/ccoa-workshop/ccoa-lesson1-examples.zip
+wget https://s3.amazonaws.com/paulduvall.io/ccoa-workshop/ccoa-lesson1-examples.zip
 ```
 
 5. Unzip zip file and remove it
