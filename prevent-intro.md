@@ -7,5 +7,5 @@ You'll learn how to use an open source framework called cfn_nag to prevent Cloud
 By the end of this lesson, you'll be able to:
   * [2.1 Describe cfn_nag](prevent-about-cfn-nag)
   * [2.2 Run cfn_nag from the command line](prevent-cfn-nag-cli)
-  * [2.4 Configure cfn_nag to run from CodePipeline](prevent-cfn-nag-codepipeline)
+  * [2.3 Configure cfn_nag to run from CodePipeline](prevent-cfn-nag-codepipeline)
   * [Lesson 2 Quiz](Lesson-2-Quiz)
