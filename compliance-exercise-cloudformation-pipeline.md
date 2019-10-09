@@ -354,13 +354,18 @@ Outputs:
 aws cloudformation create-stack --stack-name lesson6-eip-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/lesson6/lesson6-eip-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=youremailaddress@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=paulduvall.io ParameterKey=CodeCommitS3Key,ParameterValue=ccoa-workshop/ccoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
-7. Verify the Elastic IP Address has been created by not allocated by going to [Elastic IPs](https://console.aws.amazon.com/vpc/home?region=us-east-1#Addresses:sort=PublicIp) on the EC2 console
+7. Go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
+8. Click **Allocate new address**
+9. Choose from the **Amazon pool** and click **Allocate**
 
-8. Run the EIP Config Rule Remediation stack:
+12. Run the EIP Config Rule Remediation stack:
 
 ```
 aws cloudformation create-stack --stack-name lesson6-eip-remediation --template-body file:///home/ec2-user/environment/lesson6/lesson6-eip-remediation.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
+
+13. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
+14. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
 
 # Additional Exercises
 

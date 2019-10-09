@@ -10,7 +10,7 @@ Review and ensure you've setup your [development environment](https://github.com
 aws ssm list-documents --filters Key=DocumentType,Values=Automation
 ```
 
-## Manual Auto Remediation
+## Manual Auto Remediation (Example)
 
 ```
 
