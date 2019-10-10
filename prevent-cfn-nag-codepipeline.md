@@ -249,7 +249,7 @@ Outputs:
 From your Cloud9 terminal, type the following (replacing `youremailaddress@example.com` and `ccoa-random-4char-string-lesson2`):
 
 ```
-aws cloudformation create-stack --stack-name cfn-nag-pipeline --template-body file:///home/ec2-user/environment/lesson2/cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=youremailaddress@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=ccoa-random-4char-string-lesson2 --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name cfn-nag-pipeline --template-body file:///home/ec2-user/environment/lesson2/cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=youremailaddress@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 **Check the status**

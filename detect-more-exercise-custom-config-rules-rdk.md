@@ -12,9 +12,10 @@ aws s3 mb s3://config-rule-code-bucket-$(aws sts get-caller-identity --output te
 
 # Install the RDK
 
-Use the following commands to clone the AWS Config RDK on AWS Cloud9 (`cd ~/environment`)
+Use the following commands to clone the AWS Config RDK on AWS Cloud9:
 
 ```
+cd ~/environment
 pip install rdk --user
 rdk init
 ```
@@ -86,7 +87,7 @@ rdk sample-ci AWS::S3::Bucket
 
 2. If you want to run a local test of your rule, type:
 ```
-rdk test-local MyRule
+rdk test-local DesiredInstanceRule
 ```
 
 3. If you want to deploy a Managed Config Rule, here's an example:
