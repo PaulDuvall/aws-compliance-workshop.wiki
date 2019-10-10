@@ -12,9 +12,10 @@ aws s3 mb s3://config-rule-code-bucket-$(aws sts get-caller-identity --output te
 
 # Install the RDK
 
-Use the following commands to clone the AWS Config RDK on AWS Cloud9 (`cd ~/environment`)
+Use the following commands to clone the AWS Config RDK on AWS Cloud9:
 
 ```
+cd ~/environment
 pip install rdk --user
 rdk init
 ```
