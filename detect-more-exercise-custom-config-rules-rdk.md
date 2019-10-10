@@ -86,7 +86,7 @@ rdk sample-ci AWS::S3::Bucket
 
 2. If you want to run a local test of your rule, type:
 ```
-rdk test-local MyRule
+rdk test-local DesiredInstanceRule
 ```
 
 3. If you want to deploy a Managed Config Rule, here's an example:
