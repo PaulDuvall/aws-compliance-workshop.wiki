@@ -46,9 +46,3 @@ Welcome to the Continuous Compliance on AWS Workshop.
 
 
 <!-- /TOC -->
-
-# Notes
-
-* [CDK Python Reference](https://docs.aws.amazon.com/cdk/api/latest/python/index.html)
-```taskcat -c /home/ec2-user/environment/taskcat/examples/sample-taskcat-project/ci/taskcat.yml```
-* See [DevOps Essentials on AWS Quiz](https://docs.google.com/spreadsheets/d/1Tz0c2rBFLoAjSgsZu-sd5_DhWUBaNxhNqdAh6zYiw7w/) 
