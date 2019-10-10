@@ -44,5 +44,4 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [Lesson 6 Quiz](Lesson-6-Quiz)
 - [**Course Summary**](Course-Summary)
 
-
 <!-- /TOC -->
