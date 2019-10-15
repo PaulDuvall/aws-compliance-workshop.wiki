@@ -1,4 +1,4 @@
-# Lesson 2 - Preventive Controls
+# Lesson 2 - Learning Objectives
 
 In this lesson, you'll learn how to *prevent* infrastructure from being provisioned if there are any noncompliant rules.
 

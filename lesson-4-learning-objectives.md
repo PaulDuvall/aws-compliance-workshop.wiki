@@ -1,4 +1,4 @@
-## Lesson 4 - Detective Controls with Custom AWS Config Rules and CloudWatch Event Rules  
+# Lesson 4 - Learning Objectives
 
 By the end of this lesson, you'll be able to describe CloudWatch Event Rules and write your own custom Config Rule using the Rules Development Kit.
 
