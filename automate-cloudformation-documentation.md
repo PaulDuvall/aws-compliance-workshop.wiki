@@ -9,6 +9,9 @@ There's a [user guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/User
 # User Guide
 Review the AWS CloudFormation [user guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/).
 
+[AWS Resource and Property Types Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-template-resource-type-ref.html)
+
+
 Go to **Template Reference** and then **Resource and Property Reference**
 
 # API Reference
