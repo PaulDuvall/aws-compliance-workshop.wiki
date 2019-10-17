@@ -5,9 +5,9 @@ In this lesson, you'll learn the key components of AWS CloudFormation and AWS Co
 By the end of this lesson, you'll be able to:
   * [Describe core AWS CloudFormation components](automate-cloudformation-components)
   * [Describe the benefits of CloudFormation](automate-cloudformation-components#cloudformation-benefits)
-  * [Access the CloudFormation documentation](automate-cloudformation-documentation)
+  * [Access the CloudFormation documentation](automate-cloudformation-components#cloudformation-documentation)
   * [Access the CloudFormation console](automate-cloudformation-console)
   * [Describe core AWS CodePipeline components](automate-codepipeline-components)
-  * [Describe benefits of of CodePipeline](automate-codepipeline-benefits)
+  * [Describe benefits of of CodePipeline](automate-codepipeline-components#codepipeline-benefits)
   * [Use the CodePipeline Console](automate-codepipeline-console)
   * [Launch a CloudFormation stack that deploys a simple deployment pipeline](automate-launch-pipeline-stack)
