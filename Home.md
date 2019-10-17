@@ -32,7 +32,7 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [4.2 Describe CloudWatch Event Rules](detect-more-about-cloudwatch-event-rules) - 8 mins
     - [4.3 EXERCISE: Setup Custom Config Rules using the Rules Development Kit (RDK)](detect-more-exercise-custom-config-rules-rdk) - 12 mins
     - [Lesson 4 Quiz](Lesson-4-Quiz) - 2 mins
-- [** **Lesson 5: Automated Remediation**](remediation-intro) - **33 mins**
+- [**Lesson 5: Automated Remediation**](remediation-intro) - **33 mins**
     - [Learning objectives](lesson-5-learning-objectives) - 1 min
     - [5.1 Describe different ways to perform automatic remediations](remediation-description) - 6 mins
     - [5.2 EXERCISE: Run an AWS Config Rule auto remediation routine from the Console](remediation-exercise-config-rule-console) - 12 mins
