@@ -1,4 +1,4 @@
-# Lesson 1.8
+# Lesson 1.5
 
 *Objective: Launch a CloudFormation stack that launches a simple deployment pipeline to deploy an application*
 
