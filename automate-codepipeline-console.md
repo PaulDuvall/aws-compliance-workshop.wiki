@@ -1,4 +1,4 @@
-# Lesson 1.7
+# Lesson 1.4
 
 *Objective: Learn how to use the AWS CodePipeline Console*
 
