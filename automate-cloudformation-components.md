@@ -128,3 +128,43 @@ exports.handler = function(event, context) {
   });
 };
 ```
+
+# CloudFormation Benefits
+
+# Model it all
+AWS CloudFormation allows you to model your entire infrastructure in a text file. This template becomes the single source of truth for your infrastructure. This helps you to standardize infrastructure components used across your organization, enabling configuration compliance and faster troubleshooting.
+
+# Automate and deploy
+AWS CloudFormation provisions your resources in a safe, repeatable manner, allowing you to build and rebuild your infrastructure and applications, without having to perform manual actions or write custom scripts. CloudFormation takes care of determining the right operations to perform when managing your stack, and rolls back changes automatically if errors are detected.
+
+# It's just code
+Codifying your infrastructure allows you to treat your infrastructure as just code. You can author it with any code editor, check it into a version control system, and review the files with team members before deploying into production.
+
+[Source](https://aws.amazon.com/cloudformation/)
+
+# CloudFormation Documentation
+
+[AWS Documentation Hub](https://docs.aws.amazon.com/)
+
+Here's the [AWS CloudFormation Documentation](https://docs.aws.amazon.com/cloudformation).
+
+There's a [user guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/), [API Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/APIReference/), and [CLI](https://docs.aws.amazon.com/cli/latest/reference/cloudformation) documentation for CloudFormation. You can also visit [AWS Solutions](https://aws.amazon.com/solutions/) for production-ready solutions you can launch from CloudFormation.
+
+# User Guide
+Review the AWS CloudFormation [user guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/).
+
+[AWS Resource and Property Types Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-template-resource-type-ref.html)
+
+
+Go to **Template Reference** and then **Resource and Property Reference**
+
+# API Reference
+Review the AWS CloudFormation [API Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/APIReference/).
+
+# CLI Reference
+Review the [CLI](https://docs.aws.amazon.com/cli/latest/reference/cloudformation) documentation for CloudFormation.
+
+# AWS Solutions
+Review [AWS Solutions](https://aws.amazon.com/solutions/).
+
+![AWS Solutions](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-aws-solutions.png)
