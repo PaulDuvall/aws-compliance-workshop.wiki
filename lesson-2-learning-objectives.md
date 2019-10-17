@@ -6,5 +6,6 @@ You'll learn how to use an open source framework called cfn_nag to prevent Cloud
 
 By the end of this lesson, you'll be able to:
   * [Describe how cfn_nag can prevent security vulnerabilities from entering infrastructure](prevent-about-cfn-nag)
+  * [Describe how static analysis be used to check for security vulnerabilities in application code](prevent-about-cfn-nag)
   * [Run cfn_nag from the command line to check for security vulnerabilities](prevent-cfn-nag-cli)
   * [Configure cfn_nag to run from CodePipeline](prevent-cfn-nag-codepipeline)
