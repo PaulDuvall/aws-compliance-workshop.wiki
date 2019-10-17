@@ -30,7 +30,7 @@
   * [Lesson 4 Quiz](Lesson-4-Quiz)
 * [**Lesson 5: Automated Remediation**](remediation-intro)
   * [Learning objectives](lesson-5-learning-objectives)
-  * [5.1 Describe built-in automatic remediations](remediation-description)
+  * [5.1 Describe different ways to perform automatic remediations](remediation-description)
   * [5.2 EXERCISE: Run an AWS Config Rule auto remediation routine from Console](remediation-exercise-config-rule-console)
   * [5.3 EXERCISE: Run an AWS Config Rule auto remediation routine from CloudFormation](remediation-exercise-config-rule-cfn-pipeline)
   * [Lesson 5 Quiz](Lesson-5-Quiz)
