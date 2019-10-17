@@ -148,11 +148,23 @@ From your AWS Cloud9 terminal, type (replacing [mybucket](#create-an-s3-bucket) 
 
 ```
 aws s3 ls
-aws s3 rb s3://mybucket --force
-aws s3 rb s3://$(aws sts get-caller-identity --output text --query 'Account')-config-recorder-stack-awsconfig --force
-aws cloudformation list-stacks --stack-status-filter CREATE_COMPLETE
-aws cloudformation delete-stack --stack-name cfn-example
-aws cloudformation delete-stack --stack-name config-recorder-stack
+aws configure get region --output text
+aws configservice describe-configuration-recorders --region REGIONCODE
+aws configservice delete-configuration-recorder --configuration-recorder-name CONFIGRECORDERNAME --region REGIONCODE
+aws configservice describe-delivery-channels --region REGIONCODE
+aws configservice delete-delivery-channel --delivery-channel-name DELIVERYCHANNELNAME --region REGIONCODE
+aws s3 rb s3://ccoa-cloudtrail-$(aws sts get-caller-identity --output text --query 'Account') --force --region REGIONCODE
+aws s3 rb s3://ccoa-awsconfig-ccoa-config-cloudtrail-$(aws sts get-caller-identity --output text --query 'Account') --force --region REGIONCODE
+aws cloudformation delete-stack --stack-name ccoa-config-cloudtrail --region us-east-2 --region REGIONCODE
+aws s3 rb s3://ccoa-s3-write-violation-$(aws sts get-caller-identity --output text --query 'Account') --region REGIONCODE
+aws iam delete-policy --policy-arn arn:aws:iam::$(aws sts get-caller-identity --output text --query 'Account'):policy/ccoa-s3-write-policy --region REGIONCODE
+aws lambda delete-function --function-name "ccoa-s3-write-remediation" --region REGIONCODE
+aws configservice delete-config-rule --config-rule-name ccoa-s3-write-rule --region REGIONCODE
+aws events list-targets-by-rule --rule "ccoa-s3-write-cwe" --region REGIONCODE
+aws events remove-targets --rule "ccoa-s3-write-cwe" --ids "TARGETIDSFROMABOVE" --region REGIONCODE
+aws cloudformation list-stacks --stack-status-filter CREATE_COMPLETE --region REGIONCODE
+aws cloudformation delete-stack --stack-name cfn-example --region REGIONCODE
+aws cloudformation delete-stack --stack-name config-recorder-stack --region REGIONCODE
 ```
 
 # NOTE
