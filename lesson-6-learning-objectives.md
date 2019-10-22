@@ -4,5 +4,5 @@ By the end of this lesson, you'll put together preventive, detective, and remedi
 
 By the end of this lesson, you'll be able to:
 * [Describe a workflow for preventing, detection and remediation of noncompliant resources](compliance-description)
-* [Create a CloudFormation Template for Automated AWS Config Rules](compliance-exercise-cloudformation-config-rules)
-* [Create a Deployment Pipeline for detection and remediation workflow](compliance-exercise-cloudformation-pipeline)
+* [Manually provision an automatic remediation solution using Config Rules, CloudWatch Event Rules, and Lambda](compliance-exercise-cloudformation-config-rules)
+* [Create a Deployment Pipeline for detection and remediation workflow using CloudFormation and CodePipeline](compliance-exercise-cloudformation-pipeline)

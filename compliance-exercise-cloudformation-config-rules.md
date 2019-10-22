@@ -2,6 +2,7 @@
 
 *Objective: Run an AWS Config Rule auto remediation routine from the Console*
 
+
 Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
 
 # Autoremediate from the AWS Console
