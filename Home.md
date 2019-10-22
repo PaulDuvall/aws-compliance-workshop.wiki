@@ -35,7 +35,7 @@ Welcome to the Continuous Compliance on AWS Workshop.
 - [**Lesson 5: Automated Remediation**](remediation-intro) - **36 mins**
     - [Learning objectives](lesson-5-learning-objectives) - 1 min
     - [5.1 Describe different ways to perform automatic remediations](remediation-description) - 6 mins
-    - [5.2 EXERCISE: Run an AWS Config Rule auto remediation routine from the Console](remediation-exercise-config-rule-ssm) - 12 mins
+    - [5.2 EXERCISE: Run an AWS Config Rule auto remediation routine from the AWS Console](remediation-exercise-config-rule-ssm) - 12 mins
     - [5.3 EXERCISE: Run an AWS Config Rule auto remediation routine from CloudFormation](remediation-exercise-config-rule-cfn-pipeline) - 15 mins
     - [Lesson 5 Quiz](Lesson-5-Quiz) - 2 mins
 - [**Lesson 6: Continuous Compliance**](compliance-intro) - **36 mins**
