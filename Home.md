@@ -40,7 +40,7 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [Lesson 5 Quiz](Lesson-5-Quiz) - 2 mins
 - [**Lesson 6: Continuous Compliance**](compliance-intro) - **36 mins**
     - [Learning objectives](lesson-6-learning-objectives) - 1 min
-    - [6.1 Describe detection and remediation workflow](compliance-description) - 8 mins
+    - [6.1 Describe prevention, detection and remediation workflow](compliance-description) - 8 mins
     - [6.2 EXERCISE: Automatically Remediate Noncompliant AWS Resources from the Console](compliance-exercise-cloudformation-config-rules) - 10 mins
     - [6.3 EXERCISE: Create deployment pipeline for detection and remediation workflow](compliance-exercise-cloudformation-pipeline) - 15 mins
     - [Lesson 6 Quiz](Lesson-6-Quiz) - 2 mins
