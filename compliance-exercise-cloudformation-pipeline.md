@@ -3,8 +3,7 @@
 *Objective: Create a deployment pipeline for prevention, detection and remediation workflow*
 
 
-
-### CloudFormation Template
+## CloudFormation Template
 
 In this section, I’ll highlight a few code snippets from the CloudFormation template that automates the provisioning of the AWS Developer Tools stack along with other resources including Config, IAM, and S3. You can find a link to the CloudFormation template at the bottom of this post.
 CodeBuild
