@@ -8,7 +8,6 @@ Review and ensure you've setup your [development environment](https://github.com
 # Autoremediate from the AWS Console
 
 ## Create an S3 Bucket for CloudTrail Trail
-`ccoa-cloudtrail-ACCOUNTID`
 1. Go to the [S3](https://console.aws.amazon.com/s3/) console
 2. Click the **Create bucket** button
 3. Enter `ccoa-cloudtrail-ACCOUNTID` in the **Bucket name** field (replacing `ACCOUNTID` with your account id)
@@ -17,7 +16,6 @@ Review and ensure you've setup your [development environment](https://github.com
 6. Click **Create bucket** on the *Review* screen
 
 ## Create a CloudTrail Trail
-`ccoa-cloudtrail`
 1. Go to the [CloudTrail](https://console.aws.amazon.com/cloudtrail/) console
 2. Click the **Create trail** button
 3. Enter **ccoa-cloudtrail** in the *Trail name* field
@@ -46,7 +44,6 @@ NOTE: If you've already enabled Config on your AWS account, you do not need to g
 NOTE: This creates a Config Delivery Channel
 
 ## Create an S3 Bucket in violation
-`ccoa-s3-write-violation-ACCOUNTID`
 1. Go to the [S3](https://console.aws.amazon.com/s3/) console
 2. Click the **Create bucket** button
 3. Enter `ccoa-s3-write-violation-ACCOUNTID` in the **Bucket name** field (replacing `ACCOUNTID` with your account id)
@@ -84,7 +81,6 @@ NOTE: This creates a Config Delivery Channel
 You'll receive this message: *You have provided public access to this bucket. We highly recommend that you never grant any kind of public access to your S3 bucket.*
 
 ## Create an IAM Policy and Role for Lambda
-`ccoa-s3-write-policy`
 1. Go to the [IAM](https://console.aws.amazon.com/iam/) console
 2. Click on **Policies**
 3. Click **Create policy**
@@ -125,7 +121,6 @@ You'll receive this message: *You have provided public access to this bucket. We
 17. Click the **Create role** button
 
 ## Create a Lambda function
-`ccoa-s3-write-remediation`
 1. Go to the [Lambda](https://console.aws.amazon.com/lambda/) console
 2. Click the **Create function** button
 3. Keep the *Author from scratch* radio button selected and enter `ccoa-s3-write-remediation` in the *Function name* field
@@ -170,7 +165,6 @@ for (var i = 0, len = resource.length; i < len; i++) {
 
 
 ## Create a Config Rule (Managed Rule which runs Lambda function)
-`ccoa-s3-write-rule`
 1. Go to the [Config](https://console.aws.amazon.com/config/) console
 2. Click **Rules**
 3. Click the **Add rule** button
@@ -185,7 +179,6 @@ for (var i = 0, len = resource.length; i < len; i++) {
 12. Click the **Save** button
 
 ## Cloudwatch Event Rule
-`ccoa-s3-write-cwe`
 1. Go to the [CloudWatch](https://console.aws.amazon.com/cloudwatch/) console
 2. Click on **Rules**
 3. Click the **Create rule** button
@@ -238,5 +231,3 @@ for (var i = 0, len = resource.length; i < len; i++) {
 * [AWS::Config::ConfigRule properties](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-config-configrule.html#aws-resource-config-configrule-properties)
 * [Start Automation Execution Examples](https://docs.aws.amazon.com/cli/latest/reference/ssm/start-automation-execution.html#examples)
 * [AWS-ReleaseElasticIP](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-aws-releaseelasticip.html) SSM Automation
-
-
