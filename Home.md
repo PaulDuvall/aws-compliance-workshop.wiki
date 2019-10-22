@@ -38,11 +38,11 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [5.2 EXERCISE: Run an AWS Config Rule auto remediation routine from the Console](remediation-exercise-config-rule-ssm) - 12 mins
     - [5.3 EXERCISE: Run an AWS Config Rule auto remediation routine from CloudFormation](remediation-exercise-config-rule-cfn-pipeline) - 15 mins
     - [Lesson 5 Quiz](Lesson-5-Quiz) - 2 mins
-- [**Lesson 6: Continuous Compliance**](compliance-intro) - **33 mins**
+- [**Lesson 6: Continuous Compliance**](compliance-intro) - **36 mins**
     - [Learning objectives](lesson-6-learning-objectives) - 1 min
     - [6.1 Describe detection and remediation workflow](compliance-description) - 8 mins
-    - [6.2 EXERCISE: Create CloudFormation template for AWS Config Settings](compliance-exercise-cloudformation-config-rules) - 10 mins
-    - [6.3 EXERCISE: Create deployment pipeline for detection and remediation workflow](compliance-exercise-cloudformation-pipeline) - 12 mins
+    - [6.2 EXERCISE: Automatically Remediate Noncompliant AWS Resources from the Console](compliance-exercise-cloudformation-config-rules) - 10 mins
+    - [6.3 EXERCISE: Create deployment pipeline for detection and remediation workflow](compliance-exercise-cloudformation-pipeline) - 15 mins
     - [Lesson 6 Quiz](Lesson-6-Quiz) - 2 mins
 - [**Course Summary**](Course-Summary) - **3 mins**
 
