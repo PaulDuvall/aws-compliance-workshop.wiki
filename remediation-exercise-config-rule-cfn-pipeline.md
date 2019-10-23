@@ -538,10 +538,10 @@ cd ~/environment/ccoa
 2. Create a new file 
 
 ```
-touch ccoa-lessson5-cloudtrail.yml
+touch ccoa-lesson5-cloudtrail.yml
 ```
 
-3. Paste the contents of the CloudFormation template into **ccoa-lessson5-cloudtrail.yml** and save the file 
+3. Paste the contents of the CloudFormation template into **ccoa-lesson5-cloudtrail.yml** and save the file 
 
 ```
 ---
@@ -599,13 +599,13 @@ Conditions: {}
 From your AWS Cloud9 environment, run the following command:
 
 ```
-aws cloudformation create-stack --stack-name ccoa-lessson5-cloudtrail --template-body file:///home/ec2-user/environment/ccoa/ccoa-lessson5-cloudtrail.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name ccoa-lesson5-cloudtrail --template-body file:///home/ec2-user/environment/ccoa/ccoa-lesson5-cloudtrail.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 ### Check CloudFormation stack status
 
 ```
-aws cloudformation describe-stacks --stack-name ccoa-lessson5-cloudtrail
+aws cloudformation describe-stacks --stack-name ccoa-lesson5-cloudtrail
 ```
 
 or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/)
