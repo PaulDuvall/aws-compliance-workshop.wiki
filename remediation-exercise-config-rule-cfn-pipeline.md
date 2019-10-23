@@ -340,7 +340,7 @@ Outputs:
 aws cloudformation create-stack --stack-name lesson5-eip-pipeline --template-body file:///home/ec2-user/environment/ccoa/lesson5-eip-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
-7. Go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
+7. Once the CloudFormation stack has completed sucessfully, go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
 8. Click **Allocate new address** (and create a few of theses)
 9. Choose from the **Amazon pool** and click **Allocate**
 
