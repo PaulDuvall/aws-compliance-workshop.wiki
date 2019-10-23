@@ -9,7 +9,7 @@ Review and ensure you've setup your [development environment](https://github.com
 1. From AWS Cloud9, create a new file: `
 ```
 cd ~/environment/ccoa
-touch config-rules-s3.yml
+touch ccoa-config-rules-s3.yml
 ```
 1. Open the file and paste the template configuration below and save.
 
@@ -32,12 +32,12 @@ Resources:
 # Launch the CloudFormation stack from the CLI
 
 ```
-aws cloudformation create-stack --stack-name config-rules-s3 --capabilities CAPABILITY_NAMED_IAM --disable-rollback --template-body file:///home/ec2-user/environment/ccoa/config-rules-s3.yml
+aws cloudformation create-stack --stack-name ccoa-config-rules-s3 --capabilities CAPABILITY_NAMED_IAM --disable-rollback --template-body file:///home/ec2-user/environment/ccoa/ccoa-config-rules-s3.yml
 ```
 
 **Check the status**
 
-```aws cloudformation describe-stacks --stack-name config-rules-s3```
+```aws cloudformation describe-stacks --stack-name ccoa-config-rules-s3```
 
 # View AWS Config Rules Dashboard
 
