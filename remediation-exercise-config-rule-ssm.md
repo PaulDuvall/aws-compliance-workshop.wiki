@@ -29,6 +29,38 @@ Review and ensure you've setup your [development environment](https://github.com
 6. Click **Next: Review**
 7. Type `ccoa-ssm-role` for the **Role name** and click **Create role**
 8. Select the role and copy the **Role ARN** to use later
+9. Add two inline policies:
+
+ReleaseElasticIPPermissions
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Action": "ec2:ReleaseAddress",
+            "Resource": "*",
+            "Effect": "Allow",
+            "Sid": "ReleaseElasticIPPermissions"
+        }
+    ]
+}
+```
+
+passRole
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Action": [
+                "iam:PassRole"
+            ],
+            "Resource": "arn:aws:iam::ACCOUNTID:role/ccoa-ssm-role",
+            "Effect": "Allow"
+        }
+    ]
+}
+```
 
 ## Event Pattern
 
