@@ -69,6 +69,7 @@ Review and ensure you've setup your [development environment](https://github.com
 {"eip_allocid":"$.detail.resourceId"}
 ```
 ```
-{"AllocationId":[<eip_allocid>],"AutomationAssumeRole":["arn:aws:iam::ACCOUNTID:role/ccoa-lesson5-eip-AutoRemediationIamRole-WRZRIJ26LL1O"]}
+{"AllocationId":[<eip_allocid>],"AutomationAssumeRole":["arn:aws:iam::ACCOUNTID:role/ccoa-ssm-role"]}
 ```
 4. Use existing role (and use the role you created)
+5. `ccoa-cwe-eip-rule`
