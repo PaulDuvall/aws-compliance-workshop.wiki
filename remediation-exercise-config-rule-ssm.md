@@ -26,6 +26,10 @@ Review and ensure you've setup your [development environment](https://github.com
 
 # Create a CloudWatch Event Rule
 
+1. Go to [Amazon CloudWatch](https://console.aws.amazon.com/cloudwatch/)
+2. Click on **Rules**
+3. Click on **Add Rule**
+
 ## Event Pattern
 ```
 {
