@@ -346,10 +346,10 @@ Outputs:
     Description: CodePipeline URL
 ```
 
-6. Run the CloudFormation stack that creates a Pipeline (replacing `youremailaddress@example.com`):
+6. Run the CloudFormation stack that creates a Pipeline (replacing `you@example.com`):
 
 ```
-aws cloudformation create-stack --stack-name lesson5-eip-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/lesson5/lesson5-eip-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=youremailaddress@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name lesson5-eip-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/lesson5/lesson5-eip-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 7. Go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.

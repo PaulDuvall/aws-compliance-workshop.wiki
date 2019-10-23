@@ -206,10 +206,10 @@ Outputs:
 ```
 # Launch the CloudFormation stack from the CLI
 
-From your Cloud9 terminal, type the following (replacing `youremailaddress@example.com` and `mybucket`):
+From your Cloud9 terminal, type the following (replacing `you@example.com` and `mybucket`):
 
 ```
-aws cloudformation create-stack --stack-name pipeline-example --template-body file:///home/ec2-user/environment/lesson1/pipeline-example.yml --parameters ParameterKey=EmailAddress,ParameterValue=youremailaddress@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=paulduvall.io ParameterKey=CodeCommitS3Key,ParameterValue=ccoa-workshop/ccoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name pipeline-example --template-body file:///home/ec2-user/environment/lesson1/pipeline-example.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=paulduvall.io ParameterKey=CodeCommitS3Key,ParameterValue=ccoa-workshop/ccoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 # Launch the Deployment Pipeline
