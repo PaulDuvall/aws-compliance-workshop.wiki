@@ -40,7 +40,7 @@ For more information on setting IAM permissions, see [Actions, Resources, and Co
 1. Review best practices and select **Create environment**
 1. Once your Cloud environment has been launched, open a new terminal in Cloud9.
 
-# Fork the aws-compliance-workshop GitHub repository
+# Fork the aws-compliance-workshop GitHub repository (OPTIONAL)
 
 1. If you don't have a GitHub account, create a free one by going to [GitHub Signup](https://github.com/signup/). Make a note of the userid you created (will refer to as `YOURGITHUBUSERID`)
 1. [Login](https://github.com/login) to your GitHub account.
@@ -51,7 +51,7 @@ For more information on setting IAM permissions, see [Actions, Resources, and Co
 `git clone https://github.com/YOURGITHUBUSERID/aws-compliance-workshop.git`
 1. After cloning the repo locally, you can change your directory: `cd aws-compliance-workshop`
 
-# Create an OAuth token in GitHub
+# Create an OAuth token in GitHub (OPTIONAL)
 
 To integrate with GitHub, AWS CodePipeline uses OAuth tokens. Go to [GitHub's Token Settings](https://github.com/settings/tokens) to generate your token and ensure you enable the following two scopes:.
 
@@ -133,11 +133,20 @@ For example: `ccoa-n8hc`
 Create a globally-unique S3 bucket based on [AWS Resource Naming](#aws-resource-naming)
 
 ```
-aws s3 mb s3://ccoa-random-4char-string --region us-east-1
+aws s3 mb s3://ccoa-$(aws sts get-caller-identity --output text --query 'Account') --region $(aws configure get region --output text)
 ```
 
 Take note of this bucket name as you'll be using it throughout the course. We'll refer to this bucket as `mybucket` elsewhere. 
 
+## Create a working area in Cloud9
+
+For the examples in this course, you'll create a working folder by typing these commands in Cloud9:
+```
+sudo rm -rf ~/environment/ccoa
+mkdir ~/environment/ccoa
+```
+
+All of the lessons assume that you've created this directory.
 
 
 # Cleanup

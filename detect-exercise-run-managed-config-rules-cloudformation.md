@@ -8,8 +8,6 @@ Review and ensure you've setup your [development environment](https://github.com
 
 1. From AWS Cloud9, create a new file: `
 ```
-sudo rm -rf ~/environment/ccoa
-mkdir ~/environment/ccoa
 cd ~/environment/ccoa
 touch config-rules-s3.yml
 ```
