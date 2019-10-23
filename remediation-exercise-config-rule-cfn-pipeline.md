@@ -15,10 +15,10 @@ cd ~/environment/ccoa
 2. Create a new file 
 
 ```
-touch lesson5-eip-remediation.yml
+touch ccoa-lesson5-eip.yml
 ```
 
-3. Paste the contents of the CloudFormation template into `lesson5-eip-remediation.yml` and save the file 
+3. Paste the contents of the CloudFormation template into `ccoa-lesson5-eip.yml` and save the file 
 
 ```
 AWSTemplateFormatVersion: '2010-09-09'
@@ -122,10 +122,10 @@ Conditions: {}
 
 ```
 cd ~/environment/ccoa
-touch lesson5-eip-pipeline.yml
+touch ccoa-lesson5-pipeline.yml
 ```
 
-5. Paste the contents of the CloudFormation template into **lesson5-eip-pipeline.yml** and save the file 
+5. Paste the contents of the CloudFormation template into **ccoa-lesson5-pipeline.yml** and save the file 
 
 ```
 ---
@@ -337,21 +337,20 @@ Outputs:
 6. Run the CloudFormation stack that creates a Pipeline (replacing `you@example.com`):
 
 ```
-aws cloudformation create-stack --stack-name lesson5-eip-pipeline --template-body file:///home/ec2-user/environment/ccoa/lesson5-eip-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name ccoa-lesson5-pipeline --template-body file:///home/ec2-user/environment/ccoa/ccoa-lesson5-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 7. Once the CloudFormation stack has completed sucessfully, go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
 8. Click **Allocate new address** (and create a few of theses)
 9. Choose from the **Amazon pool** and click **Allocate**
-
-12. Run the EIP Config Rule Remediation stack:
+10. Run the EIP Config Rule Remediation stack:
 
 ```
-aws cloudformation create-stack --stack-name lesson5-eip-remediation --template-body file:///home/ec2-user/environment/ccoa/lesson5-eip-remediation.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name ccoa-lesson5-eip --template-body file:///home/ec2-user/environment/ccoa/ccoa-lesson5-eip.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
-13. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
-14. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
+11. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
+12. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
 
 # Additional Exercises
 
@@ -366,166 +365,7 @@ aws ssm list-documents --filters Key=DocumentType,Values=Automation
 ```
 
 aws ssm start-automation-execution --document-name AWS-EnableCloudTrail --parameters TrailName=my-trail,S3BucketName=mybucket,AutomationAssumeRole=arn:aws:iam::123456789012:role/AutomationRole
-
 ```
-
-## Create CloudFormation stack for Elastic IP Address Config Rule
-
-
-1. Change directory:
-
-```
-cd ~/environment/ccoa
-```
-
-3. Create a new file 
-
-```
-touch ec2-lesson5-eip-remediation.yml
-```
-
-3. Paste the contents of the CloudFormation template into **ec2-lesson5-eip-remediation.yml** and save the file 
-
-## CloudFormation Template to run Auto Remediation Routine
-
-```
-AWSTemplateFormatVersion: '2010-09-09'
-Description: ''
-Resources:
-  ConfigRule:
-    Type: 'AWS::Config::ConfigRule'
-    Properties:
-      ConfigRuleName: eip-attached
-      Description: >-
-        Auto remediation configuration to release unattached Elastic IPs.
-        Detection uses a managed AWS Config Rule and remediation is with SSM
-        Automation.
-      Scope:
-        ComplianceResourceTypes:
-          - 'AWS::EC2::EIP'
-      Source:
-        Owner: AWS
-        SourceIdentifier: EIP_ATTACHED
-  AuoRemediationEventRule:
-    Type: 'AWS::Events::Rule'
-    Properties:
-      Name: auto-remediate-eip-attached
-      Description: 'auto remediation rule for config rule: eip-attached'
-      State: ENABLED
-      EventPattern:
-        detail-type:
-          - Config Rules Compliance Change
-        source:
-          - aws.config
-        detail:
-          newEvaluationResult:
-            complianceType:
-              - NON_COMPLIANT
-          configRuleARN:
-            - 'Fn::GetAtt':
-                - ConfigRule
-                - Arn
-      Targets:
-        - Id: RemediationAction
-          RoleArn:
-            'Fn::GetAtt':
-              - AutoRemediationIamRole
-              - Arn
-          Arn:
-            'Fn::Sub': >-
-              arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:automation-definition/AWS-ReleaseElasticIP
-          InputTransformer:
-            InputPathsMap:
-              eip_allocid: $.detail.resourceId
-            InputTemplate:
-              'Fn::Sub': >-
-                {"AllocationId":[<eip_allocid>],"AutomationAssumeRole":["${AutoRemediationIamRole.Arn}"]}
-  AutoRemediationIamRole:
-    Type: 'AWS::IAM::Role'
-    Properties:
-      AssumeRolePolicyDocument:
-        Version: '2012-10-17'
-        Statement:
-          - Effect: Allow
-            Principal:
-              Service:
-                - ec2.amazonaws.com
-                - events.amazonaws.com
-                - ssm.amazonaws.com
-            Action:
-              - 'sts:AssumeRole'
-      ManagedPolicyArns:
-        - 'arn:aws:iam::aws:policy/service-role/AmazonSSMAutomationRole'
-      Policies:
-        - PolicyName: ReleaseElasticIPPermissions
-          PolicyDocument:
-            Version: '2012-10-17'
-            Statement:
-              - Sid: ReleaseElasticIPPermissions
-                Effect: Allow
-                Action: 'ec2:ReleaseAddress'
-                Resource: '*'
-  AutomationPassRolePolicy:
-    Type: 'AWS::IAM::Policy'
-    Properties:
-      PolicyName: passAutomationRole
-      PolicyDocument:
-        Version: '2012-10-17'
-        Statement:
-          - Effect: Allow
-            Action:
-              - 'iam:PassRole'
-            Resource:
-              'Fn::GetAtt':
-                - AutoRemediationIamRole
-                - Arn
-      Roles:
-        - Ref: AutoRemediationIamRole
-Parameters: {}
-Metadata: {}
-Conditions: {}
-```
-
-## Launch the CloudFormation stack to enable the Auto Remediation
-
-From your AWS Cloud9 environment, run the following command:
-
-```
-aws cloudformation create-stack --stack-name ec2-lesson5-eip-remediation --template-body file:///home/ec2-user/environment/ccoa/ec2-lesson5-eip-remediation.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
-```
-
-### Check CloudFormation stack status
-
-```
-aws cloudformation describe-stacks --stack-name ec2-eip-remediation
-```
-
-or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation/designer/home?region=us-east-1)
-
-![Remediation CloudFormation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-cfn.png)
-
-## Elastic IP Addresses Exercise
-
-1. Launch [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view)
-2. Go to the [CloudWatch Event Rules Console](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#rules:) and select **auto-remediate-eip-attached** and view the rule
-3. Go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
-4. Click **Allocate new address**
-5. Choose from the **Amazon pool** and click **Allocate**
-6. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
-7. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
-
- 
-### Example CloudWatch Event Rule
-
-![CloudWatch Event Rules](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect-more/detect-more-cwe-rules.png)
-
-## Resources
-
-* [ec2-eip-remediation.yml](https://github.com/PaulDuvall/aws-compliance-workshop/tree/master/lesson5-remediation/ec2-eip-remediation.yml)
-* [AWS::Config::ConfigRule properties](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-config-configrule.html#aws-resource-config-configrule-properties)
-* [Start Automation Execution Examples](https://docs.aws.amazon.com/cli/latest/reference/ssm/start-automation-execution.html#examples)
-* [AWS-ReleaseElasticIP](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-aws-releaseelasticip.html) SSM Automation
-
 
 ## Create CloudFormation stack for CloudTrail Log File Validation Config Rule
 
@@ -624,7 +464,15 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 3. Scroll down to *Storage location* and click on the *Edit Pencil* icon
 4. Select the **Yes** radio button for **Enable log file validation**
 5. Click **Save**
-6. Go back to the [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refersh the rule
+6. Go back to the [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refresh the rule
+
+
+## Resources
+
+* [ec2-eip-remediation.yml](https://github.com/PaulDuvall/aws-compliance-workshop/tree/master/lesson5-remediation/ec2-eip-remediation.yml)
+* [AWS::Config::ConfigRule properties](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-config-configrule.html#aws-resource-config-configrule-properties)
+* [Start Automation Execution Examples](https://docs.aws.amazon.com/cli/latest/reference/ssm/start-automation-execution.html#examples)
+* [AWS-ReleaseElasticIP](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-aws-releaseelasticip.html) SSM Automation
 
 
 ## Cleanup
