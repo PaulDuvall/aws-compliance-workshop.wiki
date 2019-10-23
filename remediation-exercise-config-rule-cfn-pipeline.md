@@ -162,7 +162,7 @@ Resources:
     Properties:
       RepositoryName:
         Ref: AWS::StackName
-      RepositoryDescription: CodeCommit Repository for cfn_nag solution
+      RepositoryDescription: CodeCommit Repository
       Code:
         S3:
           Bucket: !Ref CodeCommitS3Bucket
@@ -302,19 +302,6 @@ Resources:
           RunOrder: 1
       - Name: Build
         Actions:
-        - InputArtifacts:
-          - Name: MyApp
-          Name: cfn_nag
-          ActionTypeId:
-            Category: Test
-            Owner: AWS
-            Version: '1'
-            Provider: CodeBuild
-          OutputArtifacts: []
-          Configuration:
-            ProjectName:
-              Ref: CodeBuildWebsite
-          RunOrder: 1
         - InputArtifacts:
           - Name: MyApp
           Name: Build
