@@ -350,6 +350,7 @@ aws cloudformation create-stack --stack-name ccoa-lesson5-eip --template-body fi
 ```
 
 11. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
+![Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-config-eip-results.png)
 12. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
 
 # Additional Exercises
@@ -454,8 +455,6 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 ## View AWS Config Rules
 
 1. Launch [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view)
-
-![Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-config-eip-results.png)
 
 ## Update CloudTrail Settings for a Trail
 
