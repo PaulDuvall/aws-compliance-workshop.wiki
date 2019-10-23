@@ -455,7 +455,7 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 
 1. Launch [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view)
 
-![Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/compliance/compliance-config-rds-results.png)
+![Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-config-eip-results.png)
 
 ## Update CloudTrail Settings for a Trail
 
