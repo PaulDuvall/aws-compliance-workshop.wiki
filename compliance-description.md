@@ -1,6 +1,4 @@
-# Lesson 6.1 
-
-*Objective: Describe detection and remediation workflow*
+# 6.1 
 
 **@todo: EDITS!**
 
@@ -30,7 +28,7 @@ The components of this solution are described in more detail below:
 
 Figure 1 illustrates a workflow for detecting when Elastic IP Addresses are not allocated which adds extra cost for unused resources.
 
-![Continuous Compliance Workflow](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/compliance/compliance-workflow-2.png)
+![Continuous Compliance Workflow](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/compliance/compliance-description.png)
 
 Here are the high-level steps in the workflow:
 
