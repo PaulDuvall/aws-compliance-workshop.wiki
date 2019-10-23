@@ -10,8 +10,8 @@ Review and ensure you've setup your [development environment](https://github.com
 1. Go to the AWS [Config](https://console.aws.amazon.com/config/) console
 2. Click the **Add Rule** button
 3. Type `eip` in the textbox and select **eip-attached** from the managed Config Rules
-4. In the **Remediation action** drop down, select `AWS-ReleaseElasticIP`
-5. Choose **Yes** for **Auto remediation**
+4. Click **Save**
+5. Once saved, click the role and copy the **Config rule ARN** for later
 
 ## Create unattached Elastic IP Addresses
 1. Go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
@@ -21,6 +21,14 @@ Review and ensure you've setup your [development environment](https://github.com
 # View AWS Config Rules Dashboard
 
 # Create an IAM Role with SSM Permissions
+1. Go to [AWS IAM](https://console.aws.amazon.com/iam/)
+2. Click on **Roles**
+3. Click **Create role**
+4. Select **EC2** and click **Next: Permissions**
+5. Type `SSM` and choose the checkbox next to **AmazonSSMAutomationRole** and click **Next: Tags**
+6. Click **Next: Review**
+7. Type `ccoa-ssm-role` for the **Role name** and click **Create role**
+8. Select the role and copy the **Role ARN** to use later
 
 ## Event Pattern
 
