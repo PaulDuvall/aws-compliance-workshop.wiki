@@ -19,3 +19,44 @@ Review and ensure you've setup your [development environment](https://github.com
 3. Choose from the **Amazon pool** and click **Allocate**
 
 # View AWS Config Rules Dashboard
+
+# Create an IAM Role with SSM Permissions
+
+## Event Pattern
+
+# Create a CloudWatch Event Rule
+
+## Event Pattern
+```
+{
+  "detail-type": [
+    "Config Rules Compliance Change"
+  ],
+  "source": [
+    "aws.config"
+  ],
+  "detail": {
+    "configRuleARN": [
+      "arn:aws:config:us-east-1:ACCOUNTID:config-rule/config-rule-abcdef"
+    ],
+    "newEvaluationResult": {
+      "complianceType": [
+        "NON_COMPLIANT"
+      ]
+    }
+  }
+}
+```
+
+## Targets
+
+1. SSM Automation
+2. AWS-ReleaseElasticIP
+3. Input Transformer 
+```
+{"eip_allocid":"$.detail.resourceId"}
+```
+```
+{"AllocationId":[<eip_allocid>],"AutomationAssumeRole":["arn:aws:iam::ACCOUNTID:role/ccoa-lesson5-eip-AutoRemediationIamRole-WRZRIJ26LL1O"]}
+```
+4. Use existing role (and use the role you created)
