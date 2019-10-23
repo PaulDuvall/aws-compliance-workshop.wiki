@@ -1,4 +1,4 @@
-# Lesson 5.3
+# 5.3
 
 *Objective: Run an AWS Config Rule auto remediation routine from CodePipeline and CloudFormation*
 
@@ -9,7 +9,7 @@ Review and ensure you've setup your [development environment](https://github.com
 1. Change directory: 
 
 ```
-cd ~/environment/lesson5
+cd ~/environment/ccoa
 ```
 
 2. Create a new file 
@@ -118,18 +118,19 @@ Metadata: {}
 Conditions: {}
 ```
 
-4. Create another file 
+4. Create and save another file 
 
 ```
-touch lesson5-eip-cfn-nag-pipeline.yml
+cd ~/environment/ccoa
+touch lesson5-eip-pipeline.yml
 ```
 
-5. Paste the contents of the CloudFormation template into `lesson5-eip-cfn-nag-pipeline.yml` and save the file 
+5. Paste the contents of the CloudFormation template into **lesson5-eip-pipeline.yml** and save the file 
 
 ```
 ---
 AWSTemplateFormatVersion: '2010-09-09'
-Description: CodePipeline with cfn_nag
+Description: CodePipeline for Remediation
 Parameters:
   EmailAddress:
     Description: Email Address for sending SNS notifications for CodeCommit
@@ -349,7 +350,7 @@ Outputs:
 6. Run the CloudFormation stack that creates a Pipeline (replacing `you@example.com`):
 
 ```
-aws cloudformation create-stack --stack-name lesson5-eip-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/lesson5/lesson5-eip-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name lesson5-eip-pipeline --template-body file:///home/ec2-user/environment/ccoa/lesson5-eip-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 7. Go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
@@ -359,7 +360,7 @@ aws cloudformation create-stack --stack-name lesson5-eip-cfn-nag-pipeline --temp
 12. Run the EIP Config Rule Remediation stack:
 
 ```
-aws cloudformation create-stack --stack-name lesson5-eip-remediation --template-body file:///home/ec2-user/environment/lesson5/lesson5-eip-remediation.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name lesson5-eip-remediation --template-body file:///home/ec2-user/environment/ccoa/lesson5-eip-remediation.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 13. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
@@ -377,31 +378,26 @@ aws ssm list-documents --filters Key=DocumentType,Values=Automation
 
 ```
 
-aws ssm start-automation-execution --document-name AWS-EnableCloudTrail --parameters TrailName=my-trail,S3BucketName=s3bucketname,AutomationAssumeRole=arn:aws:iam::123456789012:role/AutomationRole
+aws ssm start-automation-execution --document-name AWS-EnableCloudTrail --parameters TrailName=my-trail,S3BucketName=mybucket,AutomationAssumeRole=arn:aws:iam::123456789012:role/AutomationRole
 
 ```
 
 ## Create CloudFormation stack for Elastic IP Address Config Rule
 
-1. Create `lesson5` directory from your AWS Cloud9 environment: 
+
+1. Change directory:
 
 ```
-mkdir ~/environment/lesson5
-```
-
-2. Change directory:
-
-```
-cd ~/environment/lesson5
+cd ~/environment/ccoa
 ```
 
 3. Create a new file 
 
 ```
-touch ec2-eip-remediation.yml
+touch ec2-lesson5-eip-remediation.yml
 ```
 
-3. Paste the contents of the CloudFormation template into `ec2-eip-remediation.yml` and save the file 
+3. Paste the contents of the CloudFormation template into **ec2-lesson5-eip-remediation.yml** and save the file 
 
 ## CloudFormation Template to run Auto Remediation Routine
 
@@ -508,7 +504,7 @@ Conditions: {}
 From your AWS Cloud9 environment, run the following command:
 
 ```
-aws cloudformation create-stack --stack-name ec2-eip-remediation --template-body file:///home/ec2-user/environment/lesson5/ec2-eip-remediation.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name ec2-lesson5-eip-remediation --template-body file:///home/ec2-user/environment/ccoa/ec2-lesson5-eip-remediation.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 ### Check CloudFormation stack status
@@ -524,7 +520,7 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 ## Elastic IP Addresses Exercise
 
 1. Launch [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view)
-2. Go to the [CloudWatch Event Rules Console](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#rules:) and select `auto-remediate-eip-attached` and view the rule
+2. Go to the [CloudWatch Event Rules Console](https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#rules:) and select **auto-remediate-eip-attached** and view the rule
 3. Go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
 4. Click **Allocate new address**
 5. Choose from the **Amazon pool** and click **Allocate**
@@ -549,16 +545,16 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 1. Change directory: 
 
 ```
-cd ~/environment/lesson5
+cd ~/environment/ccoa
 ```
 
 2. Create a new file 
 
 ```
-touch config-rules-cloudtrail.yml
+touch ccoa-lessson5-cloudtrail.yml
 ```
 
-3. Paste the contents of the CloudFormation template into `config-rules-cloudtrail.yml` and save the file 
+3. Paste the contents of the CloudFormation template into **ccoa-lessson5-cloudtrail.yml** and save the file 
 
 ```
 ---
@@ -616,13 +612,13 @@ Conditions: {}
 From your AWS Cloud9 environment, run the following command:
 
 ```
-aws cloudformation create-stack --stack-name config-rules-cloudtrail-stack --template-body file:///home/ec2-user/environment/lesson5/config-rules-cloudtrail.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name ccoa-lessson5-cloudtrail --template-body file:///home/ec2-user/environment/ccoa/ccoa-lessson5-cloudtrail.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 ### Check CloudFormation stack status
 
 ```
-aws cloudformation describe-stacks --stack-name config-rules-cloudtrail-stack
+aws cloudformation describe-stacks --stack-name ccoa-lessson5-cloudtrail
 ```
 
 or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/)
@@ -642,12 +638,6 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 4. Select the **Yes** radio button for **Enable log file validation**
 5. Click **Save**
 6. Go back to the [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refersh the rule
-
-
-## Resources
-
-* [config-rules-rds.yml](https://github.com/PaulDuvall/aws-compliance-workshop/blob/master/lesson5-continuous/config-rules-rds.yml)
-* [rds.yml](https://github.com/PaulDuvall/aws-compliance-workshop/blob/master/lesson5-continuous/rds.yml)
 
 
 ## Cleanup
