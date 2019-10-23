@@ -42,6 +42,90 @@ Outputs:
   set of outputs
 ```
 
+## Examples
+
+```
+---
+AWSTemplateFormatVersion: '2010-09-09'
+
+Description: This template creates one or more Amazon resources.
+
+Metadata:
+  AWS::CloudFormation::Interface:
+    ParameterGroups:
+      - Label:
+          default: "GitHub Configuration"
+        Parameters:
+          - GitHubToken
+          - GitHubUser
+          - GitHubRepo
+          - GitHubBranch
+    ParameterLabels:
+      GitHubToken:
+        default: GitHub OAuth2 Token
+      GitHubUser: 
+        default: GitHub User/Org Name
+      GitHubRepo: 
+        default: GitHub Repository Name
+      GitHubBranch: 
+        default: GitHub Branch Name
+
+Parameters: 
+  DBPort: 
+    Default: 3306
+    Description: TCP/IP port for the database
+    Type: Number
+    MinValue: 1150
+    MaxValue: 65535
+  DBPwd: 
+    NoEcho: true
+    Description: The database admin account password
+    Type: String
+    MinLength: 1
+    MaxLength: 41
+    AllowedPattern: ^[a-zA-Z0-9]*$
+
+Mappings: 
+  RegionMap: 
+    us-east-1: 
+      "HVM64": "ami-0ff8a91507f77f867"
+    us-west-1: 
+      "HVM64": "ami-0bdb828fd58c52235"
+    eu-west-1: 
+      "HVM64": "ami-047bb4163c506cd98"
+    ap-southeast-1: 
+      "HVM64": "ami-08569b978cc4dfa10"
+    ap-northeast-1: 
+      "HVM64": "ami-06cd52961ce9f0d85"
+
+Conditions: 
+  CreateProdResources: !Equals [ !Ref EnvType, prod ]
+
+Transform: AWS::Serverless-2016-10-31
+
+Resources: 
+  MyInstance: 
+    Type: "AWS::EC2::Instance"
+    Properties: 
+      UserData: 
+        "Fn::Base64":
+          !Sub |
+            Queue=${MyQueue}
+      AvailabilityZone: "us-east-1a"
+      ImageId: "ami-0ff8a91507f77f867"
+  MyQueue: 
+    Type: "AWS::SQS::Queue"
+    Properties: {}
+    
+**Outputs**:
+  StackVPC:
+    Description: The ID of the VPC
+    Value: !Ref MyVPC
+    Export:
+      Name: !Sub "${AWS::StackName}-VPCID"
+```
+
+
 # Simple CloudFormation Template
 
 ```
@@ -86,7 +170,7 @@ aws cloudformation describe-stacks --stack-name simple-stack --query 'Stacks[0].
 1. Click **Create stack**
 1. In the **Amazon S3 URL** field, enter `https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml`
 1. Click **Next**
-1. Enter a **Stack name** (e.g. `simple-stack-2`) and click **Next**
+1. Enter a **Stack name** (e.g. `ccoa-simple-stack`) and click **Next**
 1. Click **Next**
 1. Click **Create stack** and wait for the stack to launch.
 
