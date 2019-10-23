@@ -45,4 +45,4 @@ aws cloudformation create-stack --stack-name config-rules-s3 --capabilities CAPA
 
 1. Go to [AWS Config Rules](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) Dashboard
 
-![AWS Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-aws-config-rules-dashboard.png)
+![AWS Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-aws-config-rules-dashboard-2.png)
