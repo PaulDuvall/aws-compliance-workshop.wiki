@@ -29,7 +29,7 @@ All of the examples in this course are automated via AWS CloudFormation. AWS Cod
 If you launch all of the sample solutions and then terminate the resources after one day, you will spend less than $10 on AWS fees for the use of the AWS services. While the course predominantly uses AWS tools, there will be some third-party integrations and open-source tools incorporated into the examples. You can [fork](https://github.com/PaulDuvall/aws-compliance-workshop/fork) the GitHub repository to make your own changes.
 
 # Lessons
-In [Lesson 1](Automating-AWS-Resources), Automating AWS Resources, you will describe core AWS CloudFormation components and its benefits, access the CloudFormation Documentation, access the CloudFormation Console, describe key AWS CDK Features, describe core AWS CodePipeline components and its benefits, use the CodePipeline console, and launch a CloudFormation stack that deploys a simple deployment pipeline.
+In [Lesson 1](Automating-AWS-Resources), Automating AWS Resources, you will describe core AWS CloudFormation components and its benefits, access the CloudFormation Documentation, access the CloudFormation console, describe core AWS CodePipeline components and its benefits, use the CodePipeline console, and launch a CloudFormation stack that deploys a simple deployment pipeline.
 
 In [Lesson 2](Preventive-Controls), Preventive Controls, you will describe cfn_nag, describe SQL Injection and Cross-Site Scripting, run cfn_nag from the command line, and configure cfn_nag to run from CodePipeline
 
