@@ -6,7 +6,7 @@ You can enable and disable transitions to acts as gates between stages and sever
 
 ![Annotated CodePipeline](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-annotated-2.png)
 
-<p style="text-align: center;"> *Figure 1* </p> 
+<p style="text-align: center;"><em>Figure 1</em></p> 
 
 ![CodePipeline Artifacts](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-artifacts.png)
 
