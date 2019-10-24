@@ -8,7 +8,7 @@
 
 1. Launch the [AWS Config Console](https://console.aws.amazon.com/config)
 2. Click **Rules**
-3. Click **Add Rule**
+3. Click **Add rule**
 4. Type **encrypted**
 5. Select **encrypted-volumes**
 6. Click **Save**
