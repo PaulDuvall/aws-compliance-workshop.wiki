@@ -1,5 +1,7 @@
 # 5.3 Run an AWS Config Rule auto remediation routine from CloudFormation
 
+**@todo: FIX THIS**
+
 Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 # Elastic IP Auto Remediation in CloudFormation
