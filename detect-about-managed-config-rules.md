@@ -6,7 +6,17 @@ When setting up AWS Config, you can configure settings such as turning on/off Co
 
 # Enable AWS Config Recording
 
-1. Go to the [Config](https://console.aws.amazon.com/config) console.
-2. Click on **Settings**
+In this section, you’ll configure the settings for AWS Config which includes turning on the Conifig recorder along with a delivery channel. If you’ve already configured AWS Config, this section is optional. Here are the steps:
+
+1. Go to the AWS [Config](https://console.aws.amazon.com/config/) console.
+1. If it is your first time using Config, click the **Get Started** button.
+1. Select the **Include global resources (e.g., AWS IAM resources)** checkbox.
+1. In the Amazon SNS topic section, select the **Stream configuration changes and notifications to an Amazon SNS topic** checkbox.
+1. Choose the **Create a topic** radio button in the Amazon SNS topic section
+1. In the Amazon S3 bucket section, select the **Create a bucket** radio button
+1. In the AWS Config role section, select the **Use an existing AWS Config service-linked role** radio button
+1. Click the **Next** button
+1. Click the **Skip** button on the *AWS Config rules* page
+1. Click the **Confirm** button on the *Review* page
 
 ![Config Rules Settings](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-aws-config-settings.png)
