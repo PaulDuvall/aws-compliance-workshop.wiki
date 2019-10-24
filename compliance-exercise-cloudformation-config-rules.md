@@ -2,54 +2,53 @@
 
 Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
-# Autoremediate from the AWS Console
+# Auto-remediate from the AWS Console
 
 ## Create an S3 Bucket for CloudTrail Trail
-1. Go to the [S3](https://console.aws.amazon.com/s3/) console
-2. Click the **Create bucket** button
-3. Enter `ccoa-cloudtrail-ACCOUNTID` in the **Bucket name** field (replacing `ACCOUNTID` with your account id)
-4. Click **Next** on the *Configure Options* screen
-5. Click **Next** on the *Set Permissions* screen
-6. Click **Create bucket** on the *Review* screen
+1. Go to the [S3](https://console.aws.amazon.com/s3/) console.
+2. Click the **Create bucket** button.
+3. Enter `ccoa-cloudtrail-ACCOUNTID` in the **Bucket name** field (replacing `ACCOUNTID` with your account id).
+4. Click **Next** on the *Configure Options* screen.
+5. Click **Next** on the *Set Permissions* screen.
+6. Click **Create bucket** on the *Review* screen.
 
 ## Create a CloudTrail Trail
-1. Go to the [CloudTrail](https://console.aws.amazon.com/cloudtrail/) console
-2. Click the **Create trail** button
-3. Enter **ccoa-cloudtrail** in the *Trail name* field
-4. Choose the checkbox next to **Select all S3 buckets in your account** in the *Data events* section
+1. Go to the [CloudTrail](https://console.aws.amazon.com/cloudtrail/) console.
+2. Click the **Create trail** button.
+3. Enter **ccoa-cloudtrail** in the *Trail name* field.
+4. Choose the checkbox next to **Select all S3 buckets in your account** in the *Data events* section.
 4. Choose the **No** radio button for the *Create a new S3 bucket* field in the *Storage location* section.
 5. Choose the S3 bucket you just created from the *S3 bucket* dropdown.
-6. Click the **Create** button
-
-## Cloudwatch Logs
-1. Go to the [CloudWatch](https://console.aws.amazon.com/cloudwatch/) console
+6. Click the **Create** button.
 
 
 ## Create an AWS Config Recorder
-NOTE: If you've already enabled Config on your AWS account, you do not need to go through these instructions
-1. Go to the [Config](https://console.aws.amazon.com/config/) console
-2. If it's your first time using Config, click the **Get Started** button
-3. Select the **Include global resources (e.g., AWS IAM resources)** checkbox
-4. In the *Amazon SNS topic* section, select the **Stream configuration changes and notifications to an Amazon SNS topic.** checkbox
+
+*NOTE: If you have already enabled Config on your AWS account, you do not need to go through these instructions.*
+
+1. Go to the [Config](https://console.aws.amazon.com/config/) console.
+2. If it's your first time using Config, click the **Get Started** button.
+3. Select the **Include global resources (e.g., AWS IAM resources)** checkbox.
+4. In the *Amazon SNS topic* section, select the **Stream configuration changes and notifications to an Amazon SNS topic.** checkbox.
 5. Choose the **Create a topic** radio button in the *Amazon SNS topic* section
-6. In the *Amazon S3 bucket* section, select the **Create a bucket** radio button
-8. In the *AWS Config role* section, select the **Use an existing AWS Config service-linked role** radio button
-9. Click the **Next** button
-10. Click the **Skip** button on the *AWS Config rules* page
-11. Click the **Confirm** button on the *Review* page
+6. In the *Amazon S3 bucket* section, select the **Create a bucket** radio button.
+8. In the *AWS Config role* section, select the **Use an existing AWS Config service-linked role** radio button.
+9. Click the **Next** button.
+10. Click the **Skip** button on the *AWS Config rules* page.
+11. Click the **Confirm** button on the *Review* page.
 
 NOTE: This creates a Config Delivery Channel
 
 ## Create an S3 Bucket in violation
-1. Go to the [S3](https://console.aws.amazon.com/s3/) console
-2. Click the **Create bucket** button
-3. Enter `ccoa-s3-write-violation-ACCOUNTID` in the **Bucket name** field (replacing `ACCOUNTID` with your account id)
-4. Click **Next** on the *Configure Options* screen
-5. Unselect the **Block all public access** checkbox and click **Next** on the *Set Permissions* screen
-6. Click **Create bucket** on the *Review* screen
-7. Select the `ccoa-s3-write-violation-ACCOUNTID` bucket and choose the **Permissions** tab
-8. Click on **Bucket Policy** and paste the contents from below into the *Bucket policy editor* text area (replace both `mybucketname` values with the `ccoa-s3-write-violation-ACCOUNTID` bucket you just created)
-9. Click the **Save** button
+1. Go to the [S3](https://console.aws.amazon.com/s3/) console.
+2. Click the **Create bucket** button.
+3. Enter `ccoa-s3-write-violation-ACCOUNTID` in the **Bucket name** field (replacing `ACCOUNTID` with your account id).
+4. Click **Next** on the *Configure Options* screen.
+5. Unselect the **Block all public access** checkbox and click **Next** on the *Set Permissions* screen.
+6. Click **Create bucket** on the *Review* screen.
+7. Select the `ccoa-s3-write-violation-ACCOUNTID` bucket and choose the **Permissions** tab.
+8. Click on **Bucket Policy** and paste the contents from below into the *Bucket policy editor* text area (replace both `mybucketname` values with the `ccoa-s3-write-violation-ACCOUNTID` bucket you just created).
+9. Click the **Save** button.
 
 ```
 {
@@ -78,14 +77,14 @@ NOTE: This creates a Config Delivery Channel
 You'll receive this message: *You have provided public access to this bucket. We highly recommend that you never grant any kind of public access to your S3 bucket.*
 
 ## Create an IAM Policy and Role for Lambda
-1. Go to the [IAM](https://console.aws.amazon.com/iam/) console
-2. Click on **Policies**
-3. Click **Create policy**
-4. Click the **JSON** tab
-5. Copy and **replace** the contents below into the **JSON** text area
-6. Click the **Review policy** button
-7. Enter **ccoa-s3-write-policy** in the **Name* field
-8. Click the **Create policy** button
+1. Go to the [IAM](https://console.aws.amazon.com/iam/) console.
+2. Click on **Policies**.
+3. Click **Create policy**.
+4. Click the **JSON** tab.
+5. Copy and **replace** the contents below into the **JSON** text area.
+6. Click the **Review policy** button.
+7. Enter **ccoa-s3-write-policy** in the **Name* field.
+8. Click the **Create policy** button.
 
 ```
 {
@@ -107,26 +106,26 @@ You'll receive this message: *You have provided public access to this bucket. We
 }
 
 ```
-9. Click on **Roles**
-10. Click the **Create role** button
-11. Click **Lambda** from the *Choose the service that will use this role* section
-12. Click the **Next: Permissions** button
+9. Click on **Roles**.
+10. Click the **Create role** button.
+11. Click **Lambda** from the *Choose the service that will use this role* section.
+12. Click the **Next: Permissions** button.
 13. Click **ccoa-s3-write-policy** in the *Filter policies* search field
-14. Select the checkbox next to **ccoa-s3-write-policy** and click on the **Next: Tags** button
-15. Click the **Next: Review** button
-16. Enter `ccoa-s3-write-role` in the **Role name** field
-17. Click the **Create role** button
+14. Select the checkbox next to **ccoa-s3-write-policy** and click on the **Next: Tags** button.
+15. Click the **Next: Review** button.
+16. Enter `ccoa-s3-write-role` in the **Role name** field.
+17. Click the **Create role** button.
 
 ## Create a Lambda function
-1. Go to the [Lambda](https://console.aws.amazon.com/lambda/) console
-2. Click the **Create function** button
-3. Keep the *Author from scratch* radio button selected and enter `ccoa-s3-write-remediation` in the *Function name* field
-4. Choose `Node.js 10.x` for the **Runtime**
-5. Under *Permissions* choose the **Choose or create an execution role**
-6. Under **Execution role**, choose **Use an existing role**
-7. In the **Existing role** dropdown, choose `ccoa-s3-write-role`
-8. Click the **Create function** button
-9. Scroll to the *Function code* section and within the `index.js` pane, copy and **replace** the code from below
+1. Go to the [Lambda](https://console.aws.amazon.com/lambda/) console.
+2. Click the **Create function** button.
+3. Keep the *Author from scratch* radio button selected and enter `ccoa-s3-write-remediation` in the *Function name* field.
+4. Choose `Node.js 10.x` for the **Runtime**.
+5. Under *Permissions* choose the **Choose or create an execution role**.
+6. Under **Execution role**, choose **Use an existing role**.
+7. In the **Existing role** dropdown, choose `ccoa-s3-write-role`.
+8. Click the **Create function** button.
+9. Scroll to the *Function code* section and within the `index.js` pane, copy and **replace** the code from below.
 
 
 ```
@@ -158,37 +157,37 @@ for (var i = 0, len = resource.length; i < len; i++) {
 
 };
 ```
-10. Click the **Save** button
+10. Click the **Save** button.
 
 
 ## Create a Config Rule (Managed Rule which runs Lambda function)
-1. Go to the [Config](https://console.aws.amazon.com/config/) console
-2. Click **Rules**
-3. Click the **Add rule** button
-4. In the *filter* box, type `s3-bucket-public-write-prohibited`
-5. Choose the **s3-bucket-public-write-prohibited** rule
-6. Click on the **Remediation action** dropdown within the *Choose remediation action* section
-7. Choose the **AWS-PublishSNSNotification** remediation in the dropdown
-8. Click **Yes** in the *Auto remediation* field
-9. In the **Parameters** field, enter `arn:aws:iam::123456789012:role/aws-service-role/ssm.amazonaws.com/AWSServiceRoleForAmazonSSM` in the **AutomationAssumeRole** field (replacing `123456789012` with your AWS account id)
-10. In the **Parameters** field, enter `s3-bucket-public-write-prohibited violated` in the **Message** field
+1. Go to the [Config](https://console.aws.amazon.com/config/) console.
+2. Click **Rules**.
+3. Click the **Add rule** button.
+4. In the *filter* box, type `s3-bucket-public-write-prohibited`.
+5. Choose the **s3-bucket-public-write-prohibited** rule.
+6. Click on the **Remediation action** dropdown within the *Choose remediation action* section.
+7. Choose the **AWS-PublishSNSNotification** remediation in the dropdown.
+8. Click **Yes** in the *Auto remediation* field.
+9. In the **Parameters** field, enter. `arn:aws:iam::123456789012:role/aws-service-role/ssm.amazonaws.com/AWSServiceRoleForAmazonSSM` in the **AutomationAssumeRole** field (replacing `123456789012` with your AWS account id).
+10. In the **Parameters** field, enter `s3-bucket-public-write-prohibited violated` in the **Message** field.
 11. In the **Parameters** field, enter `arn:aws:sns:us-east-1:123456789012:ccoa-awsconfig-123456789012` in the **TopicArn** field (replacing `123456789012` with your AWS account id)
-12. Click the **Save** button
+12. Click the **Save** button.
 
 ## Cloudwatch Event Rule
 1. Go to the [CloudWatch](https://console.aws.amazon.com/cloudwatch/) console
-2. Click on **Rules**
-3. Click the **Create rule** button
-4. Choose **Event pattern** in the *Event Source* section
-4. In the *Event Pattern Preview* section, click **Edit**
-5. Copy the contents from below and **replace** in the *Event pattern* text area
-6. Click the **Save** button
-7. Click the **Add target** button
-8. Choose **Lambda function**
+2. Click on **Rules**.
+3. Click the **Create rule** button.
+4. Choose **Event pattern** in the *Event Source* section.
+4. In the *Event Pattern Preview* section, click **Edit**.
+5. Copy the contents from below and **replace** in the *Event pattern* text area.
+6. Click the **Save** button.
+7. Click the **Add target** button.
+8. Choose **Lambda function**.
 9. Select the `ccoa-s3-write-remediation` function you'd previously created.
-10. Click the **Configure details** button
-11. Enter `ccoa-s3-write-cwe` in the **Name** field
-12. Click the **Create rule** button
+10. Click the **Configure details** button.
+11. Enter `ccoa-s3-write-cwe` in the **Name** field.
+12. Click the **Create rule** button.
 
 
 ```
@@ -214,13 +213,13 @@ for (var i = 0, len = resource.length; i < len; i++) {
 ```
 
 ## View Config Rules
-1. Go to the [Config](https://console.aws.amazon.com/config/) console
-2. Click on **Rules**
-3. Select the **s3-bucket-public-write-prohibited** rule
-4. Click the **Re-evaluate** button
-5. Go back **Rules** in the [Config](https://console.aws.amazon.com/config/) console
+1. Go to the [Config](https://console.aws.amazon.com/config/) console.
+2. Click on **Rules**.
+3. Select the **s3-bucket-public-write-prohibited** rule.
+4. Click the **Re-evaluate** button.
+5. Go back to **Rules** in the [Config](https://console.aws.amazon.com/config/) console.
 6. Go to the [S3](https://console.aws.amazon.com/s3/) console and choose the `ccoa-s3-write-violation-ACCOUNTID` bucket that the bucket policy has been removed. 
-7. Go back **Rules** in the [Config](https://console.aws.amazon.com/config/) console and confirm that the **s3-bucket-public-write-prohibited** rule is **Compliant** 
+7. Go back to **Rules** in the [Config](https://console.aws.amazon.com/config/) console and confirm that the **s3-bucket-public-write-prohibited** rule is **Compliant**. 
 
 # Additional Resources
 
