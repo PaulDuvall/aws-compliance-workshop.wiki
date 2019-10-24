@@ -21,7 +21,7 @@ With CodePipeline, you can do the following:
 
 Each stage has a unique name within a pipeline, and contains a sequence of actions as part of its workflow. A stage can only process one revision at a time. A revision must run through a stage before the next revision can run through it. All actions configured for a stage must be completed successfully before the stage is considered complete. After a stage is complete, the pipeline will automatically transition the revision and its artifacts created by the actions in that stage to the next stage in the pipeline (Source)
 
-While there are many different types of limits in CodePipeline. Here are some of the key limits:
+While there are many different types of limits in CodePipeline, here are some of the key limits:
 
 * Number of stages in a pipeline - Minimum of 2, maximum of 10
 * Number of actions in a stage - Minimum of 1, maximum of 50
