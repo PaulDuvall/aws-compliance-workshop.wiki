@@ -1,5 +1,9 @@
 # 1.3 AWS CodePipeline
 
+@todo: Assumes a pipeline has been created
+
+Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before going through the steps below.
+
 In CodePipeline, *stages* are composed of a collection of *actions*. Actions perform the work in a pipeline. Within actions, you will see integrations with other tools, running commands to build, test, deploy, and release your service. Currently, there are six action types: Source, Build, Test, Deploy, Invoke, and Approval. In this course, you will be using four types: Source, Build, Test, and Deploy. You can run actions in parallel. A stage is not complete until all actions are successful.
 
 You can enable and disable transitions to acts as gates between stages and several other features. You will be learning more about this and other features of CodePipeline in other lessons.

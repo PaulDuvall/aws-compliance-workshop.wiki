@@ -1,8 +1,6 @@
-# Lesson 1.4
+# 1.4 Use the CodePipeline console
 
-*Objective: Learn how to use the AWS CodePipeline Console*
-
-Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before going through the steps below.
+Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 ## Create a new S3 bucket
 
