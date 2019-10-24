@@ -10,15 +10,15 @@ You associate this function with your rule, and the rule invokes the function ei
 2. Click **Rules**.
 3. Click **Add rule**.
 4. Click **Add custom rule**.
-5. Give the Config Rule name like `ccoa-custom-configrule`.
+5. Give the Config Rule name: `ccoa-custom-configrule`.
 6. Click on **Create AWS Lambda function**.
 7. Choose the `config-rule-change-triggered` blueprint.
-8. Enter a function name like `ccoa-config-rule-function`.
+8. Enter a function name: `ccoa-config-rule-function`.
 9. Click **Create function**.
 10. Copy the Lambda ARN and paste into **AWS Lambda function ARN*** in the Custom Config Rule.
 11. Choose the **Periodic** trigger.
 12. Click **Save**.
-7. Go to the [AWS Config Dashboard](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refresh the results
+7. Go to the [AWS Config Dashboard](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refresh the results to see the `ccoa-custom-configrule` rule.
 
 ![About Custom Config Rules](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect-more/detect-more-about-custom-rules.png)
 
