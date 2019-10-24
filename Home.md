@@ -9,10 +9,10 @@ Welcome to the Continuous Compliance on AWS Workshop.
 - [**Lesson 1: Automating AWS Resources**](automate-intro) - **45 mins**
     - [Learning objectives](lesson-1-learning-objectives) - 1 min
     - [1.1 AWS CloudFormation](1.1) - 8 mins
-    - [1.2 Access the CloudFormation console](automate-cloudformation-console) - 5 mins
-    - [1.3 AWS CodePipeline](automate-codepipeline-components) - 10 mins
-    - [1.4 Use the CodePipeline Console](automate-codepipeline-console) - 10 mins
-    - [1.5 Launch a CloudFormation stack that deploys a simple deployment pipeline](automate-launch-pipeline-stack) - 10 mins
+    - [1.2 Access the CloudFormation console](1.2) - 5 mins
+    - [1.3 AWS CodePipeline](1.3) - 10 mins
+    - [1.4 Use the CodePipeline Console](1.4) - 10 mins
+    - [1.5 Launch a CloudFormation stack that deploys a simple deployment pipeline](1.5) - 10 mins
     - [Lesson 1 Quiz](Lesson-1-Quiz) - 2 mins
 - [**Lesson 2: Preventive Controls**](prevent-intro) - **31 mins**
     - [Learning objectives](lesson-2-learning-objectives) - 1 min
