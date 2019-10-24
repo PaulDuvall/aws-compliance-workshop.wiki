@@ -38,7 +38,7 @@
 * [**Lesson 6: Continuous Compliance**](compliance-intro)
   * [Learning objectives](lesson-6-learning-objectives)
   * [6.1 Describe a prevention, detection and remediation workflow](6.1)
-  * [6.2 Manually provision an automatic remediation solution using AWS Console](compliance-exercise-cloudformation-config-rules)
+  * [6.2 Manually provision an automatic remediation solution using AWS Console](6.2)
   * [6.3 Create an end-to-end continuous compliance solution using CloudFormation and CodePipeline](compliance-exercise-cloudformation-pipeline)
   * [Lesson 6 Quiz](Lesson-6-Quiz)
 * [**Summary**](Course-Summary)

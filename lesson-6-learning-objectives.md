@@ -4,5 +4,5 @@ By the end of this lesson, you will put together preventive, detective, and reme
 
 By the end of this lesson, you will be able to do the following:
 * [Describe a workflow for preventing, detection and remediation of noncompliant resources](6.1)
-* [Manually provision an automatic remediation solution using Config Rules, CloudWatch Event Rules, and Lambda](compliance-exercise-cloudformation-config-rules)
+* [Manually provision an automatic remediation solution using Config Rules, CloudWatch Event Rules, and Lambda](6.2)
 * [Create a continuous delivery solution for preventing, detecting, and remediating noncompliant resources using CloudFormation and CodePipeline](compliance-exercise-cloudformation-pipeline)

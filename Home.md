@@ -42,7 +42,7 @@ Welcome to the Continuous Compliance on AWS Workshop.
 - [**Lesson 6: Continuous Compliance**](compliance-intro) - **36 mins**
     - [Learning objectives](lesson-6-learning-objectives) - 1 min
     - [6.1 Describe a prevention, detection and remediation workflow](6.1) - 8 mins
-    - [6.2 Manually provision an automatic remediation solution using AWS Console](compliance-exercise-cloudformation-config-rules) - 10 mins
+    - [6.2 Manually provision an automatic remediation solution using AWS Console](6.2) - 10 mins
     - [6.3 Create an end-to-end continuous compliance solution using CloudFormation and CodePipeline](compliance-exercise-cloudformation-pipeline) - 15 mins
     - [Lesson 6 Quiz](Lesson-6-Quiz) - 2 mins
 - [**Summary**](Course-Summary) - **3 mins**
