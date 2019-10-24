@@ -10,19 +10,19 @@ The exercises shown here will run auto remediations based on AWS resource change
 There are many ways to detect and then remediate noncompliant resources on AWS but most of the actual detection is performed either in a custom or a managed Lambda function. The difference appears in which combination of services are used to trigger the detection and remediation solutions and this can be a combination of AWS Config Rules, CloudWatch Event Rules, and several other services covered later. 
 
 
-## Detect with CloudWatch Event Rules that calls a Lambda Remediation
+## Detect with CloudWatch Event Rules and Remediate with Lambda
 
 CloudWatch Event Rules detects resource changes and runs a custom Lambda function to remediate the noncompliant resources. 
 
 ![CloudWatch Event Remediation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-cwe-s3-remediation.png)
 
-## Detect with Config Rules and Remediate with CloudWatch Event Rules that calls an SSM Automation Remediation
+## Detect with Config Rules and Remediate using an SSM Automation Remediation Triggered by CloudWatch Event Rules 
 
 AWS Config Rules runs a managed Config Rule (written and maintained by AWS in Lambda) to detect and an AWS SSM Automation to remediate the noncompliant resource (generally requires SSM agent)
 
 ![Remediation SSM Automation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-ssm-automation.png)
 
-## Detect with Managed (or Custom) Config Rules and Remediate with CloudWatch Event Rules that calls a Custom Lambda Remediation
+## Detect with Managed (or Custom) Config Rules and Remediate using a Custom Lambda function triggered by CloudWatch Event Rules
 
 AWS Config Rules runs a managed Config Rule (written and maintained by AWS in Lambda) to detect and CloudWatch Event Rules detects AWS Config Compliance changes and runs a custom Lambda function to remediate
 
