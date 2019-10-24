@@ -28,18 +28,18 @@ Most of the typical activities involved in “compliance” are nothing more tha
 
 [![](https://pmd-polly-1728-polly-files.s3.amazonaws.com/cd-assembly.png)](https://youtu.be/cmv8AH6P7c8)
 
+One way to visualize Continuous Delivery is to imagine a factory assembly line where cross-functional engineers work on various parts of the software as it moves in its lifecycle.
 
-One way to visualize this is to imagine a factory assembly line where cross-functional engineers work on various parts of the software as is moves in its lifecycle. 
+In the past, teams delivered software only every few months or so, because of manual, error-prone processes. Often pieces of the delivery package went back and forth between teams separated by silos. This was a long, drawn-out, and expensive exercise, with the final package assembled at the 11th hour with teams vowing never to repeat it.
 
-Now, in the past teams might only deliver software every few months or so - because of manual, error-prone processes. Often pieces of the delivery package go back and forth between teams separated by silos. This is a long, drawn-out and expensive exercise with the final package assembled at the 11th hour with teams vowing to never repeat it again. 
+With Continuous Delivery, software can be delivered several times a day, once a week or as often as you want. It is always in a releasable state.
 
-With this, software can be delivered several times a day, once a week or as often as you want - it’s always in a releasable state. 
+When compared to traditional delivery methods, Continuous Delivery offers two keys advantages. The first is that the software is always ready to release, meaning you do not stop and make a special effort to release the software. The second is that there are not any walls between the teams. Instead, there are autonomous teams made up of developers, testers, infrastructure, etc. all contributing to a single path to production.
 
-When compared to traditional delivery methods, it offers two keys advantages. The first is that the software is always ready to release meaning you don’t stop and make a special effort to release the software. The second is that there aren’t any walls between the teams. Instead, there are autonomous teams that are made up of developers, testers, infrastructure, etc. all contributing to a single path to production. 
+Continuous Delivery is not exclusive to application developer changes. No matter whether it is a change to the infrastructure, data, or whatever, the entire package is built, tested, analyzed, and deployed. When it passes all these checks, it becomes a release candidate and could potentially be released to users, if the business chooses to do so.
 
-We’re not just talking about application developer changes here. No matter if it’s a change to the infrastructure, data or whatever, the entire package gets built, tested, analyzed and deployed. When it passes all these checks, it becomes a release candidate that could potentially released to users, if the business chooses to do so. 
+When a problem is discovered, a quick feedback loop ensures that team members are notified that something is wrong and needs to be corrected, and the assembly line stops. This is when team members prioritize correcting the error and committing it so that it moves along in the path to production.
 
-Now, when a problem is discovered, quick feedback notifies team members that something’s wrong that needs to be fixed and the assembly line stops. This is when team members make it a priority to fix the error and commit it so that it moves along in the path to production. 
+In summary, Continuous Delivery is concerned with all parts of the software system and how all team members work as part of this single path to production. This way, software gets to users quicker and in a more predictable manner.
 
-So, in summary, it’s concerned with all parts of the software system and how all team members work as part of this single path to production. This way, software gets to users quicker and in a more predictable manner.
 
