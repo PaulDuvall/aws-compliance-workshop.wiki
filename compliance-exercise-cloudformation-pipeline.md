@@ -522,7 +522,7 @@ Next, you will create an S3 bucket that allows people to put files into the buck
 You will receive this message: *You have provided public access to this bucket. We highly recommend that you never grant any kind of public access to your S3 bucket.*
 
 
-## Verify Compliance
+### Verify Compliance
 In this section, you will verify that the Config Rule has been triggered and that the S3 bucket resource has been automatically remediated.
 1. Go to the [Config](https://console.aws.amazon.com/config/) console.
 2. Click on **Rules**.
