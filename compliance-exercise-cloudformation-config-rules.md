@@ -228,3 +228,7 @@ for (var i = 0, len = resource.length; i < len; i++) {
 * [AWS::Config::ConfigRule properties](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-config-configrule.html#aws-resource-config-configrule-properties)
 * [Start Automation Execution Examples](https://docs.aws.amazon.com/cli/latest/reference/ssm/start-automation-execution.html#examples)
 * [AWS-ReleaseElasticIP](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-aws-releaseelasticip.html) SSM Automation
+
+# Cleanup
+
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.

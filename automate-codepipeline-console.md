@@ -81,7 +81,11 @@ From the AWS CodePipeline console, select the pipeline you previously created:
 * Select **Delete**
 * Type in the _name of the pipeline_ to confirm deletion and select **Delete**
 
-## Resources
+## Additional Resources
 
 * [Tutorial: Create a Pipeline That Uses Amazon S3 as a Deployment Provider
 ](https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials-s3deploy.html)
+
+# Cleanup
+
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.

@@ -118,3 +118,7 @@ In this course, you will be using CodePipeline to create a continuous delivery w
 # Additional Resources
 
 For more information, see: [Create a Pipeline using the AWS CodePipeline Console](https://stelligent.com/2016/03/08/create-a-pipeline-using-the-aws-codepipeline-console/)
+
+# Cleanup
+
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.

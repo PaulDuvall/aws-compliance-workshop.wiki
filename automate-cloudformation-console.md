@@ -69,4 +69,4 @@ aws s3 sync /home/ec2-user/environment/lesson1 s3://mybucket
 
 # Cleanup
 
-* To cleanup resources, follow the [Cleanup](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites#cleanup) instructions.
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.

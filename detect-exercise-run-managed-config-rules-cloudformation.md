@@ -1,4 +1,4 @@
-# Lesson 3.4
+# 3.4
 
 Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
@@ -42,3 +42,7 @@ aws cloudformation create-stack --stack-name ccoa-config-rules-s3 --capabilities
 1. Go to [AWS Config Rules](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) Dashboard
 
 ![AWS Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-aws-config-rules-dashboard-2.png)
+
+# Cleanup
+
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.

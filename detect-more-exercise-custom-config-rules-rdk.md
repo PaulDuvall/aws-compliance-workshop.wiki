@@ -110,3 +110,7 @@ rdk create rdk-s3-logging-rule --source-identifier S3_BUCKET_LOGGING_ENABLED -r 
 * [The AWS Config Rules Development Kit](https://github.com/awslabs/aws-config-rdk)
 * [RDK Full Documentation](https://buildmedia.readthedocs.org/media/pdf/rdk/latest/rdk.pdf)
 * [AWS Config Supported AWS Resource Types and Resource Relationships](https://docs.aws.amazon.com/config/latest/developerguide/resource-config-reference.html)
+
+# Cleanup
+
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.

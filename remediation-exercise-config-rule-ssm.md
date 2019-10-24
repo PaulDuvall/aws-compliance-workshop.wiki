@@ -105,3 +105,8 @@ passRole
 ```
 4. Use existing role (and use the role you created)
 5. `ccoa-cwe-eip-rule`
+
+
+# Cleanup
+
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.

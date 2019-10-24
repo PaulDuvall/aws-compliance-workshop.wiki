@@ -250,6 +250,6 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 * [AWS-ReleaseElasticIP](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-aws-releaseelasticip.html) SSM Automation
 
 
-## Cleanup
+# Cleanup
 
-Follow these instructions: [Cleanup](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites#cleanup)
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.
