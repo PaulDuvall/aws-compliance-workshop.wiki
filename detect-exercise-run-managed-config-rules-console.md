@@ -1,8 +1,6 @@
-# Lesson 3.3
+# 3.3 Run Managed Config Rules from the console
 
-*Exercise: Run Managed Config Rules from the console*
-
-"AWS Config provides AWS managed rules, which are predefined, customizable rules that AWS Config uses to evaluate whether your AWS resources comply with common best practices. ... For example, you can define the rule's scope to constrain which resources trigger an evaluation for the rule, such as EC2 instances or volumes." [Source](https://docs.aws.amazon.com/config/latest/developerguide/evaluate-config_use-managed-rules.html)
+"AWS Config provides AWS managed rules, which are predefined, customizable rules that AWS Config uses to evaluate whether your AWS resources comply with common best practices. For example, you can define the rule's scope to constrain which resources trigger an evaluation for the rule, such as EC2 instances or volumes." [Source](https://docs.aws.amazon.com/config/latest/developerguide/evaluate-config_use-managed-rules.html)
 
 ![Managed Config Rules](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-managed-rules.png)
 
