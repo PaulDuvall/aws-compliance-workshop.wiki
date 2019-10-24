@@ -212,7 +212,7 @@ for (var i = 0, len = resource.length; i < len; i++) {
 }
 ```
 
-## View Config Rules
+## Verify Compliance
 1. Go to the [Config](https://console.aws.amazon.com/config/) console.
 2. Click on **Rules**.
 3. Select the **s3-bucket-public-write-prohibited** rule.
