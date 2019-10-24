@@ -1,6 +1,6 @@
 # 4.3 Setup Custom Config Rules using the Rules Development Kit (RDK)
 
-Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
+Review and ensure that you have setup your [development environment](#0.2) before going through the steps below.
 
 # Create a new S3 Bucket
 
@@ -114,4 +114,4 @@ rdk create rdk-s3-logging-rule --source-identifier S3_BUCKET_LOGGING_ENABLED -r 
 
 # Cleanup
 
-Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.
+Go to [Cleanup](0.2#cleanup) to remove any resources you created in this sublesson.

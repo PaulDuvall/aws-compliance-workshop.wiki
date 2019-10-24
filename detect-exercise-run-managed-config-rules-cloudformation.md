@@ -1,6 +1,6 @@
 # 3.4 Run Managed Config Rules using CloudFormation
 
-Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
+Review and ensure that you have setup your [development environment](#0.2) before going through the steps below.
 
 # Create a new template
 
@@ -49,4 +49,4 @@ Go to [AWS Config Rules](https://console.aws.amazon.com/config/home?region=us-ea
 
 # Cleanup
 
-Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.
+Go to [Cleanup](0.2#cleanup) to remove any resources you created in this sublesson.

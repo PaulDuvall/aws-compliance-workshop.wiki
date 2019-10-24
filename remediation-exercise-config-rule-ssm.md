@@ -2,7 +2,7 @@
 
 **@todo: FIX THIS**
 
-Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
+Review and ensure that you have setup your [development environment](#0.2) before going through the steps below.
 
 # Autoremediate from the AWS Console
 
@@ -109,4 +109,4 @@ passRole
 
 # Cleanup
 
-Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.
+Go to [Cleanup](0.2#cleanup) to remove any resources you created in this sublesson.
