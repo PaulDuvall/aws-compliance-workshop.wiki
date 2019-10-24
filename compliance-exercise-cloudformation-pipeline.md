@@ -1,4 +1,4 @@
-# 6.3 Create end-to-end continuous compliance solution using CloudFormation and CodePipeline
+# 6.3 Create an end-to-end continuous compliance solution using CloudFormation and CodePipeline
 
 ## CloudFormation Template
 
