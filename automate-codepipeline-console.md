@@ -71,7 +71,7 @@ git push
 
 # Edit a pipeline
 
-To edit a pipeline, follow the instructions below -
+To edit a pipeline, follow the instructions below.
 
 From the AWS CodePipeline console, select the pipeline you previously created:
 
@@ -83,7 +83,7 @@ From the AWS CodePipeline console, select the pipeline you previously created:
 
 # Delete a Pipeline
 
-To delete a pipeline -
+To delete a pipeline, follow the instructions below.
 
 From the AWS CodePipeline console, select the pipeline you previously created:
 

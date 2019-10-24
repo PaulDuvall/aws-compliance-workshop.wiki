@@ -64,13 +64,13 @@ For more information, see [Troubleshooting AWS CodePipeline Artifacts](https://s
 
 # Transitions
 
-To disable a transition-
+To disable a transition, follow the instructions below.
 
 ```
 aws codepipeline disable-stage-transition --pipeline-name MyFirstPipeline --stage-name Staging --transition-type Inbound --reason "My Reason"
 ```
 
-To enable a transition-
+To enable a transition, follow the instructions below.
 
 ```
 aws codepipeline enable-stage-transition --pipeline-name MyFirstPipeline --stage-name Staging  --transition-type Inbound
@@ -78,9 +78,9 @@ aws codepipeline enable-stage-transition --pipeline-name MyFirstPipeline --stage
 
 # Export a Pipeline
 
-After manually creating a pipeline, you can export its contents in JSON format using the CLI. This is helpful when you want to run it from the CLI later or through AWS CloudFormation
+After manually creating a pipeline, you can export its contents in JSON format using the CLI. This is helpful when you want to run it from the CLI later or through AWS CloudFormation.
 
-To pipe the contents of a specific pipeline to a JSON file, run the command below replacing `YOUR_PIPELINE_NAME` with your pipeline name - as found at in your [AWS CodePipeline Console](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1).
+To pipe the contents of a specific pipeline to a JSON file, run the command below replacing `YOUR_PIPELINE_NAME` with your pipeline nameas found in your [AWS CodePipeline Console](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1).
 
 `aws codepipeline get-pipeline --name YOUR_PIPELINE_NAME > my-pipeline.json`
 
