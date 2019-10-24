@@ -24,6 +24,7 @@ AWS Config makes it easy to monitor compliance status across multiple accounts a
 
 ## AWS Config Rules Relationships Changes
 
+As shown below, once you have created a Config Rule, you can view its relationships with other AWS resources, see its compliance history, and view the configuration changes that have been applied to the monitored resources. 
 
 ![Config Rules Relationships Changes](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-rules-relationships-changes.png)
 
