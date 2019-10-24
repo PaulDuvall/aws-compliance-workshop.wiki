@@ -1,5 +1,5 @@
 * [**Home**](Home)
-* [**Introduction**](Course-Introduction)
+* [**Introduction**](0.0)
 * [**The Current State of Compliance**](course-current-state-of-complance)
 * [**Setup Development Environment**](0.2)
 * [**Lesson 1: Automating AWS Resources**](automate-intro)
