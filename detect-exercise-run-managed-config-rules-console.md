@@ -17,7 +17,7 @@
 
 ![Config Rules Encrypted Volumes](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-aws-config-rules-encrypt-volumes.png)
 
-# Resources
+# Additional Resources
 
 * [List of AWS Config Managed Rules](https://docs.aws.amazon.com/config/latest/developerguide/managed-rules-by-aws-config.html)
 

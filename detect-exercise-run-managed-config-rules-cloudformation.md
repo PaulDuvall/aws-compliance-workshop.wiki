@@ -1,13 +1,13 @@
-# 3.4
+# 3.4 Run Managed Config Rules using CloudFormation
 
 Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 # Create a new template
 
-1. From AWS Cloud9, create a new file: `
+1. From AWS Cloud9, create a new file.
 ```
 cd ~/environment/ccoa
-touch ccoa-config-rules-s3.yml
+touch ccoa-lesson3-config-rules-s3.yml
 ```
 1. Open the file and paste the template configuration below and save.
 
@@ -30,16 +30,16 @@ Resources:
 # Launch the CloudFormation stack from the CLI
 
 ```
-aws cloudformation create-stack --stack-name ccoa-config-rules-s3 --capabilities CAPABILITY_NAMED_IAM --disable-rollback --template-body file:///home/ec2-user/environment/ccoa/ccoa-config-rules-s3.yml
+aws cloudformation create-stack --stack-name ccoa-lesson3-config-rules-s3 --capabilities CAPABILITY_NAMED_IAM --disable-rollback --template-body file:///home/ec2-user/environment/ccoa/ccoa-lesson3-config-rules-s3.yml
 ```
 
-**Check the status**
+## Check the status
 
-```aws cloudformation describe-stacks --stack-name ccoa-config-rules-s3```
+```aws cloudformation describe-stacks --stack-name ccoa-lesson3-config-rules-s3```
 
 # View AWS Config Rules Dashboard
 
-1. Go to [AWS Config Rules](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) Dashboard
+Go to [AWS Config Rules](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) Dashboard and view the results.
 
 ![AWS Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect/detect-aws-config-rules-dashboard-2.png)
 
