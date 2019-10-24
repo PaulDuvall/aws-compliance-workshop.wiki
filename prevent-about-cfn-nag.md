@@ -1,4 +1,6 @@
-# Lesson 2.1
+# 2.1 Static Analysis
+
+@todo: Add static analysis commentary and screenshots
 
 [cfn_nag](https://github.com/stelligent/cfn_nag) is an open source static analysis tool for CloudFormation templates that can discover obvious security flaws before deployment. This can include things like open security groups, wildcard IAM permissions or missing encryption settings.
 
