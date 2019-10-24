@@ -8,9 +8,6 @@ In the figure below, you see a simple pipeline in CodePipeline that illustrates 
 
 ![Annotated CodePipeline](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-annotated-2.png)
 
-In the figure below, you see how Input and Output artifacts are defined in CodePipeline stages.
-
-![CodePipeline Artifacts](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-artifacts.png)
 
 With CodePipeline, you can do the following: 
 
@@ -19,10 +16,6 @@ With CodePipeline, you can do the following:
 * **Speed up delivery while improving quality** - You can automate your release process to allow your developers to test and release code incrementally and speed up the release of new features to your customers.
 * **Use your favorite tools** - You can incorporate your existing source, build, and deployment tools into your pipeline. For a full list of AWS services and third-party tools currently supported by AWS CodePipeline, see [Product and Service Integrations](https://docs.aws.amazon.com/codepipeline/latest/userguide/integrations.html).
 * **View progress at-a-glance** - You can review real-time status of your pipelines, check the details of any alerts, retry failed actions, view details about the source revisions used in the latest pipeline execution in each stage, and manually rerun any pipeline." ([Source](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html))
-
-# Create a Pipeline using the AWS CodePipeline Console
-
-For more information, see: [Create a Pipeline using the AWS CodePipeline Console](https://stelligent.com/2016/03/08/create-a-pipeline-using-the-aws-codepipeline-console/)
 
 # Stages
 
@@ -53,7 +46,13 @@ Approval | Manual
 
 # Artifacts
 
-Each action can declare input and output artifacts that will be stored in an S3 bucket. These are objects that it will either expect to have before it runs, or objects that it will produce and make available after it runs. For more information, see [Troubleshooting AWS CodePipeline Artifacts](https://stelligent.com/2018/09/06/troubleshooting-aws-codepipeline-artifacts/).
+Each action can declare input and output artifacts that will be stored in an S3 bucket. These are objects that it will either expect to have before it runs, or objects that it will produce and make available after it runs.
+
+In the figure below, you see how Input and Output artifacts are defined in CodePipeline stages.
+
+![CodePipeline Artifacts](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-artifacts.png)
+
+For more information, see [Troubleshooting AWS CodePipeline Artifacts](https://stelligent.com/2018/09/06/troubleshooting-aws-codepipeline-artifacts/).
 
 # Edit a pipeline
 
@@ -79,7 +78,7 @@ From the AWS CodePipeline console, select the pipeline you previously created:
 
 # Revision
 
-"A revision is a change made to a source that is configured in a source action for AWS CodePipeline, such as a pushed commit to a GitHub repository or an update to a file in a versioned Amazon S3 bucket." (Source)
+"A revision is a change made to a source that is configured in a source action for AWS CodePipeline, such as a pushed commit to a GitHub repository or an update to a file in a versioned Amazon S3 bucket." [Source](https://docs.aws.amazon.com/codepipeline/latest/userguide/concepts.html)
 
 # Transitions
 
@@ -110,20 +109,22 @@ For more information, see [get-pipeline](https://docs.aws.amazon.com/cli/latest/
 
 # Rapid delivery
 
-AWS CodePipeline automates your software release process, allowing you to rapidly release new features to your users. With CodePipeline, you can quickly iterate on feedback and get new features to your users faster.
+"AWS CodePipeline automates your software release process, allowing you to rapidly release new features to your users. With CodePipeline, you can quickly iterate on feedback and get new features to your users faster." [Source](https://aws.amazon.com/codepipeline/)
 
-Automating your build, test, and release process allows you to quickly and easily test each code change and catch bugs while they are small and simple to fix. You can ensure the quality of your application or infrastructure code by running each change through your staging and release process.
+"Automating your build, test, and release process allows you to quickly and easily test each code change and catch bugs while they are small and simple to fix. You can ensure the quality of your application or infrastructure code by running each change through your staging and release process."" [Source](https://aws.amazon.com/codepipeline/)
 
 # Configurable workflow
 
-AWS CodePipeline allows you to model the different stages of your software release process using the console interface, the AWS CLI, AWS CloudFormation, or the AWS SDKs. You can easily specify the tests to run and customize the steps to deploy your application and its dependencies.
+"AWS CodePipeline allows you to model the different stages of your software release process using the console interface, the AWS CLI, AWS CloudFormation, or the AWS SDKs. You can easily specify the tests to run and customize the steps to deploy your application and its dependencies."" [Source](https://aws.amazon.com/codepipeline/)
 
 # Get started fast
 
-With AWS CodePipeline, you can immediately begin to model your software release process. There are no servers to provision or set up. CodePipeline is a fully managed continuous delivery service that connects to your existing tools and systems.
+"With AWS CodePipeline, you can immediately begin to model your software release process. There are no servers to provision or set up. CodePipeline is a fully managed continuous delivery service that connects to your existing tools and systems." [Source](https://aws.amazon.com/codepipeline/)
 
 # Easy to integrate
 
-AWS CodePipeline can easily be extended to adapt to your specific needs. You can use our pre-built plugins or your own custom plugins in any step of your release process. For example, you can pull your source code from GitHub, use your on-premises Jenkins build server, run load tests using a third-party service, or pass on deployment information to your custom operations dashboard.
+"AWS CodePipeline can easily be extended to adapt to your specific needs. You can use our pre-built plugins or your own custom plugins in any step of your release process. For example, you can pull your source code from GitHub, use your on-premises Jenkins build server, run load tests using a third-party service, or pass on deployment information to your custom operations dashboard." [Source](https://aws.amazon.com/codepipeline/)
 
-[Source](https://aws.amazon.com/codepipeline/)
+# Additional Resources
+
+For more information, see: [Create a Pipeline using the AWS CodePipeline Console](https://stelligent.com/2016/03/08/create-a-pipeline-using-the-aws-codepipeline-console/)
