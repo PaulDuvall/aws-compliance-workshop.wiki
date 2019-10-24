@@ -6,7 +6,7 @@ When setting up AWS Config, you can configure settings such as turning on/off Co
 
 # Enable AWS Config Recording
 
-In this section, you’ll configure the settings for AWS Config which includes turning on the Conifig recorder along with a delivery channel. If you’ve already configured AWS Config, this section is optional. Here are the steps:
+In this exercise, you will configure the settings for AWS Config which includes turning on the Config recorder along with a delivery channel. If you have already configured AWS Config, this section is optional. Here are the steps:
 
 1. Go to the AWS [Config](https://console.aws.amazon.com/config/) console.
 1. If it is your first time using Config, click the **Get Started** button.
