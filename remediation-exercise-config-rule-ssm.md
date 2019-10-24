@@ -1,4 +1,4 @@
-# 5.2
+# 5.2 Run an AWS Config Rule auto remediation routine from AWS Console
 
 **@todo: FIX THIS**
 
