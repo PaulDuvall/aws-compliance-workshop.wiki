@@ -35,7 +35,11 @@ aws cloudformation create-stack --stack-name ccoa-lesson3-config-rules-s3 --capa
 
 ## Check the status
 
+From your Cloud9 terminal, type the following: 
+
 ```aws cloudformation describe-stacks --stack-name ccoa-lesson3-config-rules-s3```
+
+Or, go to the [CloudFormation](https://console.aws.amazon.com/cloudformation/) console.
 
 # View AWS Config Rules Dashboard
 
