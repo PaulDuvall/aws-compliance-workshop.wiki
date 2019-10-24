@@ -140,7 +140,7 @@ To integrate with GitHub, AWS CodePipeline uses OAuth tokens. Go to [GitHub's To
 
 Throughout the lessons, you may be instructed to or wish to terminate AWS resources that are no longer in use. This section provides examples of deleting, terminating, and cleaning up these resources. 
 
-From your AWS Cloud9 terminal, type (replacing [mybucket](#create-an-s3-bucket) with the bucket generated in S3 by CodePipeline):
+From your AWS Cloud9 terminal, type the following (replacing [mybucket](#create-an-s3-bucket) and `REGIONCODE` with the buckets you generated in the various exercises):
 
 ```
 aws s3 ls
