@@ -9,7 +9,7 @@ The Continuous Compliance on AWS course has a heavy focus on the *use* of AWS De
   * [AWS CodePipeline](https://aws.amazon.com/codepipeline/) - a fully-managed service for releasing software using Continuous Delivery
   * [AWS CodeCommit](https://aws.amazon.com/codecommit/) -  a fully-managed service for storing code in private Git repositories
   * [AWS CodeBuild](https://aws.amazon.com/codebuild/) - a fully-managed service for building and testing code
-  * [AWS Config](https://aws.amazon.com/config/) and Config Rules - a fully-managed service for tracking resource inventory and changes. AWS Config Rules checks whether changes violate any of the conditions in your rules.
+  * [AWS Config](https://aws.amazon.com/config/) and [Config Rules](https://docs.aws.amazon.com/config/latest/developerguide/evaluate-config.html) - a fully-managed service for tracking resource inventory and changes. AWS Config Rules checks whether changes violate any of the conditions in your rules.
   * [Amazon CloudWatch Event Rules](https://docs.aws.amazon.com/AmazonCloudWatch/latest/events/Create-CloudWatch-Events-Rule.html) - a fully-managed service for detecting events and triggering targets that can remediate noncompliant resources.
 
 # Examples
