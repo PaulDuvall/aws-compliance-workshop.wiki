@@ -218,8 +218,10 @@ for (var i = 0, len = resource.length; i < len; i++) {
 3. Select the **s3-bucket-public-write-prohibited** rule.
 4. Click the **Re-evaluate** button.
 5. Go back to **Rules** in the [Config](https://console.aws.amazon.com/config/) console.
-6. Go to the [S3](https://console.aws.amazon.com/s3/) console and choose the `ccoa-s3-write-violation-ACCOUNTID` bucket that the bucket policy has been removed. 
-7. Go back to **Rules** in the [Config](https://console.aws.amazon.com/config/) console and confirm that the **s3-bucket-public-write-prohibited** rule is **Compliant**. 
+6. Go to the [S3](https://console.aws.amazon.com/s3/) console and choose the `ccoa-s3-write-violation-ACCOUNTID` bucket
+7. Click on the **Permissions** tab
+8. Click on the **Bucket Policy** and ensure that bucket policy has been removed.
+9. Go back to **Rules** in the [Config](https://console.aws.amazon.com/config/) console and confirm that the **s3-bucket-public-write-prohibited** rule is **Compliant**. 
 
 # Additional Resources
 
