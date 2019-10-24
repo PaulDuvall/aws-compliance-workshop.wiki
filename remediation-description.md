@@ -1,9 +1,8 @@
 # 5.1 Describe different ways to perform automatic remediations
 
-
 You can configure AWS to run automatic remediations based on a schedule or based on events. For example, you can run Lambda to make an AWS resource compliant with the organizational or team directive based on the results of Amazon Inspector Security Findings. You can use Amazon CloudWatch Events to look for changes to certain resources (e.g. Amazon S3 permissions) and trigger Lambda to automatically modify the resource to maintain compliance.
 
-The exercises shown here will run auto remediations based on AWS resource changes detected by AWS Config Rules that trigger AWS Systems Manager Automation documents to modify the resource so that it is compliant.
+The exercises in this lesson will run auto remediations based on AWS resource changes detected by AWS Config Rules that trigger AWS Systems Manager Automation documents to modify the resource so that it is compliant.
 
 # Remediation Scenarios
 
@@ -12,7 +11,7 @@ There are many ways to detect and then remediate noncompliant resources on AWS b
 
 ## Detect with CloudWatch Event Rules and Remediate with Lambda
 
-CloudWatch Event Rules detects resource changes and runs a custom Lambda function to remediate the noncompliant resources. 
+CloudWatch Event Rules detects noncompliant resource changes and runs a custom Lambda function to remediate these noncompliant resources. 
 
 ![CloudWatch Event Remediation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-cwe-s3-remediation.png)
 
@@ -27,7 +26,6 @@ AWS Config Rules runs a managed Config Rule (written and maintained by AWS in La
 AWS Config Rules runs a managed Config Rule (written and maintained by AWS in Lambda) to detect and CloudWatch Event Rules detects AWS Config Compliance changes and runs a custom Lambda function to remediate
 
 ![Remediation Lambda](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-lambda.png)
-
 
 ## Other Auto Remediation Scenarios
 
