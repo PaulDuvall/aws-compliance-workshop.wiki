@@ -1,12 +1,14 @@
-# 1.5
+# 1.5 Launch a CloudFormation stack that deploys a simple deployment pipeline
+
+@todo: Have student upload files to their own S3 bucket
 
 Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
-1. From AWS Cloud9, create directory and file:
+1. From AWS Cloud9, create a directory and file:
 ```
-mkdir ~/environment/lesson1
-cd ~/environment/lesson1
-touch pipeline-example.yml
+mkdir ~/environment/ccoa/
+cd ~/environment/ccoa
+touch lesson1-pipeline-example.yml
 ```
 2. Open the file and paste the template configuration below and save.
 
@@ -207,34 +209,28 @@ Outputs:
 From your Cloud9 terminal, type the following (replacing `you@example.com` and `mybucket`):
 
 ```
-aws cloudformation create-stack --stack-name pipeline-example --template-body file:///home/ec2-user/environment/lesson1/pipeline-example.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=paulduvall.io ParameterKey=CodeCommitS3Key,ParameterValue=ccoa-workshop/ccoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name lesson1-pipeline-example --template-body file:///home/ec2-user/environment/ccoa/lesson1-pipeline-example.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=paulduvall.io ParameterKey=CodeCommitS3Key,ParameterValue=ccoa-workshop/ccoa-lesson1-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 # Launch the Deployment Pipeline
 
 1. Once the [CloudFormation stack](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/) is successful, select the checkbox next to the stack and click the **Outputs** tab. 
-1. From **Outputs**, click on the **PipelineUrl** output. 
+1. From the **Outputs** tab, click on the **PipelineUrl** output. 
 
-# Get pipeline metdata
+# Get pipeline metadata
 
-Get the generated pipeline name by going to [CodePipeline Console](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1)
+Get the generated pipeline name by going to [CodePipeline Console](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1).
 
-From AWS Cloud9 terminal, type the folowing (replacing `pipeline-example`):
+From AWS Cloud9 terminal, type the following (replacing `YOURPIPELINENAME` with the generated name):
 
 ```
-aws codepipeline get-pipeline --name pipeline-example
+aws codepipeline get-pipeline --name YOURPIPELINENAME
 ```
+
+# Additional Resources
+
+1. Download the [pipeline-example.yml](https://github.com/PaulDuvall/aws-compliance-workshop/blob/master/lesson1-automation/pipeline-example.yml) CloudFormation template.
 
 # Cleanup
 
-From your AWS Cloud9 terminal, type (replacing `mybucket` with the bucket generated in S3 by CodePipeline):
-
-```
-aws s3 ls
-aws s3 rb s3://mybucket --force
-aws cloudformation delete-stack --stack-name pipeline-example
-```
-
-# Resources
-
-1. Download the [pipeline-example.yml](https://github.com/PaulDuvall/aws-compliance-workshop/blob/master/lesson1-automation/pipeline-example.yml) CloudFormation template.
+Go to [Cleanup](#Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.
