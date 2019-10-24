@@ -222,12 +222,10 @@ for (var i = 0, len = resource.length; i < len; i++) {
 6. Go to the [S3](https://console.aws.amazon.com/s3/) console and choose the `ccoa-s3-write-violation-ACCOUNTID` bucket that the bucket policy has been removed. 
 7. Go back **Rules** in the [Config](https://console.aws.amazon.com/config/) console and confirm that the **s3-bucket-public-write-prohibited** rule is **Compliant** 
 
-## Resources
+# Additional Resources
 
-* [ec2-eip-remediation.yml](https://github.com/PaulDuvall/aws-compliance-workshop/tree/master/lesson5-remediation/ec2-eip-remediation.yml)
 * [AWS::Config::ConfigRule properties](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-config-configrule.html#aws-resource-config-configrule-properties)
-* [Start Automation Execution Examples](https://docs.aws.amazon.com/cli/latest/reference/ssm/start-automation-execution.html#examples)
-* [AWS-ReleaseElasticIP](https://docs.aws.amazon.com/systems-manager/latest/userguide/automation-aws-releaseelasticip.html) SSM Automation
+execution.html#examples)
 
 # Cleanup
 
