@@ -1,19 +1,10 @@
-# Two Years?
+# Introduction
 
-![2 Years](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/course-intro/course-intro-integrate-button.jpg)
+This course is most useful if you are a software developer or a security and compliance professional who wants to integrate compliance into every facet of the software development and delivery process. It assumes you have a working knowledge of AWS and programming experience and want to make compliance ubiquitous across all your systems.
 
+In this course, you will learn how to automate compliance on AWS using [AWS Developer Tools](https://aws.amazon.com/products/developer-tools/) and [AWS Management & Governance](https://aws.amazon.com/products/management-tools/) services. The focus of the course is on how to apply continuous delivery to compliance and not on software architectures.
 
-# "These go to eleven"
-![11](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/course-intro/course-intro-11.jpg)
-
-
-# Continuous Compliance on AWS course
-
-This course is most useful if you're a software developer or a security & compliance professional who wants to integrate compliance into every facet of the software development and delivery process. It assumes you have a working knowledge of AWS and programming experience and want to make compliance ubiquitous across all your systems.
-
-In this course, you'll learn how to automate compliance on AWS using [AWS Developer Tools](https://aws.amazon.com/products/developer-tools/) and [AWS Management & Governance](https://aws.amazon.com/products/management-tools/) services. The focus of the course is on how to apply continuous delivery to compliance and not on software architectures.
-
-The Continuous Compliance on AWS course has a heavy focus on the *use* of AWS Developer Tools, AWS Management & Governance tools, and other services, most notably:
+The Continuous Compliance on AWS course has a heavy focus on the *use* of AWS Developer Tools, AWS Management & Governance tools, and other services, most notably the following:
   * [AWS CloudFormation](https://aws.amazon.com/cloudformation/) - a tool you can use to create and manage resources with templates
   * [AWS CodePipeline](https://aws.amazon.com/codepipeline/) - a fully-managed service for releasing software using Continuous Delivery
   * [AWS CodeCommit](https://aws.amazon.com/codecommit/) -  a fully-managed service for storing code in private Git repositories
