@@ -1,4 +1,4 @@
-# 2.1 Static Analysis
+# 2.1 cfn_nag and Static Analysis
 
 @todo: Add static analysis commentary and screenshots
 
