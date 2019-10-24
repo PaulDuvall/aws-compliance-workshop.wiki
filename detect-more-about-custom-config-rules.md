@@ -4,6 +4,10 @@ You can develop custom rules and add them to AWS Config. You associate each cust
 
 You associate this function with your rule, and the rule invokes the function either in response to configuration changes or periodically. The function then evaluates whether your resources comply with your rule and sends its evaluation results to AWS Config. 
 
+# Custom Config Rule Workflow
+
+![About Custom Config Rules](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect-more/detect-more-about-custom-rules.png)
+
 # Launch a Custom Config Rule
 
 1. Launch the [AWS Config Console](https://console.aws.amazon.com/config).
@@ -18,9 +22,7 @@ You associate this function with your rule, and the rule invokes the function ei
 10. Copy the Lambda ARN and paste into **AWS Lambda function ARN*** in the Custom Config Rule.
 11. Choose the **Periodic** trigger.
 12. Click **Save**.
-7. Go to the [AWS Config Dashboard](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refresh the results to see the `ccoa-custom-configrule` rule.
-
-![About Custom Config Rules](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect-more/detect-more-about-custom-rules.png)
+13. Go to the [AWS Config Dashboard](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refresh the results to see the `ccoa-custom-configrule` rule.
 
 # Resources
 [Getting Started with Custom Rules for AWS Config](https://docs.aws.amazon.com/config/latest/developerguide/evaluate-config_develop-rules_getting-started.html)
