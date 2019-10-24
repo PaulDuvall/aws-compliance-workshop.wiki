@@ -1,10 +1,10 @@
-# Lesson 1.2
+# 1.2 Access the CloudFormation console
 
-Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
+Review and ensure that you have setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
 
 # Create a new CloudFormation template
 
-From your AWS Cloud9 terminal, create a new directory and then a new file:
+From your AWS Cloud9 terminal, create a new directory and then a new file.
 
 ```
 mkdir /home/ec2-user/environment/lesson1
@@ -12,7 +12,7 @@ cd /home/ec2-user/environment/lesson1
 touch cfn-example.yml
 ```
 
-Open the `cfn-example.yml` file and paste the contents below and save the file:
+Open the **cfn-example.yml** file and paste the contents below and save the file:
 
 ```
 ---
@@ -59,11 +59,14 @@ aws s3 sync /home/ec2-user/environment/lesson1 s3://mybucket
 
 # View the Outputs
 
-1. Go to the [CloudFormation console](https://console.aws.amazon.com/cloudformation/), and select the stack once it's `CREATE_COMPLETE`, select the **Outputs** tab and select the checkbox next to the stack and click the **Outputs** tab. 
+1. Go to the [CloudFormation console](https://console.aws.amazon.com/cloudformation/) and select the stack once it is **CREATE_COMPLETE**, select the **Outputs** tab and select the checkbox next to the stack and click the **Outputs** tab. 
 1. From **Outputs**, view the **SourceQueueARN** output. 
 
 
 # Resources
 
 * Download the [cfn-example.yml](https://github.com/PaulDuvall/aws-compliance-workshop/blob/master/lesson1-automation/cfn-example.yml) CloudFormation template.
-* To cleanup resources, follow the [Cleanup](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites#cleanup) instructions
+
+# Cleanup
+
+* To cleanup resources, follow the [Cleanup](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites#cleanup) instructions.

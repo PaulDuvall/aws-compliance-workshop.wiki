@@ -1,11 +1,11 @@
-# Lesson 1.1
+# 1.1 AWS CloudFormation
 
 A CloudFormation template is a set of instructions for creating AWS resources, which includes practically everything that can be created in AWS. At its simplest, the service accepts a template (a YAML-based blueprint describing the resources you want to create or update) and creates a Stack (a set of resources created using a single template). The resulting Stacks represent groups of resources whose lifecycles are inherently linked.
 
 # Use AWS CloudFormation
 
-1. Review [Template Anatomy](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html)
-1. Review the top-level objects of a CloudFormation template: **AWSTemplateFormatVersion**, **Description**, **Parameters**, **Resources**, **Mappings**, **Outputs** in the CloudFormation template. The **Resources** object is the only object that's required
+1. Review [Template Anatomy](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/template-anatomy.html).
+1. Review the top-level objects of a CloudFormation template: **AWSTemplateFormatVersion**, **Description**, **Parameters**, **Resources**, **Mappings**, **Outputs** in the CloudFormation template. The **Resources** object is the only object that is required.
 1. **Resources** contain the definitions of the AWS resources you want to create with the template. Each resource is listed separately and specifies the properties necessary for creating that particular resource. The resource declaration begins with a String that specifies the logical name for the resource. The logical name can be used to refer to the resources within the template.
 1. You use **Parameters** to declare values that can be passed to the template when you create the Stack. A parameter is an effective way to specify anything you want users to customize or store in the template itself.
 1. You use **Mappings** to declare conditional values that are evaluated in a similar manner as a switch statement. An example mapping might be to select the correct AMI for the Region and the Architecture Type for the instance type.
@@ -156,7 +156,7 @@ Outputs:
 
 ## CLI
 
-Here's an example using the AWS CLI called from the Cloud9 terminal: 
+Here is an example using the AWS CLI called from the Cloud9 terminal: 
 
 ```
 aws cloudformation create-stack --stack-name ccoa-simple-stack --template-url https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml --capabilities CAPABILITY_NAMED_IAM
@@ -179,7 +179,7 @@ aws cloudformation describe-stacks --stack-name ccoa-simple-stack --query 'Stack
 
 ## SDK
 
-Here's an example using the [Node.js SDK for AWS](https://aws.amazon.com/sdk-for-node-js/):
+Here is an example using the [Node.js SDK for AWS](https://aws.amazon.com/sdk-for-node-js/):
 
 ```
 var AWS = require('aws-sdk');
@@ -215,7 +215,7 @@ exports.handler = function(event, context) {
 
 # CloudFormation Benefits
 
-With CloudFormation, you can define all of your AWS resources as code and it can be treated as a software asset like your application code. Therefore, you can version it, test it, and provision it as part of a continuous process that is deployed to production. Moreover, since it's a declarative model, you can repeatably and safely deploy changes as part of a single source of truth.
+With CloudFormation, you can define all of your AWS resources as code and it can be treated as a software asset like your application code. Therefore, you can version it, test it, and provision it as part of a continuous process that is deployed to production. Moreover, since it is a declarative model, you can repeatably and safely deploy changes as part of a single source of truth.
 
 * Model multiple components of your infrastructure as a unit and as code
 * Single source of truth
@@ -225,9 +225,9 @@ With CloudFormation, you can define all of your AWS resources as code and it can
 
 [AWS Documentation Hub](https://docs.aws.amazon.com/)
 
-Here's the [AWS CloudFormation Documentation](https://docs.aws.amazon.com/cloudformation).
+Here is the [AWS CloudFormation Documentation](https://docs.aws.amazon.com/cloudformation).
 
-There's a [user guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/), [API Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/APIReference/), and [CLI](https://docs.aws.amazon.com/cli/latest/reference/cloudformation) documentation for CloudFormation. You can also visit [AWS Solutions](https://aws.amazon.com/solutions/) for production-ready solutions you can launch from CloudFormation.
+There is a [user guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/), [API Reference](https://docs.aws.amazon.com/AWSCloudFormation/latest/APIReference/), and [CLI](https://docs.aws.amazon.com/cli/latest/reference/cloudformation) documentation for CloudFormation. You can also visit [AWS Solutions](https://aws.amazon.com/solutions/) for production-ready solutions you can launch from CloudFormation.
 
 ## User Guide
 Review the AWS CloudFormation [user guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/).
