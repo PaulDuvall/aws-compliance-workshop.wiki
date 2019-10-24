@@ -1,4 +1,4 @@
-# Lesson 2 - Learning Objectives
+# Learning Objectives
 
 In this lesson, you will learn how to *prevent* infrastructure from being provisioned if there are any noncompliant rules.
 

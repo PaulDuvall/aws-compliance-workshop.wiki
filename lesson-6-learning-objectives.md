@@ -1,4 +1,4 @@
-# Lesson 6 - Learning Objectives
+# Learning Objectives
 
 By the end of this lesson, you will put together preventive, detective, and remediation controls into a complete Continuous Compliance solution.
 

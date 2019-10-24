@@ -1,4 +1,4 @@
-# Lesson 3 - Learning Objectives
+# Learning Objectives
 
 You can establish detective controls that discover changes to your AWS infrastructure and apply rules that you define to determine if the resource is compliant or noncompliant.
 

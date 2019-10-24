@@ -1,4 +1,4 @@
-# Lesson 4 - Learning Objectives
+# Learning Objectives
 
 By the end of this lesson, you will be able to describe CloudWatch Event Rules and write your own custom Config Rule using the Rules Development Kit.
 

@@ -1,4 +1,4 @@
-# Lesson 1 - Learning Objectives
+# Learning Objectives
 
 In this lesson, you will learn the key components of AWS CloudFormation and AWS CodePipeline. You will learn how you can use these tools to help automate the provisioning and the software delivery workflows for all software assets including security and compliance as code.
 

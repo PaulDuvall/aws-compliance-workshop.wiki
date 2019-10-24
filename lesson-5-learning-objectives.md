@@ -1,4 +1,4 @@
-# Lesson 5 - Learning Objectives
+# Learning Objectives
 
 In this lesson, you will learn how to automatically respond to and fix noncompliant resources identified by your automated compliance rules. 
 
