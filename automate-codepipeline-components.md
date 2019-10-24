@@ -47,7 +47,9 @@ Approval | Manual
 
 # Artifacts
 
-Each action can declare input and output artifacts that will be stored in an S3 bucket. These are objects that it will either expect to have before it runs, or objects that it will produce and make available after it runs.
+Each action can declare input and output artifacts that will be stored in an S3 bucket. These are objects that it will either expect to have before it runs, or objects that it will produce and make available after it runs. 
+
+For example, an Output artifact of a Source stage is the contents of the entire source repository that is stored in a zip file in an S3 bucket. This Output artifact is then used by subsquent downstream stages to build and test the software. Likewise, the output of a Build stage might be the code that is built and packaged into a deployable artifact that can be used to deploy to environments. 
 
 In the figure below, you see how Input and Output artifacts are defined in CodePipeline stages.
 
