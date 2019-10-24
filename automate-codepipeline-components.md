@@ -111,7 +111,7 @@ For more information, see [get-pipeline](https://docs.aws.amazon.com/cli/latest/
 
 "AWS CodePipeline automates your software release process, allowing you to rapidly release new features to your users. With CodePipeline, you can quickly iterate on feedback and get new features to your users faster." [Source](https://aws.amazon.com/codepipeline/)
 
-"Automating your build, test, and release process allows you to quickly and easily test each code change and catch bugs while they are small and simple to fix. You can ensure the quality of your application or infrastructure code by running each change through your staging and release process."" [Source](https://aws.amazon.com/codepipeline/)
+"Automating your build, test, and release process allows you to quickly and easily test each code change and catch bugs while they are small and simple to fix. You can ensure the quality of your application or infrastructure code by running each change through your staging and release process." [Source](https://aws.amazon.com/codepipeline/)
 
 # Configurable workflow
 
