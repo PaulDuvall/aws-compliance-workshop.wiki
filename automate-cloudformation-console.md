@@ -1,6 +1,6 @@
 # 1.2 Access the CloudFormation console
 
-Review and ensure that you have setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
+Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 # Create a new CloudFormation template
 

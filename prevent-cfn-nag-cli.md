@@ -1,6 +1,6 @@
-# Lesson 2.2
+# 2.2
 
-To run the examples, be sure you've already setup your [development environment](Course-Prerequisites)
+Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 To run a cfn_nag example, type the following from the Cloud9 terminal:
 

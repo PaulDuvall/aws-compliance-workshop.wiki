@@ -1,8 +1,8 @@
-# Lesson 5.2
+# 5.2
 
 **@todo: FIX THIS**
 
-Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
+Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 # Autoremediate from the AWS Console
 

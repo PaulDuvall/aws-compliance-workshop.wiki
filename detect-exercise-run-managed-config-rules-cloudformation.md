@@ -1,8 +1,6 @@
 # Lesson 3.4
 
-Exercise: Automate Managed Config Rules execution using AWS CloudFormation
-
-Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
+Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 # Create a new template
 

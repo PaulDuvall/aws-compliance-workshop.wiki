@@ -1,8 +1,6 @@
-# Lesson 1.5
+# 1.5
 
-*Objective: Launch a CloudFormation stack that launches a simple deployment pipeline to deploy an application*
-
-Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
+Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 1. From AWS Cloud9, create directory and file:
 ```

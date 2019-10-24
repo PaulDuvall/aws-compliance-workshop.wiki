@@ -1,8 +1,6 @@
-# Lesson 4.3
+# 4.3
 
-*Objective: Create a Custom Config Rule using the Rules Development Kit (RDK)*
-
-Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before running the examples in this lesson.
+Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 # Create a new S3 Bucket
 
