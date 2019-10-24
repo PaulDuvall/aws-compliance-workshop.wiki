@@ -5,6 +5,11 @@ You can configure AWS to run automatic remediations based on a schedule or based
 
 The exercises shown here will run auto remediations based on AWS resource changes detected by AWS Config Rules that trigger AWS Systems Manager Automation documents to modify the resource so that it is compliant.
 
+# Remediation Scenarios
+
+There are many ways to detect and then remediate noncompliant resources on AWS but most of the actual detection is performed either in a custom or a managed Lambda function. The difference appears in which combination of services are used to trigger the detection and remediation solutions and this can be a combination of AWS Config Rules, CloudWatch Event Rules, and several other services covered later. 
+
+
 ## Detect with CloudWatch Event Rules that calls a Lambda Remediation
 
 CloudWatch Event Rules detects resource changes and runs a custom Lambda function to remediate the noncompliant resources. 
