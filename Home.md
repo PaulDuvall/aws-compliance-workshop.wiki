@@ -4,7 +4,7 @@ Welcome to the Continuous Compliance on AWS Workshop.
 
 <!-- TOC -->
 - [**Introduction**](0.0) - **10 mins**
-- [**The Current State of Compliance**](course-current-state-of-complance)- **5 mins**
+- [**The Current State of Compliance**](0.1)- **5 mins**
 - [**Setup Development Environment**](0.2) - **10 mins**
 - [**Lesson 1: Automating AWS Resources**](1.0) - **45 mins**
     - [Learning objectives](lesson-1-learning-objectives) - 1 min

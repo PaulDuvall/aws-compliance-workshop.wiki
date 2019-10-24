@@ -1,6 +1,6 @@
 * [**Home**](Home)
 * [**Introduction**](0.0)
-* [**The Current State of Compliance**](course-current-state-of-complance)
+* [**The Current State of Compliance**](0.1)
 * [**Setup Development Environment**](0.2)
 * [**Lesson 1: Automating AWS Resources**](1.0)
   * [Learning objectives](lesson-1-learning-objectives)
