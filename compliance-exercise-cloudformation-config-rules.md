@@ -1,4 +1,4 @@
-# 6.2
+# 6.2 Manually provision an automatic remediation solution using AWS Console
 
 Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 

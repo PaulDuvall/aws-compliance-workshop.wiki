@@ -1,4 +1,4 @@
-# 6.1 
+# 6.1 Describe prevention, detection and remediation workflow
 
 **@todo: EDITS!**
 

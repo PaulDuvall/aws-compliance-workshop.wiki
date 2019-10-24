@@ -1,7 +1,4 @@
-# Lesson 6.3
-
-*Objective: Create a deployment pipeline for prevention, detection and remediation workflow*
-
+# 6.3 Create end-to-end continuous compliance solution using CloudFormation and CodePipeline
 
 ## CloudFormation Template
 
