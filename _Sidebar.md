@@ -4,7 +4,7 @@
 * [**Setup Development Environment**](Course-Prerequisites)
 * [**Lesson 1: Automating AWS Resources**](automate-intro)
   * [Learning objectives](lesson-1-learning-objectives)
-  * [1.1 AWS CloudFormation](automate-cloudformation-components)
+  * [1.1 AWS CloudFormation](1.1)
   * [1.2 Access the CloudFormation console](automate-cloudformation-console)
   * [1.3 AWS CodePipeline](automate-codepipeline-components)
   * [1.4 Use the CodePipeline Console](automate-codepipeline-console)

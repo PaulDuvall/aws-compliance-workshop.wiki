@@ -8,7 +8,7 @@ Welcome to the Continuous Compliance on AWS Workshop.
 - [**Setup Development Environment**](Course-Prerequisites) - **10 mins**
 - [**Lesson 1: Automating AWS Resources**](automate-intro) - **45 mins**
     - [Learning objectives](lesson-1-learning-objectives) - 1 min
-    - [1.1 AWS CloudFormation](automate-cloudformation-components) - 8 mins
+    - [1.1 AWS CloudFormation](1.1) - 8 mins
     - [1.2 Access the CloudFormation console](automate-cloudformation-console) - 5 mins
     - [1.3 AWS CodePipeline](automate-codepipeline-components) - 10 mins
     - [1.4 Use the CodePipeline Console](automate-codepipeline-console) - 10 mins
