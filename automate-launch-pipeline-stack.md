@@ -233,4 +233,4 @@ aws codepipeline get-pipeline --name YOURPIPELINENAME
 
 # Cleanup
 
-Go to [Cleanup](#Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.
