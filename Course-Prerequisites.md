@@ -42,16 +42,7 @@ For more information on setting IAM permissions, see [Actions, Resources, and Co
 1. Review best practices and select **Create environment**.
 1. Once your Cloud environment has been launched, open a new terminal in Cloud9.
 
-# Save username and password of git credentials locally
 
-To save your Git username and password (i.e. your [token](#create-an-oauth-token-in-github)) in Cloud9, run the following commands:
-
-```
-git config credential.helper store
-git push https://github.com/YOURGITHUBUSERID/aws-compliance-workshop.git
-Username: <type your username>
-Password: <type your password>
-```
 
 # Install and Configure Python on Cloud9
 
@@ -134,6 +125,17 @@ To integrate with GitHub, AWS CodePipeline uses OAuth tokens. Go to [GitHub's To
 
 * **admin:repo_hook**, which is used to detect when you have committed and pushed changes to the repository
 * **repo**, which is used to read and pull artifacts from public and private repositories into a pipeline
+
+# Save username and password of git credentials locally
+
+To save your Git username and password (i.e. your [token](#create-an-oauth-token-in-github)) in Cloud9, run the following commands:
+
+```
+git config credential.helper store
+git push https://github.com/YOURGITHUBUSERID/aws-compliance-workshop.git
+Username: <type your username>
+Password: <type your password>
+```
 
 
 # Cleanup
