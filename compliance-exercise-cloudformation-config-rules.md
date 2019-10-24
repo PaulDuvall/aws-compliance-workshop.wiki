@@ -74,7 +74,8 @@ NOTE: This creates a Config Delivery Channel
 }
 ```
 
-You will receive this message: *You have provided public access to this bucket. We highly recommend that you never grant any kind of public access to your S3 bucket.*
+You will receive this message:
+> You have provided public access to this bucket. We highly recommend that you never grant any kind of public access to your S3 bucket.
 
 ## Create an IAM Policy and Role for Lambda
 1. Go to the [IAM](https://console.aws.amazon.com/iam/) console.
