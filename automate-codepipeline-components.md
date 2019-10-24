@@ -78,7 +78,7 @@ aws codepipeline enable-stage-transition --pipeline-name MyFirstPipeline --stage
 
 After manually creating a pipeline, you can export its contents in JSON format using the CLI. This is helpful when you want to run it from the CLI later or through AWS CloudFormation
 
-To pipe the contents of a specific pipeline to a JSON file, run the command below replacing YOUR_PIPELINE_NAME with your pipeline name - as found at in your [AWS CodePipeline Console](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1).
+To pipe the contents of a specific pipeline to a JSON file, run the command below replacing `YOUR_PIPELINE_NAME` with your pipeline name - as found at in your [AWS CodePipeline Console](https://us-east-1.console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1).
 
 `aws codepipeline get-pipeline --name YOUR_PIPELINE_NAME > my-pipeline.json`
 
@@ -95,7 +95,7 @@ For more information, see [get-pipeline](https://docs.aws.amazon.com/cli/latest/
 
 # Configurable workflow
 
-"AWS CodePipeline allows you to model the different stages of your software release process using the console interface, the AWS CLI, AWS CloudFormation, or the AWS SDKs. You can easily specify the tests to run and customize the steps to deploy your application and its dependencies."" [Source](https://aws.amazon.com/codepipeline/)
+"AWS CodePipeline allows you to model the different stages of your software release process using the console interface, the AWS CLI, AWS CloudFormation, or the AWS SDKs. You can easily specify the tests to run and customize the steps to deploy your application and its dependencies." [Source](https://aws.amazon.com/codepipeline/)
 
 # Get started fast
 
