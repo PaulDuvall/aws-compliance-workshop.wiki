@@ -1,10 +1,9 @@
-# Lesson 5.1 
+# 5.1 Describe different ways to perform automatic remediations
 
-*Objective: Describe ways to run automatic remediations on AWS*
 
 You can configure AWS to run automatic remediations based on a schedule or based on events. For example, you can run Lambda to make an AWS resource compliant with the organizational or team directive based on the results of Amazon Inspector Security Findings. You can use Amazon CloudWatch Events to look for changes to certain resources (e.g. Amazon S3 permissions) and trigger Lambda to automatically modify the resource to maintain compliance.
 
-The exercices you'll go through will be to run auto remediations based on AWS resource changes detected by AWS Config Rules which trigger AWS Systems Manager Automation documents to modify the resource so that it's compliant. 
+The exercices you wll go through will be to run auto remediations based on AWS resource changes detected by AWS Config Rules which trigger AWS Systems Manager Automation documents to modify the resource so that it's compliant. 
 
 ## CloudWatch Event Rules Lambda Remediation Scenario
 
