@@ -5,10 +5,11 @@
 
 ## CloudFormation Template
 
-In this section, I will highlight a few code snippets from the CloudFormation template that automates the provisioning of the AWS Developer Tools stack along with other resources including Config, IAM, and S3. You can find a link to the CloudFormation template at the bottom of this post.
-CodeBuild
+In this section, I will highlight a few code snippets from the CloudFormation template that automates the provisioning of the AWS Developer Tools stack along with other resources including Config, IAM, and S3.
 
-In the CloudFormation snippet below, you see how I am provisioning a CodeBuild project using the AWS::CodeBuild::Project resource. It refers to the name of the CodeCommit repository and the name of the buildspec file in the CodeCommit repo (buildspec-lambda.yml). The purpose of this resource definition is to provision CodeBuild so that it can run commands in its container to build a Lambda function that automatically remediates a noncomplianct resource (in this case, an S3 Bucket).
+### CodeBuild
+
+In the CloudFormation snippet below, you see how I am provisioning a CodeBuild project using the [AWS::CodeBuild::Project](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codebuild-project.html) resource. It refers to the name of the CodeCommit repository and the name of the [buildspec](https://docs.aws.amazon.com/codebuild/latest/userguide/build-spec-ref.html) file in the CodeCommit repo (**buildspec-lambda.yml**). The purpose of this resource definition is to provision CodeBuild so that it can run commands in its container to build a Lambda function that automatically remediates a noncomplianct resource (in this case, an S3 Bucket).
 
 ```
   CodeBuildLambdaTrigger:
@@ -54,7 +55,7 @@ In the CloudFormation snippet below, you see how I am provisioning a CodeBuild p
 
 #### CodePipeline
 
-In the CloudFormation snippet below, you see how I am provisioning a deployment pipeline using the AWS::CodePipeline::Pipeline resource. The purpose of this resource definition is to provision all the stages and actions for the CodePipeline workflow which, in turn, gets its source files from CodeCommit, and builds and deploys the code run by Lambda.
+In the CloudFormation snippet below, you see how I am provisioning a deployment pipeline using the [AWS::CodePipeline::Pipeline](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codepipeline-pipeline.html) resource. The purpose of this resource definition is to provision all the stages and actions for the CodePipeline workflow which, in turn, gets its source files from CodeCommit, and builds and deploys the code run by Lambda.
 
 ```
   Pipeline:
@@ -105,7 +106,7 @@ In the CloudFormation snippet below, you see how I am provisioning a deployment 
 
 #### CodeCommit
 
-In the CloudFormation snippet below, you see how I am provisioning an AWS::CodeCommit::Repository resource which creates a new CodeCommit repository to store my source files that run the remediation. For ease in remembering, the name of the repository is the same as the CloudFormation stack name. CodeCommitS3Bucket is a CloudFormation parameter that refers to the name of the S3 bucket that you will create to store the source files. CodeCommitS3Key is the S3 key/folder that refers to the name of the zip file you will be creating.
+In the CloudFormation snippet below, you see how I am provisioning an [AWS::CodeCommit::Repository](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codecommit-repository.html) resource which creates a new CodeCommit repository to store my source files that run the remediation. For ease in remembering, the name of the repository is the same as the CloudFormation stack name. **CodeCommitS3Bucket** is a CloudFormation parameter that refers to the name of the S3 bucket that you will create to store the source files. **CodeCommitS3Key** is the S3 key/folder that refers to the name of the zip file you will be creating.
 
 ```
   CodeCommitRepo:
@@ -132,12 +133,12 @@ In the CloudFormation snippet below, you see how I am provisioning an AWS::CodeC
 
 In the CloudFormation snippet below, you see that I am using CloudFormation as a CodePipeline deploy provider. Here are key components of this snippet:
 
-* The name of the CodePipeline stage is Deploy (it can be any valid CodePipeline name)
-* It takes in lambdatrigger-BuildArtifact as its input artifact (which is the OutputArtifacts of the Build stage)
+* The name of the CodePipeline stage is **Deploy** (it can be any valid CodePipeline name)
+* It takes in **lambdatrigger-BuildArtifact** as its input artifact (which is the OutputArtifacts of the Build stage)
 * It uses CloudFormation as its Deploy provider to deploy the Lambda function to AWS.
-* CHANGE_SET_REPLACE creates the CloudFormation change set if it doesn’t exist based on the stack name and template that you declare. If the change set exists, AWS CloudFormation deletes it, and then creates a new one.
-* TemplatePath refers to the generated file (template-export.json) from the SAM template that was stored in the OutputArtifacts (lambdatrigger-BuildArtifact) generated in the Build stage of this pipeline. The full reference is lambdatrigger-BuildArtifact::template-export.json.
-* CHANGE_SET_EXECUTE executes a CloudFormation change set.
+* **CHANGE_SET_REPLACE** creates the CloudFormation change set if it does not exist based on the stack name and template that you declare. If the change set exists, AWS CloudFormation deletes it, and then creates a new one.
+* TemplatePath refers to the generated file (**template-export.json**) from the SAM template that was stored in the OutputArtifacts (**lambdatrigger-BuildArtifact**) generated in the Build stage of this pipeline. The full reference is **lambdatrigger-BuildArtifact::template-export.json**.
+* **CHANGE_SET_EXECUTE** executes a CloudFormation change set.
 
 ```
       - Name: Deploy
@@ -193,7 +194,7 @@ In the CloudFormation snippet below, you see that I am using CloudFormation as a
 
 #### Config
 
-In the CloudFormation snippet below, you see how I am provisioning an AWS Config Rule using the AWS::Config::ConfigRule resource. The purpose of this resource definition is to provision the S3_BUCKET_PUBLIC_WRITE_PROHIBITED managed config rule which detects when S3 buckets allow the ability to write to them. This resource definition ensures that the Config DeliveryChannel and ConfigRecorder resources have already been provisioned.
+In the CloudFormation snippet below, you see how I am provisioning an AWS Config Rule using the [AWS::Config::ConfigRule](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-config-configrule.html) resource. The purpose of this resource definition is to provision the **S3_BUCKET_PUBLIC_WRITE_PROHIBITED** managed config rule which detects when S3 buckets allow the ability to write to them. This resource definition ensures that the Config **DeliveryChannel** and **ConfigRecorder** resources have already been provisioned.
 
 ```
   AWSConfigRule:
@@ -220,7 +221,7 @@ In the CloudFormation snippet below, you see how I am provisioning an AWS Config
 
 #### Outputs
 
-In the CloudFormation snippet below, you see that I’m defining two Outputs: PipelineUrl and LambdaTrustRole. LambdaTrustRole is used by the SAM template definition so that we can define the IAM role in one location and refer to its output as an input when defining the Lambda function in the SAM template. Therefore, the name you use as the Output in this template must be used in the SAM template when defining the role.
+In the CloudFormation snippet below, you see that I am defining two Outputs: **PipelineUrl** and **LambdaTrustRole**. **LambdaTrustRole** is used by the SAM template definition so that we can define the IAM role in one location and refer to its output as an input when defining the Lambda function in the SAM template. Therefore, the name you use as the Output in this template must be used in the SAM template when defining the role.
 
 ```
 Outputs:
@@ -246,15 +247,15 @@ Outputs:
 
 ### SAM Template
 
-The AWS Serverless Application Model (SAM) uses the CloudFormation Transform to specify CloudFormation macros to convert its serverless domain-specific language (DSL) into CloudFormation. You can mix the SAM DSL with CloudFormation resource definitions in the same file.
+The [AWS Serverless Application Model](https://aws.amazon.com/serverless/sam/) (SAM) uses the CloudFormation Transform to specify CloudFormation macros to convert its serverless domain-specific language (DSL) into CloudFormation. You can mix the SAM DSL with CloudFormation resource definitions in the same file.
 
 The SAM components of this solution are described in more detail below:
 
-* AWS Lambda – There are two resources defined in the SAM template. The first is the AWS::Lambda::Permission and the second is AWS::Serverless::Function. AWS::Serverless::Function also defines a CloudWatch Event which triggers the Lambda function that’s defined as part of its resource definition. “Under the hood”, this calls AWS::Events::Rule to define a CloudWatch Events Rule.
+* AWS Lambda – There are two resources defined in the SAM template. The first is the AWS::Lambda::Permission and the second is AWS::Serverless::Function. [AWS::Serverless::Function](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-template.html#serverless-sam-template-function) also defines a CloudWatch Event which triggers the Lambda function that is defined as part of its resource definition. "Under the hood", this calls [AWS::Events::Rule](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-events-rule.html) to define a CloudWatch Events Rule.
 
 #### Serverless Function
 
-The contents of the sam-s3-remediation.yml file (which is a SAM template) is listed below. It provisions the Lambda function by defining the name of its handler (which is associated with the name of its file: index.js), the runtime environment and version (Node.js 10.x), and a CloudWatch Event Rule with the pattern that needs to match in order to trigger the event which runs the Lambda function as its target.
+The contents of the **sam-s3-remediation.yml** file (which is a SAM template) is listed below. It provisions the Lambda function by defining the name of its handler (which is associated with the name of its file: **index.js**), the runtime environment and version (Node.js 10.x), and a CloudWatch Event Rule with the pattern that needs to match in order to trigger the event which runs the Lambda function as its target.
 
 ```
   S3F:
@@ -293,11 +294,11 @@ There are four main steps in launching this solution: preparing an AWS account, 
 
 Here are the prerequisites and assumptions for this solution:
 
-* AWS Account – Follow these instructions to create an AWS Account: Creating an AWS Account. Be sure you’ve signed up for the CloudFormation service and have the proper permissions.
-* AWS CloudTrail – A CloudTrail log should already be enabled for the region in which you’re running this example. See Creating a Trail for more information.
-* AWS Region – Use the region selector in the navigation bar of the console to choose your preferred AWS region
-* AWS Cloud9 – All of the CLI examples make the assumption you’re using the AWS Cloud9 IDE. To learn how to install and configure Cloud9 by going to Automating AWS Cloud9. You can easily adapt the commands to perform the same actions in a different IDE, but the instructions are outside the scope of this post.
-* AWS Config – This solution assumes you’ve not enabled AWS Config. If you have, you’ll receive an error when launching the CloudFormation stack at it provisions a Config Recorder and Delivery Channel.
+* **AWS Account** – Follow these instructions to create an AWS Account: Creating an AWS Account. Be sure you’ve signed up for the CloudFormation service and have the proper permissions.
+* **AWS CloudTrail** – A CloudTrail log should already be enabled for the region in which you’re running this example. See Creating a Trail for more information.
+* **AWS Region** – Use the region selector in the navigation bar of the console to choose your preferred AWS region
+* **AWS Cloud9** – All of the CLI examples make the assumption you’re using the AWS Cloud9 IDE. To learn how to install and configure Cloud9 by going to Automating AWS Cloud9. You can easily adapt the commands to perform the same actions in a different IDE, but the instructions are outside the scope of this post.
+* **AWS Config** – This solution assumes you have **not** enabled AWS Config. If you have, you’you will receive an error when launching the CloudFormation stack at it provisions a Config Recorder and Delivery Channel.
 
 ### Step 2. Create and Store Source Files
 
@@ -331,7 +332,7 @@ Save the files.
 
 Copy the contents below into the buildspec-lambda.yml and save the file. AWS CodeBuild will use this buildspec to build the Lambda function that runs the automatic compliance remediation to fix the S3 Bucket with a bucket that is too permissive.
 
-CodeBuild runs an `aws cloudformation` CLI command to package a SAM template and then exports the contents as a zip file into S3 so that Lambda can run the code.
+CodeBuild runs an [aws cloudformation](https://docs.aws.amazon.com/cli/latest/reference/cloudformation/index.html) CLI command to package a SAM template and then exports the contents as a zip file into S3 so that Lambda can run the code.
 
 ```
 version: 0.2
@@ -351,10 +352,11 @@ artifacts:
 
 #### ccoa-remediation-pipeline.yml
 
-Copy the source contents from the `ccoa-remediation-pipeline.yml` file and save it to your local file in your Cloud9 environment called `ccoa-remediation-pipeline.yml`. The file is a 500-line CloudFormation template.
-index.js
+Copy the source contents from the [ccoa-remediation-pipeline.yml](https://raw.githubusercontent.com/PaulDuvall/aws-compliance-workshop/master/lesson0-setup/ccoa-remediation-pipeline.yml) file and save it to your local file in your Cloud9 environment called **ccoa-remediation-pipeline.yml**. The file is a 500-line CloudFormation template.
 
-Copy the contents below into the `index.js` file and save the file. This is the Node.js function that Lambda runs to remove the S3 bucket policy for S3 buckets that allow writes to their buckets.
+### index.js
+
+Copy the contents below into the **index.js** file and save the file. This is the Node.js function that Lambda runs to remove the S3 bucket policy for S3 buckets that allow writes to their buckets.
 
 ```
 var AWS = require('aws-sdk');
@@ -388,7 +390,7 @@ for (var i = 0, len = resource.length; i < len; i++) {
 
 #### package.json
 
-Copy the contents below into the package.json file and save the file. This is a metadata file that all Node.js apps need to operate.
+Copy the contents below into the **package.json** file and save the file. This is a metadata file that all Node.js apps need to operate.
 
 ```
 {
@@ -412,7 +414,7 @@ Copy the contents below into the README.md file and save the file.
 
 #### sam-s3-remediation.yml
 
-Copy the contents below into the `sam-s3-remediation.yml` file and save the file. This is the SAM template that defines the Lambda function and the CloudWatch Event Rule that triggers the Lambda function. The purpose of this CloudWatch Event Rule is to detect noncompliant S3 buckets and then automatically run a Lambda function that remediates these noncompliant buckets.
+Copy the contents below into the **sam-s3-remediation.yml** file and save the file. This is the SAM template that defines the Lambda function and the CloudWatch Event Rule that triggers the Lambda function. The purpose of this CloudWatch Event Rule is to detect noncompliant S3 buckets and then automatically run a Lambda function that remediates these noncompliant buckets.
 
 ```
 AWSTemplateFormatVersion: 2010-09-09
@@ -460,9 +462,9 @@ Resources:
 
 #### Sync the files with your S3 bucket
 
-In this section, you will zip and upload all of the source files to S3 so that they can be committed to the CodeCommit repository that is automatically provisioned by the stack generated by the ccoa-remediation-pipeline.yml template.
+In this section, you will zip and upload all of the source files to S3 so that they can be committed to the CodeCommit repository that is automatically provisioned by the stack generated by the **ccoa-remediation-pipeline.yml** template.
 
-NOTE: Make a note of the S3 bucket you create as you will be using this is a parameter when launching your CloudFormation stack. 
+*NOTE: Make a note of the S3 bucket you create as you will be using this is a parameter when launching your CloudFormation stack.* 
 
 From your AWS Cloud9 environment, type the following:
 
@@ -474,27 +476,27 @@ aws s3 sync ~/environment/tmp-ccoa/codecommit s3://ccoa-lesson0-$(aws sts get-ca
 
 ### Step 3. Launch the Stack
 
-From your AWS Cloud9 environment, type the following (replacing `EMAILADDRESS@example.com` and `REGIONCODE` with the appropriate values):
+From your AWS Cloud9 environment, type the following (replacing `you@example.com` and `REGIONCODE` with the appropriate values):
 
 ```
-aws cloudformation create-stack --stack-name ccoa-rem --template-body file:///home/ec2-user/environment/tmp-ccoa/codecommit/ccoa-remediation-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=EMAILADDRESS@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=ccoa-lesson0-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=ccoa-lesson0-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback --region REGIONCODE
+aws cloudformation create-stack --stack-name ccoa-rem --template-body file:///home/ec2-user/environment/tmp-ccoa/codecommit/ccoa-remediation-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com ParameterKey=CodeCommitS3Bucket,ParameterValue=ccoa-lesson0-$(aws sts get-caller-identity --output text --query 'Account') ParameterKey=CodeCommitS3Key,ParameterValue=ccoa-lesson0-examples.zip --capabilities CAPABILITY_NAMED_IAM --disable-rollback --region REGIONCODE
 ```
 
 ### Step 4. Test the Deployment
 
-First, verify that the CloudFormation stack you just launched (called ccoa-rem) was successfully created. Click on the PipelineUrl Output to launch deployment pipeline in CodePipeline to see it running. Verify that the pipeline successfully went through all stages (as shown below).
+First, verify that the CloudFormation stack you just launched (called **ccoa-rem**) was successfully created. Click on the **PipelineUrl** Output to launch deployment pipeline in CodePipeline to see it running. Verify that the pipeline successfully went through all stages (as shown below).
 
-Next, you’ll create an S3 bucket that allows people to put files into the bucket. We’re doing this for demonstration purposes since you should not grant any kind of public write access to your S3 bucket. Here are the steps:
+Next, you will create an S3 bucket that allows people to put files into the bucket. We are doing this for demonstration purposes since you should not grant any kind of public write access to your S3 bucket. Here are the steps:
 
-* Go to the S3 console
-* Click the Create bucket button
-* Enter ccoa-s3-write-violation-ACCOUNTID in the Bucket name field (replacing ACCOUNTID with your account id)
-* Click Next on the Configure Options screen
-* Unselect the Block all public access checkbox and click Next on the Set Permissions screen (see the figure below)
-* Click Create bucket on the Review screen
-* Select the ccoa-s3-write-violation-ACCOUNTID bucket and choose the Permissions tab
-* Click on Bucket Policy and paste the contents from below into the Bucket policy editor text area (replace both mybucketname values with the ccoa-s3-write-violation-ACCOUNTID bucket you just created)
-* Click the Save button
+* Go to the [S3](https://console.aws.amazon.com/s3/) console
+* Click the **Create bucket** button
+* Enter `ccoa-s3-write-violation-ACCOUNTID` in the Bucket name field (replacing `ACCOUNTID` with your account id)
+* Click **Next** on the *Configure Options* screen
+* **Unselect** the **Block all public access** checkbox and click **Next** on the *Set Permissions* screen (see the figure below)
+* Click **Create bucket** on the **Review** screen
+* Select the `ccoa-s3-write-violation-ACCOUNTID` bucket and choose the **Permissions** tab
+* Click on **Bucket Policy** and paste the contents from below into the *Bucket policy editor text area* (replace both `mybucketname` values with the `ccoa-s3-write-violation-ACCOUNTID` bucket you just created)
+* Click the **Save** button
 
 ```
 {
@@ -520,23 +522,23 @@ Next, you’ll create an S3 bucket that allows people to put files into the buck
 }
 ```
 
-You’ll receive this message: You have provided public access to this bucket. We highly recommend that you never grant any kind of public access to your S3 bucket.
+You will receive this message: *You have provided public access to this bucket. We highly recommend that you never grant any kind of public access to your S3 bucket.*
 
 ## View Config Rules
 
-In this section, you’ll verify that the Config Rule has been triggered and that the S3 bucket resource has been automatically remediated:
+In this section, you will verify that the Config Rule has been triggered and that the S3 bucket resource has been automatically remediated:
 
-* Go to the Config console
-* Click on Rules (your s3-bucket-public-write-prohibited rule should be noncompliant as shown below)
-* Select the s3-bucket-public-write-prohibited
-* Click the Re-evaluate button
-* Go back Rules in the Config console
-* Go to the S3 console and choose the ccoa-s3-write-violation-ACCOUNTID bucket that the bucket policy has been removed.
-* Go back Rules in the Config console and confirm that the s3-bucket-public-write-prohibited rule is Compliant
+* Go to the [Config](https://console.aws.amazon.com/config/) console
+* Click on **Rules** (your **s3-bucket-public-write-prohibited** rule should be noncompliant as shown below)
+* Select the **s3-bucket-public-write-prohibited**
+* Click the **Re-evaluate** button
+* Go back to **Rules** in the [Config](https://console.aws.amazon.com/config/) console
+* Go to the [S3](https://console.aws.amazon.com/s3/) console and choose the **ccoa-s3-write-violation-ACCOUNTID** bucket to verify that the bucket policy has been removed.
+* Go back **Rules** in the [Config](https://console.aws.amazon.com/config/) console and confirm that the **s3-bucket-public-write-prohibited** rule is **Compliant**
 
 ## What’s Next?
 
-In this post, you learned how to setup a robust automated compliance and remediation infrastructure for noncompliant AWS resources using services such as S3, AWS Config & Config Rules, Amazon CloudWatch Event Rules, AWS Lambda, IAM, and others. You did this by automating all of the provisioning using tools like AWS CloudFormation, AWS CodePipeline, AWS CodeCommit, and AWS CodeBuild.
+In this sublesson, you learned how to setup a robust automated compliance and remediation infrastructure for noncompliant AWS resources using services such as S3, AWS Config & Config Rules, Amazon CloudWatch Event Rules, AWS Lambda, IAM, and others. You did this by automating all of the provisioning using tools like AWS CloudFormation, AWS CodePipeline, AWS CodeCommit, and AWS CodeBuild.
 
 By leveraging this approach, your AWS infrastructure is capable of rapidly scaling resources while ensuring these resources are always in compliance without humans needing to manually intervene.
 
