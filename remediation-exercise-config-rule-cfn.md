@@ -4,19 +4,19 @@ Review and ensure that you have setup your [development environment](#Course-Pre
 
 # Elastic IP Auto Remediation in CloudFormation
 
-1. Change directory: 
+1. Change the directory. 
 
 ```
 cd ~/environment/ccoa
 ```
 
-2. Create a new file 
+2. Create a new file.
 
 ```
 touch ccoa-lesson5-eip.yml
 ```
 
-3. Paste the contents of the CloudFormation template into `ccoa-lesson5-eip.yml` and save the file 
+3. Paste the contents of the CloudFormation template into `ccoa-lesson5-eip.yml` and save the file.
 
 ```
 AWSTemplateFormatVersion: '2010-09-09'
@@ -117,16 +117,16 @@ Conditions: {}
 ```
 
 4. Once the CloudFormation stack has completed sucessfully, go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
-5. Click **Allocate new address** (and create a few of theses)
-6. Choose from the **Amazon pool** and click **Allocate**
-7. Run the EIP Config Rule Remediation stack:
+5. Click **Allocate new address** (and create a few of these).
+6. Choose from the **Amazon pool** and click **Allocate**.
+7. Run the EIP Config Rule Remediation stack.
 
 ```
 aws cloudformation create-stack --stack-name ccoa-lesson5-eip --template-body file:///home/ec2-user/environment/ccoa/ccoa-lesson5-eip.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
 8. Once the [CloudFormation](https://console.aws.amazon.com/cloudformation/) stack has completed successfully, go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
-![Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-config-eip-results.png)
+![Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-config-eip-results.png).
 9. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
 
 # Additional Exercises
@@ -146,7 +146,7 @@ aws ssm start-automation-execution --document-name AWS-EnableCloudTrail --parame
 
 ## Create CloudFormation stack for CloudTrail Log File Validation Config Rule
 
-1. Change directory: 
+1. Change the directory. 
 
 ```
 cd ~/environment/ccoa
@@ -158,7 +158,7 @@ cd ~/environment/ccoa
 touch ccoa-lesson5-cloudtrail.yml
 ```
 
-3. Paste the contents of the CloudFormation template into **ccoa-lesson5-cloudtrail.yml** and save the file 
+3. Paste the contents of the CloudFormation template into **ccoa-lesson5-cloudtrail.yml** and save the file.
 
 ```
 ---
@@ -225,21 +225,21 @@ aws cloudformation create-stack --stack-name ccoa-lesson5-cloudtrail --template-
 aws cloudformation describe-stacks --stack-name ccoa-lesson5-cloudtrail
 ```
 
-or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation/)
+or, go to the [CloudFormation console](https://console.aws.amazon.com/cloudformation/).
 
 
 ## View AWS Config Rules
 
-1. Launch [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view)
+Launch [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view).
 
 ## Update CloudTrail Settings for a Trail
 
-1. Go to [CloudTrail Settings](https://console.aws.amazon.com/cloudtrail/home?region=us-east-1#/configuration)
-2. Select one of the *trails*
-3. Scroll down to *Storage location* and click on the *Edit Pencil* icon
-4. Select the **Yes** radio button for **Enable log file validation**
-5. Click **Save**
-6. Go back to the [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refresh the rule
+1. Go to [CloudTrail Settings](https://console.aws.amazon.com/cloudtrail/home?region=us-east-1#/configuration).
+2. Select one of the *trails*.
+3. Scroll down to *Storage location* and click on the *Edit Pencil* icon.
+4. Select the **Yes** radio button for **Enable log file validation**.
+5. Click **Save**.
+6. Go back to the [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refresh the rule.
 
 
 ## Resources
