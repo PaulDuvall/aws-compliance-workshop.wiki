@@ -4,16 +4,17 @@ In CodePipeline, *stages* are composed of a collection of *actions*. Actions per
 
 You can enable and disable transitions to acts as gates between stages and several other features. You will be learning more about this and other features of CodePipeline in other lessons.
 
+In the figure below, you see a simple pipeline in CodePipeline that illustrates stages, actions, a transition, revisions, and action provider types.
+
 ![Annotated CodePipeline](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-annotated-2.png)
 
-<p style="text-align: center;"><em>Figure 1</em></p> 
+In the figure below, you see how Input and Output artifacts are defined in CodePipeline stages.
 
 ![CodePipeline Artifacts](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-artifacts.png)
 
-With CodePipeline, you can -
+With CodePipeline, you can do the following: 
 
-"Automate your release processes - AWS CodePipeline fully automates your release process from end to end, starting from your source repository through build, test, and deployment. You can prevent changes from moving through a pipeline by including a manual approval action in any stage except a Source stage. You can automatically release when you want, in the way you want, on the systems of your choice, across one instance or multiple instances.
-
+* **"Automate your release processes** - AWS CodePipeline fully automates your release process from end to end, starting from your source repository through build, test, and deployment. You can prevent changes from moving through a pipeline by including a manual approval action in any stage except a Source stage. You can automatically release when you want, in the way you want, on the systems of your choice, across one instance or multiple instances.
 * **Establish a consistent release process** - Define a consistent set of steps for every code change. AWS CodePipeline runs each stage of your release according to your criteria.
 * **Speed up delivery while improving quality** - You can automate your release process to allow your developers to test and release code incrementally and speed up the release of new features to your customers.
 * **Use your favorite tools** - You can incorporate your existing source, build, and deployment tools into your pipeline. For a full list of AWS services and third-party tools currently supported by AWS CodePipeline, see [Product and Service Integrations](https://docs.aws.amazon.com/codepipeline/latest/userguide/integrations.html).
