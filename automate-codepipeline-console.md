@@ -69,6 +69,29 @@ git push
 9. *View* **History**
 10. **Release Change**
 
+# Edit a pipeline
+
+To edit a pipeline, follow the instructions below -
+
+From the AWS CodePipeline console, select the pipeline you previously created:
+
+* Select **Edit**
+* Add a new **Stage**
+* Add an **Action**
+* **Delete** an **Action**
+* **Edit** an **Action**
+
+# Delete a Pipeline
+
+To delete a pipeline -
+
+From the AWS CodePipeline console, select the pipeline you previously created:
+
+* Select **Edit**
+* Select **Delete**
+* Type in the _name of the pipeline_ to confirm deletion and select **Delete**
+
+
 ## Resources
 
 * [Tutorial: Create a Pipeline That Uses Amazon S3 as a Deployment Provider

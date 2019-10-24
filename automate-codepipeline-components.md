@@ -55,27 +55,6 @@ In the figure below, you see how Input and Output artifacts are defined in CodeP
 
 For more information, see [Troubleshooting AWS CodePipeline Artifacts](https://stelligent.com/2018/09/06/troubleshooting-aws-codepipeline-artifacts/).
 
-# Edit a pipeline
-
-To edit a pipeline, follow the instructions below -
-
-From the AWS CodePipeline console, select the pipeline you previously created:
-
-* Select **Edit**
-* Add a new **Stage**
-* Add an **Action**
-* **Delete** an **Action**
-* **Edit** an **Action**
-
-# Delete a Pipeline
-
-To delete a pipeline -
-
-From the AWS CodePipeline console, select the pipeline you previously created:
-
-* Select **Edit**
-* Select **Delete**
-* Type in the _name of the pipeline_ to confirm deletion and select **Delete**
 
 # Revision
 
