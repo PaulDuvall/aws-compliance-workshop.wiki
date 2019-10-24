@@ -266,8 +266,8 @@ View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/co
 
 # Fix the build 
 
-1. Go to the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/cfn-nag-pipeline/browse?region=us-east-1)
-2. Open `buildspec.yml` and change from `volume.yml` to `volume-encrypted.yml` and commit the changes
+1. Go to the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/cfn-nag-pipeline/browse?region=us-east-1).
+2. Open `buildspec.yml` and change from `volume.yml` to `volume-encrypted.yml` and commit the changes.
 3. Go back to the [pipeline](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1) you created and watch the change.
 
 # Additional Resources
