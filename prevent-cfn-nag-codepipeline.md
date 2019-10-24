@@ -270,9 +270,11 @@ View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/co
 2. Open `buildspec.yml` and change from `volume.yml` to `volume-encrypted.yml` and commit the changes
 3. Go back to the [pipeline](https://console.aws.amazon.com/codesuite/codepipeline/pipelines?region=us-east-1) you created and watch the change.
 
-
-
 # Additional Resources
 
 * [lesson2-preventive](https://github.com/PaulDuvall/aws-compliance-workshop/tree/master/lesson2-preventive)
 * https://github.com/stelligent/cfn_nag_examples
+
+# Cleanup
+
+Go to [Cleanup](Course-Prerequisites#cleanup) to remove any resources you created in this sublesson.
