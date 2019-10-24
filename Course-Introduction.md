@@ -20,14 +20,14 @@ All of the examples in this course are automated via AWS CloudFormation. AWS Cod
 If you launch all of the sample solutions and then terminate the resources after one day, you will spend less than $10 on AWS fees for the use of the AWS services. While the course predominantly uses AWS tools, there will be some third-party integrations and open-source tools incorporated into the examples. You can [fork](https://github.com/PaulDuvall/aws-compliance-workshop/fork) the GitHub repository to make your own changes.
 
 # Lessons
-In [Lesson 1](Automating-AWS-Resources), Automating AWS Resources, you will describe core AWS CloudFormation components and its benefits, access the CloudFormation Documentation, access the CloudFormation console, describe core AWS CodePipeline components and its benefits, use the CodePipeline console, and launch a CloudFormation stack that deploys a simple deployment pipeline.
+In [Lesson 1](Automating-AWS-Resources), *Automating AWS Resources*, you will learn about automation and Continuous Delivery on AWS using CloudFormation and CodePipeline.
 
-In [Lesson 2](Preventive-Controls), Preventive Controls, you will describe cfn_nag, describe SQL Injection and Cross-Site Scripting, run cfn_nag from the command line, and configure cfn_nag to run from CodePipeline
+In [Lesson 2](Preventive-Controls), *Preventive Controls*, you will learn how to run static analysis tools to prevent problems from occurring.
 
-In [Lesson 3](Detective-Controls), Detective Controls, you will describe AWS Config and Config Rules, setup AWS Config Rules via Console, configure Managed Rules to run on your AWS account, run Managed Config Rules from the console, run managed Config Rules using CloudFormation
+In [Lesson 3](Detective-Controls), *Detective Controls*, you will learn how to run detective compliance checks using AWS Config Rules.
 
-In [Lesson 4](More-Detective-Controls), More Detective Controls, you will describe Custom Config Rules, describe CloudWatch Event Rules, and setup custom Config Rules using the Rules Development Kit (RDK)
+In [Lesson 4](More-Detective-Controls), *More Detective Controls*, you will learn about more advanced detective compliance checks on AWS using Custom Config Rules and CloudWatch Event Rules.
 
-In [Lesson 5](Automated-Remediation), Automated Remediation, you will describe and run auto remediations from the console and then automate an auto remediation routine using Config Rules, CloudWatch Event Rules, and CloudFormation
+In [Lesson 5](Automated-Remediation), *Automated Remediation*, you will learn how to automatically fix noncompliant resources.
 
-In [Lesson 6](Continuous-Compliance), Continuous Compliance, you will describe detection and remediation problem statement, describe a prevention, detection and remediation workflow, and create a fully-automated Continuous Compliance on AWS solution using CloudFormation, CodePipeline, Config Rules, CloudWatch Event Rules, Lambda, and several other AWS services
+In [Lesson 6](Continuous-Compliance), *Continuous Compliance*, you will put together an end-to-end Continuous Compliance solution on AWS.
