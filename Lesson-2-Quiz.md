@@ -2,7 +2,7 @@ Lesson 2 Quiz
 
 ## Questions
 
-**1) What are features of cfn_nag?**
+**1) What are the features of cfn_nag?**
 
 A. Allows developers to find obvious security flaws in CloudFormation templates before doing a deployment.
 
@@ -12,13 +12,13 @@ C. Supports custom rule development for enterprise-specific security violations.
 
 D. All of the above
 
-**2) What are the benefits of _preventing_ security vulnerabilties from entering your infrastructure?**
+**2) What are the benefits of _preventing_ security vulnerabilities from entering your infrastructure?**
 
 A. You obtain quick feedback
 
-B. You don't need to pay for AWS infrastructure that has security vulnerabilties identified by static analysis tools
+B. You do not need to pay for AWS infrastructure that has security vulnerabilities identified by static analysis tools
 
-C. Prevent customer applications/services from being deployed onto an insecure infrastucture
+C. Prevent customer applications/services from being deployed onto an insecure infrastructure
 
 D. All of the above
 
@@ -30,7 +30,7 @@ B. No
 
 **4) Which file does CodeBuild look for in your source code repository to run?**
 
-A. apppec.yml
+A. appspec.yml
 
 B. buildspec.yml
 

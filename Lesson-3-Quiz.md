@@ -21,12 +21,12 @@ B. No
 
 C. Yes, using the AWS Config Aggregator
 
-D. Yes, once you have paid an additional fee to AWS to enable the feature.
+D. Yes, once you have paid an additional fee to AWS to enable the feature
 
 
 **3) What's the difference between a Managed Config Rule and a Custom Config Rule?**
 
-A. A Managed Config Rule is written and maintained by AWS that you can configure to run against your AWS accounts. A Custom Config Rule is written and maintained by customers.
+A. A Managed Config Rule is written and maintained by AWS and can be configured to run against your AWS accounts. A Custom Config Rule is written and maintained by customers.
 
 B. Managed Config Rules are written and maintained by the AWS Professional Services team as part of an engagement
 
