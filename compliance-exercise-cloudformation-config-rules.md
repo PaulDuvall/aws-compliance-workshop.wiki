@@ -27,7 +27,7 @@ Review and ensure that you have setup your [development environment](#Course-Pre
 *NOTE: If you have already enabled Config on your AWS account, you do not need to go through these instructions.*
 
 1. Go to the [Config](https://console.aws.amazon.com/config/) console.
-2. If it's your first time using Config, click the **Get Started** button.
+2. If it is your first time using Config, click the **Get Started** button.
 3. Select the **Include global resources (e.g., AWS IAM resources)** checkbox.
 4. In the *Amazon SNS topic* section, select the **Stream configuration changes and notifications to an Amazon SNS topic.** checkbox.
 5. Choose the **Create a topic** radio button in the *Amazon SNS topic* section
@@ -74,7 +74,7 @@ NOTE: This creates a Config Delivery Channel
 }
 ```
 
-You'll receive this message: *You have provided public access to this bucket. We highly recommend that you never grant any kind of public access to your S3 bucket.*
+You will receive this message: *You have provided public access to this bucket. We highly recommend that you never grant any kind of public access to your S3 bucket.*
 
 ## Create an IAM Policy and Role for Lambda
 1. Go to the [IAM](https://console.aws.amazon.com/iam/) console.
@@ -184,7 +184,7 @@ for (var i = 0, len = resource.length; i < len; i++) {
 6. Click the **Save** button.
 7. Click the **Add target** button.
 8. Choose **Lambda function**.
-9. Select the `ccoa-s3-write-remediation` function you'd previously created.
+9. Select the `ccoa-s3-write-remediation` function you previously created.
 10. Click the **Configure details** button.
 11. Enter `ccoa-s3-write-cwe` in the **Name** field.
 12. Click the **Create rule** button.
