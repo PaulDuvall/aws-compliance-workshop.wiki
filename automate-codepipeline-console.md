@@ -6,16 +6,16 @@ Review and ensure that you have setup your [development environment](#Course-Pre
 
 1. Create a new Amazon S3 bucket by following these [instructions](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites#aws-resource-naming)
 
-## Clone CodeCommit Repository
+## Clone the CodeCommit Repository
 
 1. If you haven't done so already, [create a CodeCommit repo](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites#create-aws-codecommit-repository)
-2. Clone the CodeCommit repo: 
+2. Clone the CodeCommit repo. 
 ```
 cd ~/environment
 git clone https://git-codecommit.us-east-1.amazonaws.com/v1/repos/codecommit-demo
 ```
-3. Change directory to your local CodeCommit repo: `cd codecommit-demo`
-4. Download sample files zip:
+3. Change the directory to your local CodeCommit repo: `cd codecommit-demo`
+4. Download sample files zip.
 
 ```
 cd codecommit-demo
@@ -49,35 +49,25 @@ git push
 1. Click **Next**
 1. Click **Skip build stage**
 1. Choose **Amazon S3**
-1. Enter a *BucketName* based on the S3 bucket you created previously in this lesson (e.g. `ccoa-random-4char-string`)
+1. Enter a *BucketName* based on the S3 bucket you created previously in this lesson (e.g. `ccoa-ACCOUNTID`)
 1. Choose an *ObjectKey* (e.g. `my-deployment.zip`)
 
 ![CodePipeline Console](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-console.png)
 
 ## Modify the Pipeline
 1. *Select* the pipeline you just created
-2. *Edit* the pipeline
-3. **Edit** a *Stage*
-4. **Add** a new *Stage*
-5. *Add* a new **Action**
-6. **Edit** an *Action*
-6. *Disable* a **Transition**
-7. *Enable* a **Transition**
-8. *View* a **Revision**
-9. *View* **History**
-10. **Release Change**
-
-# Edit a pipeline
-
-To edit a pipeline, follow the instructions below.
-
-From the AWS CodePipeline console, select the pipeline you previously created:
-
-* Select **Edit**
-* Add a new **Stage**
-* Add an **Action**
-* **Delete** an **Action**
-* **Edit** an **Action**
+2. Click the **Edit** button to edit the pipeline
+3. Click the **Edit stage** button to view how to edit a stage
+4. Click the **Add stage** button
+5. Click the **Add action** button
+6. *Edit* an existing action by clicking on the **Pencil icon** on the action
+7. Click the **Disable transition** button
+8. Click the **Enable transition** button
+9. Click on a *Revision* link
+10. Click the *View current revisions* button
+11. Click the *View history* button
+12. Click the *Release change* button
+13. **Release Change**
 
 # Delete a Pipeline
 
@@ -88,7 +78,6 @@ From the AWS CodePipeline console, select the pipeline you previously created:
 * Select **Edit**
 * Select **Delete**
 * Type in the _name of the pipeline_ to confirm deletion and select **Delete**
-
 
 ## Resources
 
