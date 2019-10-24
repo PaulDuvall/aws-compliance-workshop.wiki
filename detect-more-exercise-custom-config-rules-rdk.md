@@ -4,8 +4,10 @@ Review and ensure that you have setup your [development environment](#Course-Pre
 
 # Create a new S3 Bucket
 
+From your Cloud9 terminal, type the following to create a new S3 bucket (replacing `REGIONCODE`):
+
 ```
-aws s3 mb s3://config-rule-code-bucket-$(aws sts get-caller-identity --output text --query 'Account')-us-east-1 --region us-east-1
+aws s3 mb s3://config-rule-code-bucket-$(aws sts get-caller-identity --output text --query 'Account')-us-east-1 --region REGIONCODE
 ```
 
 # Install the RDK
@@ -13,7 +15,7 @@ aws s3 mb s3://config-rule-code-bucket-$(aws sts get-caller-identity --output te
 Use the following commands to clone the AWS Config RDK on AWS Cloud9:
 
 ```
-cd ~/environment
+cd ~/environment/ccoa
 pip install rdk --user
 rdk init
 ```
@@ -23,14 +25,14 @@ rdk init
 In your working directory, use the create command to start creating a new custom rule. You must specify the runtime for the Lambda function that will back the custom config rule, and you can also specify a resource type (or comma-separated list of types) that the rule will evaluate or a maximum frequency for a periodic rule. This will add a new directory for the rule and populate it with several files, including a skeleton of your Lambda code.
 
 ```
-cd ~/environment
+cd ~/environment/ccoa
 rdk create DesiredInstanceRule --runtime python3.7 --resource-types AWS::EC2::Instance --input-parameters '{"desiredInstanceType":"t2.micro"}'
 ```
 
 # Deploy Rule
 
 ```
-cd ~/environment
+cd ~/environment/ccoa
 rdk deploy DesiredInstanceRule
 ```
 
@@ -93,7 +95,6 @@ rdk test-local DesiredInstanceRule
 ```
 rdk create rdk-s3-versioning-rule --source-identifier S3_BUCKET_VERSIONING_ENABLED -r AWS::S3::Bucket
 ```
-
 
 4. Other Examples:
 ```
