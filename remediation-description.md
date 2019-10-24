@@ -3,11 +3,11 @@
 
 You can configure AWS to run automatic remediations based on a schedule or based on events. For example, you can run Lambda to make an AWS resource compliant with the organizational or team directive based on the results of Amazon Inspector Security Findings. You can use Amazon CloudWatch Events to look for changes to certain resources (e.g. Amazon S3 permissions) and trigger Lambda to automatically modify the resource to maintain compliance.
 
-The exercices you wll go through will be to run auto remediations based on AWS resource changes detected by AWS Config Rules which trigger AWS Systems Manager Automation documents to modify the resource so that it's compliant. 
+The exercises shown here will run auto remediations based on AWS resource changes detected by AWS Config Rules that trigger AWS Systems Manager Automation documents to modify the resource so that it is compliant.
 
 ## CloudWatch Event Rules Lambda Remediation Scenario
 
-AWS Config Rules runs a custom Config Rule (written and maintained by customers) to detect and CloudWatch Event Rules detects AWS Config Compliance changes and runs a custom Lambda function to remediate
+AWS Config Rules runs a custom Config Rule (written and maintained by customers) to detect noncompliant AWS resources. CloudWatch Event Rules detects AWS Config Compliance changes and runs a custom Lambda function to remediate the noncompliant resources.
 
 ![CloudWatch Event Remediation](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-cwe-s3-remediation.png)
 
@@ -29,7 +29,7 @@ AWS Config Rules runs a managed Config Rule (written and maintained by AWS in La
 CloudWatch Event Rules reviews results of a custom Lambda function that detects compliance and runs a custom Lambda function to remediate
 
 
-# More Information
+# Additional Resources
 
 * [How to Remediate Amazon Inspector Security Findings Automatically](https://aws.amazon.com/blogs/security/how-to-remediate-amazon-inspector-security-findings-automatically/)
 * [How to Detect and Automatically Remediate Unintended Permissions in Amazon S3 Object ACLs with CloudWatch Events](https://aws.amazon.com/blogs/security/how-to-detect-and-automatically-remediate-unintended-permissions-in-amazon-s3-object-acls-with-cloudwatch-events/)
