@@ -1,12 +1,12 @@
 # 6.3 Create an end-to-end continuous compliance solution using CloudFormation and CodePipeline
 
-## CloudFormation Template
+# CloudFormation Template
 
-In this section, I will highlight a few code snippets from the CloudFormation template that automates the provisioning of the AWS Developer Tools stack along with other resources including Config, IAM, and S3.
+In this sublesson, I will highlight a few code snippets from the CloudFormation template that automates the provisioning of the AWS Developer Tools stack along with other resources including Config, IAM, and S3.
 
-### CodeBuild
+# CodeBuild
 
-In the CloudFormation snippet below, you see how I am provisioning a CodeBuild project using the [AWS::CodeBuild::Project](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codebuild-project.html) resource. It refers to the name of the CodeCommit repository and the name of the [buildspec](https://docs.aws.amazon.com/codebuild/latest/userguide/build-spec-ref.html) file in the CodeCommit repo (**buildspec-lambda.yml**). The purpose of this resource definition is to provision CodeBuild so that it can run commands in its container to build a Lambda function that automatically remediates a noncomplianct resource (in this case, an S3 Bucket).
+In the CloudFormation snippet below, you see how I am provisioning a CodeBuild project using the [AWS::CodeBuild::Project](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-codebuild-project.html) resource. It refers to the name of the CodeCommit repository and the name of the [buildspec](https://docs.aws.amazon.com/codebuild/latest/userguide/build-spec-ref.html) file in the CodeCommit repo (**buildspec-lambda.yml**). The purpose of this resource definition is to provision CodeBuild so that it can run commands in its container to build a Lambda function that automatically remediates a noncompliant resource (in this case, an S3 Bucket).
 
 ```
   CodeBuildLambdaTrigger:
