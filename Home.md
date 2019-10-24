@@ -3,7 +3,7 @@
 Welcome to the Continuous Compliance on AWS Workshop. 
 
 <!-- TOC -->
-- [**Course Introduction**](Course-Introduction) - **10 mins**
+- [**Introduction**](Course-Introduction) - **10 mins**
 * [**The Current State of Compliance**](course-current-state-of-complance)- **5 mins**
 - [**Setup Development Environment**](Course-Prerequisites) - **10 mins**
 - [**Lesson 1: Automating AWS Resources**](automate-intro) - **45 mins**
@@ -45,6 +45,6 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [6.2 Manually provision an automatic remediation solution using AWS Console](compliance-exercise-cloudformation-config-rules) - 10 mins
     - [6.3 Create an end-to-end continuous compliance solution using CloudFormation and CodePipeline](compliance-exercise-cloudformation-pipeline) - 15 mins
     - [Lesson 6 Quiz](Lesson-6-Quiz) - 2 mins
-- [**Course Summary**](Course-Summary) - **3 mins**
+- [**Summary**](Course-Summary) - **3 mins**
 
 <!-- /TOC -->

@@ -1,5 +1,5 @@
 * [**Home**](Home)
-* [**Course Introduction**](Course-Introduction)
+* [**Introduction**](Course-Introduction)
 * [**The Current State of Compliance**](course-current-state-of-complance)
 * [**Setup Development Environment**](Course-Prerequisites)
 * [**Lesson 1: Automating AWS Resources**](automate-intro)
@@ -41,4 +41,4 @@
   * [6.2 Manually provision an automatic remediation solution using AWS Console](compliance-exercise-cloudformation-config-rules)
   * [6.3 Create an end-to-end continuous compliance solution using CloudFormation and CodePipeline](compliance-exercise-cloudformation-pipeline)
   * [Lesson 6 Quiz](Lesson-6-Quiz)
-* [**Course Summary**](Course-Summary)
+* [**Summary**](Course-Summary)
