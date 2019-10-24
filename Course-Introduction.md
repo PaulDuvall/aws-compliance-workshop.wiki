@@ -37,6 +37,6 @@ In [Lesson 3](Detective-Controls), Detective Controls, you will describe AWS Con
 
 In [Lesson 4](More-Detective-Controls), More Detective Controls, you will describe Custom Config Rules, describe CloudWatch Event Rules, and setup custom Config Rules using the Rules Development Kit (RDK)
 
-In [Lesson 5](Automated-Remediation), Automated Remediation, you will describe Built-in Automatic Remediations, write auto remediations, and run an AWS Config Rule auto remediation routine
+In [Lesson 5](Automated-Remediation), Automated Remediation, you will describe and run auto remediations from the console and then automate an auto remediation routine using Config Rules, CloudWatch Event Rules, and CloudFormation
 
-In [Lesson 6](Continuous-Compliance), Continuous Compliance, you will describe detection and remediation problem statement, describe encryption detection and remediation workflow, create CloudFormation template for Automated AWS Config Rules, and create deployment pipeline for encryption detection and remediation workflow.
+In [Lesson 6](Continuous-Compliance), Continuous Compliance, you will describe detection and remediation problem statement, describe a prevention, detection and remediation workflow, and create a fully-automated Continuous Compliance on AWS solution using CloudFormation, CodePipeline, Config Rules, CloudWatch Event Rules, Lambda, and several other AWS services
