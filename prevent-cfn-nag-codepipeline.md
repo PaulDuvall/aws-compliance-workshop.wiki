@@ -1,27 +1,25 @@
-# 2.3
+# 2.3 Configure cfn_nag to run from CodePipeline
 
 Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 ## Review Files
 
-* **[buildspec.yml](../tree/master/lesson2-preventive/buildspec.yml)** - Build specification for that runs from an AWS CodeBuild action in AWS CodePipeline
+* **[buildspec.yml](../tree/master/lesson2-preventive/buildspec.yml)** - Build specification that runs from an AWS CodeBuild action in AWS CodePipeline
 * **[cfn-nag-pipeline.yml](../tree/master/lesson2-preventive/cfn-nag-pipeline.yml)** - CloudFormation template that provisions AWS CodePipeline and associated resources to run the cfn_nag security static analysis tool as part of the deployment pipeline
 * **[volume-encrypted.yml](../tree/master/lesson2-preventive/volume-encrypted.yml)** - CloudFormation template that provisions an _encrypted_ EBS Volume
 * **[volume.yml](../tree/master/lesson2-preventive/volume.yml)** - CloudFormation template that provisions an _unencrypted_ EBS Volume
 
 # Create a new template
 
-1. From AWS Cloud9, create a lesson2 directory
+1. From AWS Cloud9, type the following:
 
 ```
-cd ~/environment
-mkdir lesson2
-cd lesson2
+cd ~/environment/ccoa/
 ```
 
-2. Create a new file: 
+2. Create a new file.
 ```
-touch cfn-nag-pipeline.yml
+touch lesson2-cfn-nag-pipeline.yml
 ```
 3. Open the file and paste the template configuration below and save.
 
@@ -246,15 +244,17 @@ Outputs:
 ```
 # Launch the CloudFormation stack from the CLI
 
-From your Cloud9 terminal, type the following (replacing `you@example.com` and `ccoa-random-4char-string-lesson2`):
+From your Cloud9 terminal, type the following (replacing `you@example.com`):
 
 ```
-aws cloudformation create-stack --stack-name cfn-nag-pipeline --template-body file:///home/ec2-user/environment/lesson2/cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
+aws cloudformation create-stack --stack-name lesson2-cfn-nag-pipeline --template-body file:///home/ec2-user/environment/ccoa/lesson2-cfn-nag-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
-**Check the status**
+## Check the status
 
-```aws cloudformation describe-stacks --stack-name cfn-nag-pipeline```
+From your Cloud9 terminal, type the following:
+
+```aws cloudformation describe-stacks --stack-name lesson2-cfn-nag-pipeline```
 
 View the [CodeCommit repo](https://us-east-1.console.aws.amazon.com/codesuite/codecommit/repositories/cfn-nag-pipeline/browse?region=us-east-1)
 
