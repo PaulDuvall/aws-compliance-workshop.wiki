@@ -31,8 +31,10 @@ AWS Config Rules runs a managed Config Rule (written and maintained by AWS in La
 
 ## Other Auto Remediation Scenarios
 
-CloudWatch Event Rules reviews results of a custom Lambda function that detects compliance and runs a custom Lambda function to remediate
-
+There are several other remediation scenarios including: 
+* CloudWatch Event Rules that call a Lambda function to remediate based on [Amazon Inspector](https://aws.amazon.com/inspector/) findings
+* CloudWatch Event Rules that call a Lambda function to remediate based on [Amazon GuardDuty](https://aws.amazon.com/guardduty/) findings
+* CloudWatch Event Rules that call a Lambda function to remediate based on [Amazon Macie](https://aws.amazon.com/macie/) alerts
 
 # Additional Resources
 
