@@ -1,11 +1,10 @@
 # Introduction
 
-
 ## Author introduction
-@TODO: ADD CONTENT
+I am a founder [Stelligent](https://stelligent.com/) and Chief AWS Evangelist at [Mphasis](https://www.mphasis.com/). I am 6 times AWS certified including AWS Certified DevOps Engineer Professional and AWS Certified Security - Specialty, and I have architected, implemented and managed software and systems solutions for over 20 years. I have been an AWS Hero since 2016, which recognizes a very select group for their significant knowledge-sharing contributions to the AWS community. In addition, I have authored multiple books and publications on DevOps and Continuous Integration including the award-winning Continuous Integration: Improving Software Quality and Reducing Risk (Addison-Wesley) and DevOps Essentials on AWS LiveLessons (Addison-Wesley). I blog at mphasis.com and stelligent.com, and I host the DevOps on AWS Radio podcast.
 
 ## Course Introduction
-This course is most useful if you are a software developer or a security and compliance professional who wants to integrate compliance into every facet of the software development and delivery process. It assumes you have a working knowledge of AWS and programming experience and want to make compliance ubiquitous across all your systems.
+Continuous Compliance on AWS is a course that is most useful if you are a software developer or a security and compliance professional who wants to integrate compliance into every facet of the software development and delivery process. It assumes you have a working knowledge of AWS and programming experience and want to make compliance ubiquitous across all your systems.
 
 In this course, you will learn how to automate compliance on AWS using [AWS Developer Tools](https://aws.amazon.com/products/developer-tools/) and [AWS Management & Governance](https://aws.amazon.com/products/management-tools/) services. The focus of the course is on how to apply continuous delivery to compliance and not on software architectures.
 
