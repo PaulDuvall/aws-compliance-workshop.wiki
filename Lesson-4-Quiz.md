@@ -3,7 +3,7 @@ Lesson 4 Quiz
 ## Questions
 
 
-**1) What is a CloudWatch Event Rule?**
+**1) What does a CloudWatch Event Rule do?**
 
 A. Intelligent threat detection and continuous monitoring to protect your AWS accounts and workloads
 
@@ -29,11 +29,11 @@ D. AWS::Events::Config
 
 A. A development kit that generates rules based on automated reasoning 
 
-A. A machine learning service for applying rules across an AWS account 
+B. A machine learning service for applying rules across an AWS account 
 
-C. Uses CloudWatch and Lambda to generate Config Rules
+C. A tool that uses CloudFront and Lambda to generate Config Rules
 
-D. An open source tool called the Rules Development Kit that generates the components to run a CloudWatch Event Rule
+D. An open source tool that generates the components to run a custom Config Rule
 
 **4) At what intervals can you run CloudWatch Event Rules?**
 

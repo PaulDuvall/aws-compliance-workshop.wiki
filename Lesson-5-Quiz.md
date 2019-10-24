@@ -6,7 +6,7 @@ Lesson 5 Quiz
 
 A. Running ChatOps across multiple AWS accounts 
 
-B. Associate and execute remediation actions with AWS Config rules to address noncompliant resources
+B. Associating and executing remediation actions with AWS Config rules to address noncompliant resources
 
 C. Configuring security guardrails as part of Landing Zones
 
