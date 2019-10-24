@@ -53,7 +53,7 @@ Config deploy complete.
 
 # View Logs For Deployed Rule
 
-Once the Rule has been deployed to AWS you can get the CloudWatch logs associated with your lambda function using the logs command.
+Once the custom config rule has been deployed to AWS you can get view the CloudWatch logs for your Lambda function using the **rdk logs** command as shown below.
 
 
 ```rdk logs DesiredInstanceRule -n 5```
