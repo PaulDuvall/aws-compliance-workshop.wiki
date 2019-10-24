@@ -4,10 +4,10 @@ Review and ensure that you have setup your [development environment](#Course-Pre
 
 ## Review Files
 
-* **[buildspec.yml](../tree/master/lesson2-preventive/buildspec.yml)** - Build specification that runs from an AWS CodeBuild action in AWS CodePipeline
-* **[cfn-nag-pipeline.yml](../tree/master/lesson2-preventive/cfn-nag-pipeline.yml)** - CloudFormation template that provisions AWS CodePipeline and associated resources to run the cfn_nag security static analysis tool as part of the deployment pipeline
-* **[volume-encrypted.yml](../tree/master/lesson2-preventive/volume-encrypted.yml)** - CloudFormation template that provisions an _encrypted_ EBS Volume
-* **[volume.yml](../tree/master/lesson2-preventive/volume.yml)** - CloudFormation template that provisions an _unencrypted_ EBS Volume
+* **[buildspec.yml](../tree/master/lesson2-preventive/buildspec.yml)** - Build specification that runs from an AWS CodeBuild action in AWS CodePipeline.
+* **[cfn-nag-pipeline.yml](../tree/master/lesson2-preventive/cfn-nag-pipeline.yml)** - CloudFormation template that provisions AWS CodePipeline and associated resources to run the cfn_nag security static analysis tool as part of the deployment pipeline.
+* **[volume-encrypted.yml](../tree/master/lesson2-preventive/volume-encrypted.yml)** - CloudFormation template that provisions an _encrypted_ EBS Volume.
+* **[volume.yml](../tree/master/lesson2-preventive/volume.yml)** - CloudFormation template that provisions an _unencrypted_ EBS Volume.
 
 # Create a new template
 
