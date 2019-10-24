@@ -1,4 +1,4 @@
-# Lesson 6 - Continuous Compliance
+# Lesson 6: Continuous Compliance
 
 * [6.1 - Overview of workflow for preventing, detection and remediation of noncompliant resources](compliance-description)
 * [6.2 - Manually provision an automatic remediation solution using Config Rules, CloudWatch Event Rules, and Lambda](compliance-exercise-cloudformation-config-rules)

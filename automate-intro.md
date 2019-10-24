@@ -1,4 +1,4 @@
-# Lesson 1 - Automating AWS Resources
+# Lesson 1: Automating AWS Resources
 
   * [1.1 AWS CloudFormation](automate-cloudformation-components)
   * [1.2 Launch a stack from the CloudFormation console](automate-cloudformation-console)

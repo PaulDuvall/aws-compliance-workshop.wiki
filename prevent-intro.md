@@ -1,4 +1,4 @@
-# Lesson 2 - Preventive Controls
+# Lesson 2: Preventive Controls
 
   * [2.1 Describe cfn_nag and SAST](prevent-about-cfn-nag)
   * [2.2 Run cfn_nag from the command line](prevent-cfn-nag-cli)

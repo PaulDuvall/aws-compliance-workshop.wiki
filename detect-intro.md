@@ -1,4 +1,4 @@
-# Lesson 3 - Detective Controls with AWS Config Rules
+# Lesson 3: Detective Controls with AWS Config Rules
 
   * [3.1 Describe AWS Config and Config Rules](detect-about-aws-config)
   * [3.2 Configure Managed Rules to run on your AWS account](detect-about-managed-config-rules)

@@ -1,4 +1,4 @@
-## Lesson 4 - Detective Controls with Custom AWS Config Rules and CloudWatch Event Rules  
+## Lesson 4: Detective Controls with Custom AWS Config Rules and CloudWatch Event Rules  
 
   * [4.1 Describe Custom Config Rules](detect-more-intro)
   * [4.2 Describe CloudWatch Event Rules](detect-more-about-custom-config-rules)
