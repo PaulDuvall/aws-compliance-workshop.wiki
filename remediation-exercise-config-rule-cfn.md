@@ -127,7 +127,7 @@ Conditions: {}
 aws cloudformation create-stack --stack-name ccoa-lesson5-eip --template-body file:///home/ec2-user/environment/ccoa/ccoa-lesson5-eip.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
-8. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
+8. Once the [CloudFormation](https://console.aws.amazon.com/cloudformation/) stack has completed successfully, go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
 ![Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-config-eip-results.png)
 9. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
 
@@ -227,7 +227,7 @@ aws cloudformation create-stack --stack-name ccoa-lesson5-cloudtrail --template-
 aws cloudformation describe-stacks --stack-name ccoa-lesson5-cloudtrail
 ```
 
-or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/)
+or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation/)
 
 
 ## View AWS Config Rules
@@ -255,4 +255,3 @@ or, go to [CloudFormation console](https://console.aws.amazon.com/cloudformation
 ## Cleanup
 
 Follow these instructions: [Cleanup](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites#cleanup)
-
