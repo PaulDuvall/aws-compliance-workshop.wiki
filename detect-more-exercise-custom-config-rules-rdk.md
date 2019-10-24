@@ -90,7 +90,7 @@ rdk sample-ci AWS::S3::Bucket
 rdk test-local DesiredInstanceRule
 ```
 
-3. If you want to deploy a Managed Config Rule, here's an example:
+3. If you want to deploy a Managed Config Rule, here is an example:
 
 ```
 rdk create rdk-s3-versioning-rule --source-identifier S3_BUCKET_VERSIONING_ENABLED -r AWS::S3::Bucket
