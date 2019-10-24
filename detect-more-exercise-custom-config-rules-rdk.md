@@ -1,4 +1,4 @@
-# 4.3
+# 4.3 Setup Custom Config Rules using the Rules Development Kit (RDK)
 
 Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 

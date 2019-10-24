@@ -1,4 +1,4 @@
-# Lesson 4.2
+# 4.2 Describe CloudWatch Event Rules
 
 # About Amazon CloudWatch
 Amazon CloudWatch is a near real-time monitoring and logging service provided by AWS. You can use CloudWatch to detect anomalous behavior in your environments, set alarms, visualize logs and metrics side by side, take automated actions, troubleshoot issues, and discover insights to keep your applications
