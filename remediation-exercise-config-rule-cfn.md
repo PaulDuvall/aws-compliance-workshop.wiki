@@ -4,7 +4,7 @@
 
 Review and ensure you've setup your [development environment](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/Course-Prerequisites) before launching the stack below.
 
-# Elastic IP Auto Remediation Pipeline
+# Elastic IP Auto Remediation in CloudFormation
 
 1. Change directory: 
 
@@ -118,240 +118,18 @@ Metadata: {}
 Conditions: {}
 ```
 
-4. Create and save another file 
-
-```
-cd ~/environment/ccoa
-touch ccoa-lesson5-pipeline.yml
-```
-
-5. Paste the contents of the CloudFormation template into **ccoa-lesson5-pipeline.yml** and save the file 
-
-```
----
-AWSTemplateFormatVersion: '2010-09-09'
-Description: CodePipeline for Remediation
-Parameters:
-  EmailAddress:
-    Description: Email Address for sending SNS notifications for CodeCommit
-    Type: String
-  RepositoryBranch:
-    Description: The name of the branch for the CodeCommit repo
-    Type: String
-    Default: master
-    AllowedPattern: "[\\x20-\\x7E]*"
-    ConstraintDescription: Can contain only ASCII characters.
-  CodeCommitS3Bucket:
-    Description: S3 bucket that holds zip of source code for CodeCommit Repo
-    Type: String
-    Default: paulduvall.io
-  CodeCommitS3Key:
-    Description: zipfile key located in CodeCommitS3Bucket 
-    Type: String
-    Default: ccoa-workshop/ccoa-lesson2-examples.zip
-Resources:
-  MySNSTopic:
-    Type: AWS::SNS::Topic
-    Properties:
-      Subscription:
-      - Endpoint:
-          Ref: EmailAddress
-        Protocol: email
-  CodeCommitRepo:
-    Type: AWS::CodeCommit::Repository
-    Properties:
-      RepositoryName:
-        Ref: AWS::StackName
-      RepositoryDescription: CodeCommit Repository
-      Code:
-        S3:
-          Bucket: !Ref CodeCommitS3Bucket
-          Key: !Ref CodeCommitS3Key
-      Triggers:
-      - Name: MasterTrigger
-        CustomData:
-          Ref: AWS::StackName
-        DestinationArn:
-          Ref: MySNSTopic
-        Events:
-        - all
-  CodeBuildRole:
-    Type: AWS::IAM::Role
-    Properties:
-      AssumeRolePolicyDocument:
-        Statement:
-        - Effect: Allow
-          Principal:
-            Service:
-            - codebuild.amazonaws.com
-          Action:
-          - sts:AssumeRole
-      Path: "/"
-      Policies:
-      - PolicyName: codebuild-service
-        PolicyDocument:
-          Statement:
-          - Effect: Allow
-            Action: "*"
-            Resource: "*"
-          Version: '2012-10-17'
-  CodePipelineRole:
-    Type: AWS::IAM::Role
-    Properties:
-      AssumeRolePolicyDocument:
-        Statement:
-        - Effect: Allow
-          Principal:
-            Service:
-            - codepipeline.amazonaws.com
-          Action:
-          - sts:AssumeRole
-      Path: "/"
-      Policies:
-      - PolicyName: codepipeline-service
-        PolicyDocument:
-          Statement:
-          - Action:
-            - s3:GetObject
-            - s3:GetObjectVersion
-            - s3:GetBucketVersioning
-            Resource: "*"
-            Effect: Allow
-          - Action:
-            - s3:PutObject
-            Resource:
-            - arn:aws:s3:::codepipeline*
-            Effect: Allow
-          - Action:
-            - s3:GetObject
-            - s3:GetObjectVersion
-            - s3:GetBucketVersioning
-            - s3:PutObject
-            - iam:PassRole
-            Resource: "*"
-            Effect: Allow
-          - Action:
-            - codecommit:*
-            - codebuild:*
-            Resource: "*"
-            Effect: Allow
-          Version: '2012-10-17'
-  CodeBuildWebsite:
-    Type: AWS::CodeBuild::Project
-    DependsOn: CodeBuildRole
-    Properties:
-      Name:
-        Ref: AWS::StackName
-      Description: Build application
-      ServiceRole:
-        Fn::GetAtt:
-        - CodeBuildRole
-        - Arn
-      Artifacts:
-        Type: no_artifacts
-      Environment:
-        Type: LINUX_CONTAINER
-        ComputeType: BUILD_GENERAL1_SMALL
-        Image: aws/codebuild/eb-ruby-2.3-amazonlinux-64:2.1.6
-      Source:
-        Location:
-          Fn::Join:
-          - ''
-          - - https://git-codecommit.
-            - Ref: AWS::Region
-            - ".amazonaws.com/v1/repos/"
-            - Ref: AWS::StackName
-        Type: CODECOMMIT
-      TimeoutInMinutes: 10
-      Tags:
-      - Key: Owner
-        Value: MyCodeBuildProject  
-  PipelineBucket:
-    Type: AWS::S3::Bucket
-    DeletionPolicy: Delete
-  Pipeline:
-    Type: AWS::CodePipeline::Pipeline
-    Properties:
-      RoleArn: !GetAtt CodePipelineRole.Arn
-    DependsOn: CodeBuildWebsite
-    Properties:
-      RoleArn:
-        Fn::Join:
-        - ''
-        - - 'arn:aws:iam::'
-          - Ref: AWS::AccountId
-          - ":role/"
-          - Ref: CodePipelineRole
-      Stages:
-      - Name: Source
-        Actions:
-        - InputArtifacts: []
-          Name: Source
-          ActionTypeId:
-            Category: Source
-            Owner: AWS
-            Version: '1'
-            Provider: CodeCommit
-          OutputArtifacts:
-          - Name: MyApp
-          Configuration:
-            BranchName:
-              Ref: RepositoryBranch
-            RepositoryName:
-              Ref: AWS::StackName
-          RunOrder: 1
-      - Name: Build
-        Actions:
-        - InputArtifacts:
-          - Name: MyApp
-          Name: Build
-          ActionTypeId:
-            Category: Build
-            Owner: AWS
-            Version: '1'
-            Provider: CodeBuild
-          OutputArtifacts:
-          - Name: MyAppBuild
-          Configuration:
-            ProjectName:
-              Ref: CodeBuildWebsite
-          RunOrder: 1
-      - Name: Deploy
-        Actions:
-        - Name: Deploy
-          ActionTypeId:
-            Category: Approval
-            Owner: AWS
-            Version: '1'
-            Provider: Manual
-          RunOrder: 2
-      ArtifactStore:
-        Type: S3
-        Location: !Ref PipelineBucket
-Outputs:
-  PipelineUrl:
-    Value: !Sub https://console.aws.amazon.com/codepipeline/home?region=${AWS::Region}#/view/${Pipeline}
-    Description: CodePipeline URL
-```
-
-6. Run the CloudFormation stack that creates a Pipeline (replacing `you@example.com`):
-
-```
-aws cloudformation create-stack --stack-name ccoa-lesson5-pipeline --template-body file:///home/ec2-user/environment/ccoa/ccoa-lesson5-pipeline.yml --parameters ParameterKey=EmailAddress,ParameterValue=you@example.com --capabilities CAPABILITY_NAMED_IAM --disable-rollback
-```
-
-7. Once the CloudFormation stack has completed sucessfully, go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
-8. Click **Allocate new address** (and create a few of theses)
-9. Choose from the **Amazon pool** and click **Allocate**
-10. Run the EIP Config Rule Remediation stack:
+4. Once the CloudFormation stack has completed sucessfully, go to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) within the EC2 console.
+5. Click **Allocate new address** (and create a few of theses)
+6. Choose from the **Amazon pool** and click **Allocate**
+7. Run the EIP Config Rule Remediation stack:
 
 ```
 aws cloudformation create-stack --stack-name ccoa-lesson5-eip --template-body file:///home/ec2-user/environment/ccoa/ccoa-lesson5-eip.yml --capabilities CAPABILITY_NAMED_IAM --disable-rollback
 ```
 
-11. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
+8. Go back to [AWS Config Rules console](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and choose the `eip-attached` rule and click the **Re-evaluate** button.
 ![Config Rules Dashboard](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/remediation/remediation-config-eip-results.png)
-12. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
+9. Go back to the [Elastic IPs](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Addresses:sort=PublicIp) to verify that the EIPs have been removed.
 
 # Additional Exercises
 
