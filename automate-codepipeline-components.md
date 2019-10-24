@@ -4,7 +4,7 @@ In CodePipeline, *stages* are composed of a collection of *actions*. Actions per
 
 You can enable and disable transitions to acts as gates between stages and several other features. You will be learning more about this and other features of CodePipeline in other lessons.
 
-![Annotated CodePipeline](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-annotated.png)
+![Annotated CodePipeline](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-annotated-2.png)
 
 ![CodePipeline Artifacts](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/automate/automate-codepipeline-artifacts.png)
 
