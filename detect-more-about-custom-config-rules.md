@@ -1,8 +1,18 @@
 # 4.1 Describe Custom Config Rules
 
-You can develop custom rules and add them to AWS Config. You associate each custom rule with an AWS Lambda function, which contains the logic that evaluates whether your AWS resources comply with the rule.
+You can develop custom rules and add them to AWS Config. You associate each custom rule with an AWS Lambda function that contains the logic that evaluates whether your AWS resources comply with the rule.
 
-You associate this function with your rule, and the rule invokes the function either in response to configuration changes or periodically. The function then evaluates whether your resources comply with your rule, and sends its evaluation results to AWS Config. 
+You associate this function with your rule, and the rule invokes the function either in response to configuration changes or periodically. The function then evaluates whether your resources comply with your rule and sends its evaluation results to AWS Config. 
+
+# Launch a Custom Config Rule
+
+1. Launch the [AWS Config Console](https://console.aws.amazon.com/config)
+2. Click **Rules**
+3. Click **Add Rule**
+4. Type **encrypted**
+5. Select **encrypted-volumes**
+6. Click **Save**
+7. Go to the [AWS Config Dashboard](https://console.aws.amazon.com/config/home?region=us-east-1#/rules/view) and refresh the results
 
 ![About Custom Config Rules](https://github.com/PaulDuvall/aws-compliance-workshop/wiki/img/detect-more/detect-more-about-custom-rules.png)
 
