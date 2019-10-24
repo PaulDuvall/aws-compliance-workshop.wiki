@@ -126,7 +126,7 @@ To integrate with GitHub, AWS CodePipeline uses OAuth tokens. Go to [GitHub's To
 * **admin:repo_hook**, which is used to detect when you have committed and pushed changes to the repository
 * **repo**, which is used to read and pull artifacts from public and private repositories into a pipeline
 
-# Save username and password of git credentials locally
+# Save username and password of git credentials locally (OPTIONAL)
 
 To save your Git username and password (i.e. your [token](#create-an-oauth-token-in-github)) in Cloud9, run the following commands:
 
