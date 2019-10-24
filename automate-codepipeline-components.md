@@ -107,6 +107,10 @@ For more information, see [get-pipeline](https://docs.aws.amazon.com/cli/latest/
 
 "AWS CodePipeline can easily be extended to adapt to your specific needs. You can use our pre-built plugins or your own custom plugins in any step of your release process. For example, you can pull your source code from GitHub, use your on-premises Jenkins build server, run load tests using a third-party service, or pass on deployment information to your custom operations dashboard." [Source](https://aws.amazon.com/codepipeline/)
 
+# CodePipeline and this Course
+
+In this course, you will be using CodePipeline to create a continuous delivery workflow for compliance. As you define compliance as code, you version, build, test, and deploy this code to your AWS accounts using CodePipeline.
+
 # Additional Resources
 
 For more information, see: [Create a Pipeline using the AWS CodePipeline Console](https://stelligent.com/2016/03/08/create-a-pipeline-using-the-aws-codepipeline-console/)
