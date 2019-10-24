@@ -1,5 +1,7 @@
 # 1.4 Use the CodePipeline console
 
+@todo: Remove paulduvall.io reference and have student upload to their S3 bucket
+
 Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 ## Create a new S3 bucket
