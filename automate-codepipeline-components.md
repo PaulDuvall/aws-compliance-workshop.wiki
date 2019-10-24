@@ -29,9 +29,10 @@ While there are many different types of limits in CodePipeline, here are some of
 * Maximum number of sequential actions in a stage - Maximum of 50
 
 For more information see [Limits in AWS CodePipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/limits.html) and [Action Structure Requirements in AWS CodePipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/reference-pipeline-structure.html).
-Actions
 
-"Every stage contains at least one action, which is some kind of task performed on the artifact in that stage. Pipeline actions occur in a specified order, in sequence or in parallel, as determined in the configuration of the stage." (Source)
+# Actions
+
+"Every stage contains at least one action, which is some kind of task performed on the artifact in that stage. Pipeline actions occur in a specified order, in sequence or in parallel, as determined in the configuration of the stage." [Source](https://docs.aws.amazon.com/codepipeline/latest/userguide/concepts.html)
 
 Action Type | Support Providers
 ---------- | ------------
