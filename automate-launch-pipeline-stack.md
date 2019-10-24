@@ -1,6 +1,6 @@
 # 1.5
 
-Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
+Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 1. From AWS Cloud9, create directory and file:
 ```

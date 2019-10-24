@@ -1,6 +1,6 @@
 # 1.2 Access the CloudFormation console
 
-Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
+Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 # Create a new CloudFormation template
 

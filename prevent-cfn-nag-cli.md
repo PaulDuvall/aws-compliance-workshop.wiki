@@ -1,6 +1,6 @@
 # 2.2
 
-Review and ensure you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
+Review and ensure that you have setup your [development environment](#Course-Prerequisites) before going through the steps below.
 
 To run a cfn_nag example, type the following from the Cloud9 terminal:
 
