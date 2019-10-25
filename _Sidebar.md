@@ -3,7 +3,7 @@
 * [**The Current State of Compliance**](0.1)
 * [**Setup Development Environment**](0.2)
 * [**Lesson 1: Automating AWS Resources**](1.0)
-  * [Learning objectives](1.01)
+  * [Learning objectives](1.0a)
   * [1.1 AWS CloudFormation](1.1)
   * [1.2 Access the CloudFormation console](1.2)
   * [1.3 AWS CodePipeline](1.3)
