@@ -22,10 +22,10 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [Lesson 2 Quiz](Lesson-2-Quiz) - 2 mins
 - [**Lesson 3: Detective Controls**](detect-intro) - **37 mins**
     - [Learning objectives](lesson-3-learning-objectives) - 1 min
-    - [3.1 Describe AWS Config and Config Rules](detect-about-aws-config) - 8 mins
-    - [3.2 Setup AWS Config Rules via console](detect-about-managed-config-rules) - 8 mins
-    - [3.3 Run Managed Config Rules from the console](detect-exercise-run-managed-config-rules-console) - 8 mins
-    - [3.4 Run Managed Config Rules using CloudFormation](detect-exercise-run-managed-config-rules-cloudformation) - 10 mins
+    - [3.1 Describe AWS Config and Config Rules](3.1) - 8 mins
+    - [3.2 Setup AWS Config Rules via console](3.2) - 8 mins
+    - [3.3 Run Managed Config Rules from the console](3.3) - 8 mins
+    - [3.4 Run Managed Config Rules using CloudFormation](3.4) - 10 mins
     - [Lesson 3 Quiz](Lesson-3-Quiz) - 2 mins
 - [**Lesson 4: More Detective Controls**](detect-more-intro) - **31 mins**
     - [Learning objectives](lesson-4-learning-objectives) - 1 min
@@ -45,6 +45,6 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [6.2 Manually provision an automatic remediation solution using AWS Console](6.2) - 10 mins
     - [6.3 Create an end-to-end continuous compliance solution using CloudFormation and CodePipeline](6.3) - 15 mins
     - [Lesson 6 Quiz](Lesson-6-Quiz) - 2 mins
-- [**Summary**](Course-Summary) - **3 mins**
+- [**Summary**](7.0) - **3 mins**
 
 <!-- /TOC -->
