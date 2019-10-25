@@ -20,18 +20,18 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [2.2 Run cfn_nag from the command line](prevent-cfn-nag-cli) - 8 mins
     - [2.3 Configure cfn_nag to run from CodePipeline](prevent-cfn-nag-codepipeline) - 10 mins
     - [Lesson 2 Quiz](Lesson-2-Quiz) - 2 mins
-- [**Lesson 3: Detective Controls**](detect-intro) - **37 mins**
+- [**Lesson 3: Detective Controls**](3.0) - **37 mins**
     - [Learning objectives](lesson-3-learning-objectives) - 1 min
     - [3.1 Describe AWS Config and Config Rules](3.1) - 8 mins
     - [3.2 Setup AWS Config Rules via console](3.2) - 8 mins
     - [3.3 Run Managed Config Rules from the console](3.3) - 8 mins
     - [3.4 Run Managed Config Rules using CloudFormation](3.4) - 10 mins
     - [Lesson 3 Quiz](Lesson-3-Quiz) - 2 mins
-- [**Lesson 4: More Detective Controls**](detect-more-intro) - **31 mins**
+- [**Lesson 4: More Detective Controls**](4.0) - **31 mins**
     - [Learning objectives](lesson-4-learning-objectives) - 1 min
-    - [4.1 Describe Custom Config Rules](detect-more-about-custom-config-rules) - 8 mins
-    - [4.2 Describe CloudWatch Event Rules](detect-more-about-cloudwatch-event-rules) - 8 mins
-    - [4.3 Setup Custom Config Rules using the Rules Development Kit (RDK)](detect-more-exercise-custom-config-rules-rdk) - 12 mins
+    - [4.1 Describe Custom Config Rules](4.1) - 8 mins
+    - [4.2 Describe CloudWatch Event Rules](4.2) - 8 mins
+    - [4.3 Setup Custom Config Rules using the Rules Development Kit (RDK)](4.3) - 12 mins
     - [Lesson 4 Quiz](Lesson-4-Quiz) - 2 mins
 - [**Lesson 5: Automated Remediation**](remediation-intro) - **36 mins**
     - [Learning objectives](lesson-5-learning-objectives) - 1 min
