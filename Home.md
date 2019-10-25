@@ -15,32 +15,32 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [1.5 Launch a CloudFormation stack that deploys a simple deployment pipeline](1.5) - 10 mins
     - [Lesson 1 Quiz](1.6) - 2 mins
 - [**Lesson 2: Preventive Controls**](2.0) - **31 mins**
-    - [Learning objectives](2.01) - 1 min
+    - [Learning objectives](2.0a) - 1 min
     - [2.1 Describe cfn_nag](2.1) - 10 mins
     - [2.2 Run cfn_nag from the command line](2.2) - 8 mins
     - [2.3 Configure cfn_nag to run from CodePipeline](2.3) - 10 mins
     - [Lesson 2 Quiz](2.4) - 2 mins
 - [**Lesson 3: Detective Controls**](3.0) - **37 mins**
-    - [Learning objectives](3.01) - 1 min
+    - [Learning objectives](3.0a) - 1 min
     - [3.1 Describe AWS Config and Config Rules](3.1) - 8 mins
     - [3.2 Setup AWS Config Rules via console](3.2) - 8 mins
     - [3.3 Run Managed Config Rules from the console](3.3) - 8 mins
     - [3.4 Run Managed Config Rules using CloudFormation](3.4) - 10 mins
     - [Lesson 3 Quiz](3.5) - 2 mins
 - [**Lesson 4: More Detective Controls**](4.0) - **31 mins**
-    - [Learning objectives](4.01) - 1 min
+    - [Learning objectives](4.0a) - 1 min
     - [4.1 Describe Custom Config Rules](4.1) - 8 mins
     - [4.2 Describe CloudWatch Event Rules](4.2) - 8 mins
     - [4.3 Setup Custom Config Rules using the Rules Development Kit (RDK)](4.3) - 12 mins
     - [Lesson 4 Quiz](4.4) - 2 mins
 - [**Lesson 5: Automated Remediation**](5.0) - **36 mins**
-    - [Learning objectives](5.01) - 1 min
+    - [Learning objectives](5.0a) - 1 min
     - [5.1 Describe different ways to perform automatic remediations](5.1) - 6 mins
     - [5.2 Run an AWS Config Rule auto remediation routine from the AWS Console](5.2) - 12 mins
     - [5.3 Run an AWS Config Rule auto remediation routine from CloudFormation](5.3) - 15 mins
     - [Lesson 5 Quiz](5.4) - 2 mins
 - [**Lesson 6: Continuous Compliance**](6.0) - **36 mins**
-    - [Learning objectives](6.01) - 1 min
+    - [Learning objectives](6.0a) - 1 min
     - [6.1 Describe a prevention, detection and remediation workflow](6.1) - 8 mins
     - [6.2 Manually provision an automatic remediation solution using AWS Console](6.2) - 10 mins
     - [6.3 Create an end-to-end continuous compliance solution using CloudFormation and CodePipeline](6.3) - 15 mins
