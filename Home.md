@@ -6,14 +6,12 @@ Welcome to the Continuous Compliance on AWS Workshop.
 - [**Introduction**](0.0) - **10 mins**
 - [**The Current State of Compliance**](0.1)- **5 mins**
 - [**Setup Development Environment**](0.2) - **10 mins**
-- [**Lesson 1: Automating AWS Resources**](1.0) - **45 mins**
+- [**Lesson 1: Automating AWS Resources**](1.0) - **42 mins**
     - [Learning objectives](1.0a) - 1 min
-    - [1.1 AWS CloudFormation](1.1) - 8 mins
-    - [1.2 Access the CloudFormation console](1.2) - 5 mins
-    - [1.3 AWS CodePipeline](1.3) - 10 mins
-    - [1.4 Use the CodePipeline Console](1.4) - 10 mins
-    - [1.5 Launch a CloudFormation stack that deploys a simple deployment pipeline](1.5) - 10 mins
-    - [Lesson 1 Quiz](1.6) - 2 mins
+    - [1.1 AWS CloudFormation](1.1) - 12 mins
+    - [1.2 AWS CodePipeline](1.2) - 12 mins
+    - [1.3 Launch a CloudFormation stack that deploys a simple deployment pipeline](1.3) - 15 mins
+- [Lesson 1 Quiz](1.6) - 2 mins
 - [**Lesson 2: Preventive Controls**](2.0) - **31 mins**
     - [Learning objectives](2.0a) - 1 min
     - [2.1 Describe cfn_nag](2.1) - 10 mins
