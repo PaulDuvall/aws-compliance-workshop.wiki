@@ -17,7 +17,7 @@
 * [**Lesson 3: Detective Controls**](3.0)
   * [Learning objectives](3.0a)
   * [3.1 Describe AWS Config and Config Rules](3.1)
-  * [3.2 Setup AWS Config Rules via console](3.2)
+  * [3.2 Setup AWS Config via console](3.2)
   * [3.3 Run Managed Config Rules from the console](3.3)
   * [3.4 Run Managed Config Rules using CloudFormation](3.4)
   * [Lesson 3 Quiz](3.5)
