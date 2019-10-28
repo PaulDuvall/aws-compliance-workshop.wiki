@@ -7,7 +7,7 @@
   * [1.1 AWS CloudFormation](1.1)
   * [1.2 AWS CodePipeline](1.2)
   * [1.3 Launch a CloudFormation stack that deploys a simple deployment pipeline](1.3)
-  * [Lesson 1 Quiz](1.6)
+  * [Lesson 1 Quiz](1.4)
 * [**Lesson 2: Preventive Controls**](2.0)
   * [Learning objectives](2.0a)
   * [2.1 Describe cfn_nag](2.1)

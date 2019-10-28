@@ -11,7 +11,7 @@ Welcome to the Continuous Compliance on AWS Workshop.
     - [1.1 AWS CloudFormation](1.1) - 12 mins
     - [1.2 AWS CodePipeline](1.2) - 12 mins
     - [1.3 Launch a CloudFormation stack that deploys a simple deployment pipeline](1.3) - 15 mins
-- [Lesson 1 Quiz](1.6) - 2 mins
+- [Lesson 1 Quiz](1.4) - 2 mins
 - [**Lesson 2: Preventive Controls**](2.0) - **31 mins**
     - [Learning objectives](2.0a) - 1 min
     - [2.1 Describe cfn_nag](2.1) - 10 mins
